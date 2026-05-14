@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "data_version": 1,
+  "updated_at": "2026-05-13T07:34:38Z",
+  "generated_from": [
+    "5e-bits/5e-database@5.7.0/2014/en"
+  ],
+  "languages": [
+    "uk",
+    "ru",
+    "en"
+  ],
+  "count": 11,
+  "items": [
+    {
+      "id": "ammunition",
+      "name": {
+        "uk": "Боєприпаси",
+        "ru": "Боеприпас",
+        "en": "Ammunition"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Ви можете використовувати зброю з властивістю «боєприпаси» для здійснення далекобійної атаки лише за наявності боєприпасів. Кожного разу, коли ви атакуєте цією зброєю, ви витрачаєте одну одиницю боєприпасів. Витягування боєприпасів з сагайдака, футляра або іншого контейнера є частиною атаки (вам потрібна вільна рука, щоб зарядити одноручну зброю).\n\nНаприкінці бою ви можете відновити половину витрачених боєприпасів, витративши хвилину на огляд поля бою. Якщо ви використовуєте зброю з цією властивістю для атаки ближнього бою, вона вважається імпровізованою зброєю. Праща повинна бути заряджена, щоб завдати шкоди при такому використанні.",
+        "ru": "Вы можете использовать оружие со свойством «боеприпас» для совершения дальнобойной атаки только при наличии боеприпасов. Каждый раз, когда вы атакуете этим оружием, вы тратите одну единицу боеприпасов. Извлечение боеприпасов из колчана, контейнера или другого хранилища является частью атаки (вам нужна свободная рука, чтобы зарядить одноручное оружие).\n\nВ конце боя вы можете вернуть половину израсходованных боеприпасов, потратив минуту на поиски на поле боя. Если вы используете оружие с этим свойством для атаки ближнего боя, оно считается импровизированным оружием. Праща должна быть заряжена, чтобы нанести урон при таком использовании.",
+        "en": "You can use a weapon that has the ammunition property to make a ranged attack only if you have ammunition to fire from the weapon. Each time you attack with the weapon, you expend one piece of ammunition. Drawing the ammunition from a quiver, case, or other container is part of the attack (you need a free hand to load a one-handed weapon).\n\nAt the end of the battle, you can recover half your expended ammunition by taking a minute to search the battlefield. If you use a weapon that has the ammunition property to make a melee attack, you treat the weapon as an improvised weapon (see \"Improvised Weapons\" later in the section). A sling must be loaded to deal any damage when used in this way."
+      }
+    },
+    {
+      "id": "finesse",
+      "name": {
+        "uk": "Витончена",
+        "ru": "Фехтовальное",
+        "en": "Finesse"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Під час атаки витонченою зброєю ви самі обираєте, який модифікатор використовувати для кидків атаки та шкоди: Сили чи Спритності. Ви повинні використовувати однаковий модифікатор для обох кидків.",
+        "ru": "При совершении атаки фехтовальным оружием вы сами выбираете, какой модификатор использовать для бросков атаки и урона: Силы или Ловкости. Вы должны использовать один и тот же модификатор для обоих бросков.",
+        "en": "When making an attack with a finesse weapon, you use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls."
+      }
+    },
+    {
+      "id": "heavy",
+      "name": {
+        "uk": "Важка",
+        "ru": "Тяжелое",
+        "en": "Heavy"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Малі істоти мають перешкоду на кидки атаки важкою зброєю. Розмір та масивність важкої зброї роблять її занадто великою, щоб Мала істота могла ефективно нею користуватися.",
+        "ru": "Маленькие существа совершают броски атаки тяжелым оружием с помехой. Размер и вес тяжелого оружия делают его слишком большим, чтобы Маленькое существо могло эффективно его использовать.",
+        "en": "Small creatures have disadvantage on attack rolls with heavy weapons. A heavy weapon's size and bulk make it too large for a Small creature to use effectively."
+      }
+    },
+    {
+      "id": "light",
+      "name": {
+        "uk": "Легка",
+        "ru": "Легкое",
+        "en": "Light"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Легка зброя невелика за розміром і зручна у користуванні, що робить її ідеальною для бою двома руками.",
+        "ru": "Легкое оружие имеет небольшие размеры и удобно в обращении, что делает его идеальным для сражения двумя оружиями.",
+        "en": "A light weapon is small and easy to handle, making it ideal for use when fighting with two weapons."
+      }
+    },
+    {
+      "id": "loading",
+      "name": {
+        "uk": "Перезаряджання",
+        "ru": "Перезарядка",
+        "en": "Loading"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Через час, необхідний для заряджання цієї зброї, ви можете вистрілити з неї лише одним боєприпасом, коли використовуєте дію, бонусну дію або реакцію для пострілу, незалежно від кількості атак, які ви зазвичай можете здійснити.",
+        "ru": "Из-за времени, требуемого на перезарядку этого оружия, вы можете выстрелить из него только одним боеприпасом, когда используете действие, бонусное действие или реакцию для выстрела, независимо от количества атак, которое вы обычно можете совершить.",
+        "en": "Because of the time required to load this weapon, you can fire only one piece of ammunition from it when you use an action, bonus action, or reaction to fire it, regardless of the number of attacks you can normally make."
+      }
+    },
+    {
+      "id": "reach",
+      "name": {
+        "uk": "Досяжність",
+        "ru": "Досягаемость",
+        "en": "Reach"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Ця зброя додає 5 футів (1,5 м) до вашої дистанції атаки, коли ви атакуєте нею, а також при визначенні вашої дистанції для провокованих атак.",
+        "ru": "Это оружие увеличивает вашу дистанцию атаки на 5 футов (1,5 м), когда вы атакуете им, а также при определении вашей дистанции для провоцированных атак.",
+        "en": "This weapon adds 5 feet to your reach when you attack with it, as well as when determining your reach for opportunity attacks with it."
+      }
+    },
+    {
+      "id": "special",
+      "name": {
+        "uk": "Особлива",
+        "ru": "Особое",
+        "en": "Special"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Зброя з особливою властивістю має незвичні правила використання, пояснені в описі зброї.",
+        "ru": "Оружие с особым свойством подчиняется необычным правилам использования, описанным в его описании.",
+        "en": "A weapon with the special property has unusual rules governing its use, explained in the weapon's description (see \"Special Weapons\" later in this section)."
+      }
+    },
+    {
+      "id": "thrown",
+      "name": {
+        "uk": "Метальна",
+        "ru": "Метательное",
+        "en": "Thrown"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Якщо зброя має властивість «метальна», ви можете кинути її, щоб здійснити далекобійну атаку. Якщо це зброя ближнього бою, ви використовуєте той самий модифікатор характеристики для кидка атаки та шкоди, який би ви використовували для атаки ближнього бою цією зброєю.",
+        "ru": "Если оружие обладает свойством «метательное», вы можете метнуть его, чтобы совершить дальнобойную атаку. Если это оружие ближнего боя, вы используете тот же модификатор характеристики для броска атаки и урона, который вы бы использовали для атаки ближнего боя этим оружием.",
+        "en": "If a weapon has the thrown property, you can throw the weapon to make a ranged attack. If the weapon is a melee weapon, you use the same ability modifier for that attack roll and damage roll that you would use for a melee attack with the weapon. For example, if you throw a handaxe, you use your Strength, but if you throw a dagger, you can use either your Strength or your Dexterity, since the dagger has the finesse property."
+      }
+    },
+    {
+      "id": "two-handed",
+      "name": {
+        "uk": "Дворучна",
+        "ru": "Двуручное",
+        "en": "Two-Handed"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Ця зброя потребує двох рук, коли ви атакуєте нею.",
+        "ru": "Это оружие требует двух рук для совершения атаки.",
+        "en": "This weapon requires two hands when you attack with it."
+      }
+    },
+    {
+      "id": "versatile",
+      "name": {
+        "uk": "Універсальна",
+        "ru": "Универсальное",
+        "en": "Versatile"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Цю зброю можна використовувати як однією, так і двома руками. Значення шкоди в дужках вказує на шкоду, коли зброя використовується двома руками для атаки ближнього бою.",
+        "ru": "Это оружие можно использовать как одной, так и двумя руками. Значение урона в скобках указывает на урон, наносимый при использовании оружия двумя руками для атаки ближнего боя.",
+        "en": "This weapon can be used with one or two hands. A damage value in parentheses appears with the property--the damage when the weapon is used with two hands to make a melee attack."
+      }
+    },
+    {
+      "id": "monk",
+      "name": {
+        "uk": "Чернеча",
+        "ru": "Монашеское",
+        "en": "Monk"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Ченці отримують кілька переваг, коли вони беззбройні або тримають лише чернечу зброю, за умови, що вони не носять обладунків і не використовують щити.",
+        "ru": "Монахи получают несколько преимуществ, когда они безоружны или используют только монашеское оружие, при условии, что они не носят доспехи и не используют щиты.",
+        "en": "Monks gain several benefits while unarmed or wielding only monk weapons while they aren't wearing armor or wielding shields."
+      }
+    }
+  ]
+}

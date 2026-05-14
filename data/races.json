@@ -1,0 +1,1099 @@
+{
+  "schema_version": 1,
+  "data_version": 1,
+  "updated_at": "2026-05-13T16:07:07Z",
+  "generated_from": [
+    "5e-bits/5e-database@5.7.0/2014/en",
+    "open5e/wotc-srd"
+  ],
+  "languages": [
+    "uk",
+    "ru",
+    "en"
+  ],
+  "count": 9,
+  "items": [
+    {
+      "id": "dwarf",
+      "name": {
+        "uk": "Дварф",
+        "ru": "Дварф",
+        "en": "Dwarf"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "playable",
+        "race"
+      ],
+      "version": 1,
+      "created_at": "2026-05-11T21:19:18Z",
+      "updated_at": "2026-05-11T21:19:18Z",
+      "ruleset": "2014",
+      "is_subrace": false,
+      "parent_race_id": null,
+      "size": "medium",
+      "size_description": {
+        "uk": "Зріст дварфів становить від 4 до 5 футів (120–150 см), а середня вага — близько 150 фунтів (68 кг). Ваш розмір — Середній.",
+        "ru": "Рост дварфов составляет от 4 до 5 футов (120–150 см), а средний вес — около 150 фунтов (68 кг). Ваш размер — Средний.",
+        "en": "Dwarves stand between 4 and 5 feet tall and average about 150 pounds. Your size is Medium."
+      },
+      "speed": {
+        "walk": 30
+      },
+      "ability_score_increase": [
+        {
+          "ability": "con",
+          "value": 2
+        }
+      ],
+      "languages": [
+        "common",
+        "dwarvish"
+      ],
+      "language_desc": {
+        "uk": "Ви можете розмовляти, читати та писати Спільною мовою та Дварфійською. Дварфійська сповнена твердих приголосних та гортанних звуків, і ці риси проникають у будь-яку іншу мову, якою розмовляє дварф.",
+        "ru": "Вы можете говорить, читать и писать на Общем и Дварфском языках. Дварфский язык полон твердых согласных и гортанных звуков, и эти особенности проявляются в любом другом языке, на котором говорит дварф.",
+        "en": "You can speak, read, and write Common and Dwarvish. Dwarvish is full of hard consonants and guttural sounds, and those characteristics spill over into whatever other language a dwarf might speak."
+      },
+      "vision": {
+        "darkvision": 60
+      },
+      "traits": [
+        {
+          "id": "darkvision",
+          "name": {
+            "uk": "Темнозір",
+            "ru": "Темное зрение",
+            "en": "Darkvision"
+          },
+          "description": {
+            "uk": "Ви маєте чудовий зір у темряві та за слабкого освітлення. У межах 60 футів (18 м) ви бачите при слабкому світлі так, ніби це яскраве світло, а в темряві — як при слабкому світлі. У темряві ви не розрізняєте кольори, лише відтінки сірого.",
+            "ru": "Вы обладаете превосходным зрением в темноте и в условиях слабой освещенности. В пределах 60 футов (18 м) вы видите при слабом свете так, как если бы это был яркий свет, и в темноте так, как если бы это был слабый свет. В темноте вы не различаете цвета, только оттенки серого.",
+            "en": "You have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You cannot discern color in darkness, only shades of gray."
+          }
+        },
+        {
+          "id": "dwarven-resilience",
+          "name": {
+            "uk": "Дварфійська витривалість",
+            "ru": "Дварфская устойчивость",
+            "en": "Dwarven Resilience"
+          },
+          "description": {
+            "uk": "Ви маєте перевагу на рятівні кидки проти отрути, а також опір до шкоди отрутою.",
+            "ru": "Вы совершаете с преимуществом спасброски от яда, и у вас есть сопротивление к урону ядом.",
+            "en": "You have advantage on saving throws against poison, and you have resistance against poison damage."
+          }
+        },
+        {
+          "id": "stonecunning",
+          "name": {
+            "uk": "Знання каменю",
+            "ru": "Знание камня",
+            "en": "Stonecunning"
+          },
+          "description": {
+            "uk": "Щоразу, коли ви робите перевірку Інтелекту (Історія), пов'язану з походженням кам’яних виробів, ви вважаєтеся володіючим навичкою Історія і додаєте подвійний бонус майстерності до цієї перевірки замість звичайного.",
+            "ru": "Каждый раз, когда вы совершаете проверку Интеллекта (История), связанную с происхождением каменной кладки, вы считаетесь владеющим навыком История и добавляете к проверке удвоенный бонус мастерства вместо вашего обычного бонуса мастерства.",
+            "en": "Whenever you make an Intelligence (History) check related to the origin of stonework, you are considered proficient in the History skill and add double your proficiency bonus to the check, instead of your normal proficiency bonus."
+          }
+        },
+        {
+          "id": "dwarven-combat-training",
+          "name": {
+            "uk": "Дварфійська бойова підготовка",
+            "ru": "Дварфская боевая подготовка",
+            "en": "Dwarven Combat Training"
+          },
+          "description": {
+            "uk": "Ви володієте бойовою сокирою, ручною сокирою, легким молотом і воєнним молотом.",
+            "ru": "Вы владеете боевым топором, ручным топором, легким молотом и боевым молотом.",
+            "en": "You have proficiency with the battleaxe, handaxe, light hammer, and warhammer."
+          }
+        },
+        {
+          "id": "tool-proficiency",
+          "name": {
+            "uk": "Володіння інструментами",
+            "ru": "Владение инструментами",
+            "en": "Tool Proficiency"
+          },
+          "description": {
+            "uk": "Ви отримуєте володіння ремісничими інструментами на ваш вибір: інструменти коваля, приладдя пивовара або інструменти муляра.",
+            "ru": "Вы получаете владение ремесленными инструментами на ваш выбор: инструменты кузнеца, принадлежности пивовара или инструменты каменщика.",
+            "en": "You gain proficiency with the artisan's tools of your choice: smith's tools, brewer's supplies, or mason's tools."
+          }
+        }
+      ],
+      "alignment_description": {
+        "uk": "Більшість дварфів — законно-добрі, твердо вірять у переваги впорядкованого суспільства. Вони також схильні до добра, маючи сильне почуття чесної гри та переконання, що кожен заслуговує на частку в благах справедливого порядку.",
+        "ru": "Большинство дварфов — законопослушно-добрые, твердо веря в преимущества упорядоченного общества. Они также склонны к добру, обладая сильным чувством честной игры и убеждением, что каждый заслуживает доли в благах справедливого порядка.",
+        "en": "Most dwarves are lawful, believing firmly in the benefits of a well-ordered society. They tend toward good as well, with a strong sense of fair play and a belief that everyone deserves to share in the benefits of a just order."
+      },
+      "age_description": {
+        "uk": "Дварфи дорослішають так само швидко, як і люди, але вважаються молодими до 50 років. У середньому вони живуть близько 350 років.",
+        "ru": "Дварфы взрослеют с той же скоростью, что и люди, но считаются молодыми до 50 лет. В среднем они живут около 350 лет.",
+        "en": "Dwarves mature at the same rate as humans, but they're considered young until they reach the age of 50. On average, they live about 350 years."
+      },
+      "description": {
+        "uk": "## Риси дварфа\nВаш персонаж-дварф має набір вроджених здібностей, що є невід’ємною частиною дварфійської природи.",
+        "ru": "## Черты дварфа\nВаш персонаж-дварф обладает набором врожденных способностей, являющихся неотъемлемой частью дварфской природы.",
+        "en": "## Dwarf Traits\nYour dwarf character has an assortment of inborn abilities, part and parcel of dwarven nature."
+      },
+      "lore": {
+        "uk": "Дварфівська культура тримається на трьох стовпах: клан, ремесло і памʼять. Втрата родового молоту або зганьблена клятва — рана, яку хрестоматійно загоюють століттями. Підземні міста Дварфів — дивовижні інженерні споруди з геотермальними кузнями, рунними ліхтарями і залами, де одночасно може бенкетувати тисяча бородатих воїнів. Поза горами Дварфи часто стають найманими ковалями, гірничими експертами або непохитними охоронцями караванів.",
+        "ru": "Культура дварфов зиждется на трех столпах: клане, ремесле и памяти. Утеря родового молота или нарушенная клятва — рана, которая заживает веками. Подземные города дварфов — это чудеса инженерной мысли с геотермальными кузницами, рунными фонарями и залами, где одновременно может пировать тысяча бородатых воинов. Вне своих горных владений дварфы часто становятся наемными кузнецами, горными экспертами или непоколебимыми стражами караванов.",
+        "en": "Dwarven culture rests on three pillars: clan, craft, and memory. The loss of an ancestral hammer or a broken oath is a wound that takes centuries to heal."
+      },
+      "physical_description": null,
+      "personality_hint": {
+        "uk": "Витривалі, прямолінійні, вірні слову. Повільно заводять друзів і ще повільніше забувають образи.",
+        "ru": "Стойкие и прямолинейные, верные своему слову. Медленно заводят друзей и еще медленнее прощают обиды.",
+        "en": "Resilient and blunt, loyal to their word. Slow to befriend, slower to forgive."
+      },
+      "suggested_classes": [],
+      "short_description": {
+        "uk": "Народ гірських залів і підземних фортець. Дварфи живуть по 350-400 років, тому міряють час поколіннями, а не роками. Коваль, який викував меч сто років тому, може особисто передати його внуку попереднього господаря."
+      }
+    },
+    {
+      "id": "elf",
+      "name": {
+        "uk": "Ельф",
+        "ru": "Эльф",
+        "en": "Elf"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "playable",
+        "race"
+      ],
+      "version": 1,
+      "created_at": "2026-05-11T21:19:18Z",
+      "updated_at": "2026-05-11T21:19:18Z",
+      "ruleset": "2014",
+      "is_subrace": false,
+      "parent_race_id": null,
+      "size": "medium",
+      "size_description": {
+        "uk": "Зріст ельфів варіюється від менш ніж 5 до понад 6 футів (150–180 см), вони мають струнку статуру. Ваш розмір — Середній.",
+        "ru": "Рост эльфов варьируется от менее чем 5 до более чем 6 футов (150–180 см), у них стройное телосложение. Ваш размер — Средний.",
+        "en": "Elves range from under 5 to over 6 feet tall and have slender builds. Your size is Medium."
+      },
+      "speed": {
+        "walk": 30
+      },
+      "ability_score_increase": [
+        {
+          "ability": "dex",
+          "value": 2
+        }
+      ],
+      "languages": [
+        "common",
+        "elvish"
+      ],
+      "language_desc": {
+        "uk": "Ви можете розмовляти, читати та писати Спільною мовою та Ельфійською. Ельфійська мова плинна, з тонкими інтонаціями та складною граматикою. Ельфійська література багата і різноманітна, а їхні пісні та поеми відомі серед інших рас. Багато бардів вивчають їхню мову, щоб додати ельфійські балади до свого репертуару.",
+        "ru": "Вы можете говорить, читать и писать на Общем и Эльфийском языках. Эльфийский язык текуч, с тонкими интонациями и сложной грамматикой. Эльфийская литература богата и разнообразна, а их песни и поэмы знамениты среди других рас. Многие барды учат их язык, чтобы добавить эльфийские баллады в свой репертуар.",
+        "en": "You can speak, read, and write Common and Elvish. Elvish is fluid, with subtle intonations and intricate grammar. Elven literature is rich and varied, and their songs and poems are famous among other races. Many bards learn their language so they can add Elvish ballads to their repertoires."
+      },
+      "vision": {
+        "darkvision": 60
+      },
+      "traits": [
+        {
+          "id": "darkvision",
+          "name": {
+            "uk": "Темнозір",
+            "ru": "Темное зрение",
+            "en": "Darkvision"
+          },
+          "description": {
+            "uk": "Ви маєте чудовий зір у темряві та за слабкого освітлення. У межах 60 футів (18 м) ви бачите при слабкому світлі так, ніби це яскраве світло, а в темряві — як при слабкому світлі. У темряві ви не розрізняєте кольори, лише відтінки сірого.",
+            "ru": "Вы обладаете превосходным зрением в темноте и в условиях слабой освещенности. В пределах 60 футов (18 м) вы видите при слабом свете так, как если бы это был яркий свет, и в темноте так, как если бы это был слабый свет. В темноте вы не различаете цвета, только оттенки серого.",
+            "en": "You have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You cannot discern color in darkness, only shades of gray."
+          }
+        },
+        {
+          "id": "fey-ancestry",
+          "name": {
+            "uk": "Фейська родословна",
+            "ru": "Наследие фей",
+            "en": "Fey Ancestry"
+          },
+          "description": {
+            "uk": "Ви маєте перевагу на рятівні кидки проти зачарування, а магія не може вас приспати.",
+            "ru": "Вы совершаете с преимуществом спасброски от очарования, и магия не может вас усыпить.",
+            "en": "You have advantage on saving throws against being charmed, and magic cannot put you to sleep."
+          }
+        },
+        {
+          "id": "trance",
+          "name": {
+            "uk": "Транс",
+            "ru": "Транс",
+            "en": "Trance"
+          },
+          "description": {
+            "uk": "Ельфам не потрібно спати. Замість цього вони глибоко медитують, залишаючись у напівпритомному стані по 4 години на день. (Спільна назва для такої медитації — «транс»). Під час медитації ви можете бачити сни певного роду; такі сни насправді є ментальними вправами, що стали рефлекторними за роки практики. Після такого відпочинку ви отримуєте ті ж переваги, що і людина після 8 годин сну.",
+            "ru": "Эльфам не нужно спать. Вместо этого они глубоко медитируют, пребывая в полубессознательном состоянии по 4 часа в день. (Общее название для такой медитации — «транс»). Во время медитации вы можете видеть сны особого рода; такие сны на самом деле являются ментальными упражнениями, ставшими рефлекторными за годы практики. После такого отдыха вы получаете те же преимущества, что и человек после 8 часов сна.",
+            "en": "Elves do not need to sleep. Instead, they meditate deeply, remaining semiconscious, for 4 hours a day. (The Common word for such meditation is \"trance.\") While meditating, you can dream after a fashion; such dreams are actually mental exercises that have become reflexive through years of practice. After resting this way, you gain the same benefit that a human does from 8 hours of sleep."
+          }
+        },
+        {
+          "id": "keen-senses",
+          "name": {
+            "uk": "Гострі відчуття",
+            "ru": "Острые чувства",
+            "en": "Keen Senses"
+          },
+          "description": {
+            "uk": "Ви володієте навичкою Сприйняття.",
+            "ru": "Вы владеете навыком Внимательность.",
+            "en": "You have proficiency in the Perception skill."
+          }
+        }
+      ],
+      "alignment_description": {
+        "uk": "Ельфи люблять свободу, різноманітність та самовираження, тому вони сильно схиляються до м’якших аспектів хаосу. Вони цінують і захищають свободу інших так само як і власну, і частіше за все вони добрі.",
+        "ru": "Эльфы любят свободу, разнообразие и самовыражение, поэтому они сильно склоняются к мягким аспектам хаоса. Они ценят и защищают свободу других так же, как и свою собственную, и чаще всего они добры.",
+        "en": "Elves love freedom, variety, and self-expression, so they lean strongly toward the gentler aspects of chaos. They value and protect others' freedom as well as their own, and they are more often good than not."
+      },
+      "age_description": {
+        "uk": "Хоча ельфи досягають фізичної зрілості приблизно в тому ж віці, що і люди, ельфійське розуміння дорослості виходить за межі фізичного росту і охоплює життєвий досвід. Ельф зазвичай оголошує себе дорослим і приймає доросле ім’я у віці близько 100 років і може прожити до 750 років.",
+        "ru": "Хотя эльфы достигают физической зрелости примерно в том же возрасте, что и люди, эльфийское понимание взрослости выходит за рамки физического роста и охватывает жизненный опыт. Эльф обычно объявляет себя взрослым и принимает взрослое имя в возрасте около 100 лет и может прожить до 750 лет.",
+        "en": "Although elves reach physical maturity at about the same age as humans, the elven understanding of adulthood goes beyond physical growth to encompass worldly experience. An elf typically claims adulthood and an adult name around the age of 100 and can live to be 750 years old."
+      },
+      "description": {
+        "uk": "## Риси ельфа\nВаш персонаж-ельф має різноманітні природні здібності, що є результатом тисячоліть ельфійського вдосконалення.",
+        "ru": "## Черты эльфа\nВаш персонаж-эльф обладает разнообразными природными способностями, ставшими результатом тысячелетий эльфийского совершенствования.",
+        "en": "## Elf Traits\nYour elf character has a variety of natural abilities, the result of thousands of years of elven refinement."
+      },
+      "lore": {
+        "uk": "Ельфи памʼятають те, що людство встигло забути. Їхня магія мʼяка, але точна — спадщина звʼязку з Країною Фей, звідки, за легендами, прийшов їхній народ. У ремеслі ельф не поспішає: меч, вирізьблений за п'ять років, переживе десяток битв, а пісня, написана за десятиліття, проживе тисячоліття. Через довголіття ельфи рідко звʼязуються з мандрівними людьми глибокою дружбою — надто болісно втрачати близьких через короткий вік.",
+        "ru": "Эльфы помнят то, что человечество успело забыть. Их магия тонка, но выверена — наследие их родства со Страной Фей (Feywild), откуда, по легендам, пришел их народ. В ремесле эльф не терпит спешки: клинок, выкованный за пять лет, переживет десяток битв, а песня, на написание которой ушло десятилетие, будет жить тысячелетие. Из-за своего долголетия эльфы редко заводят глубокую дружбу с людьми — слишком болезненно терять близких из-за их короткого века.",
+        "en": "Elves remember what humankind has forgotten. Their magic is subtle but precise — a legacy of their kinship with the Feywild. An elf rarely hurries a craft: a blade forged over five years outlasts a dozen battles."
+      },
+      "physical_description": null,
+      "personality_hint": {
+        "uk": "Витончені, споглядальні, іноді зверхні через довголіття. Не поспішають з висновками, але коли ухвалюють рішення — йдуть до кінця.",
+        "ru": "Изящные и созерцательные, иногда высокомерные из-за своего долголетия. Не торопятся с выводами, но приняв решение — идут до конца.",
+        "en": "Graceful and contemplative, occasionally aloof because of their long lives."
+      },
+      "suggested_classes": [],
+      "short_description": {
+        "uk": "Довговічні мешканці лісів і древніх міст. Ельф живе 700-800 років, тому бачить людські імперії від заснування до руїн за одне своє життя. Це робить їх терплячими — і трохи відстороненими."
+      }
+    },
+    {
+      "id": "halfling",
+      "name": {
+        "uk": "Халфлінг",
+        "ru": "Полурослик",
+        "en": "Halfling"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "playable",
+        "race"
+      ],
+      "version": 1,
+      "created_at": "2026-05-11T21:19:18Z",
+      "updated_at": "2026-05-11T21:19:18Z",
+      "ruleset": "2014",
+      "is_subrace": false,
+      "parent_race_id": null,
+      "size": "small",
+      "size_description": {
+        "uk": "Зріст галфлінґів у середньому становить близько 3 футів (90 см), а важать вони близько 40 фунтів (18 кг). Ваш розмір — Малий.",
+        "ru": "Рост полуросликов в среднем составляет около 3 футов (90 см), а весят они около 40 фунтов (18 кг). Ваш размер — Маленький.",
+        "en": "Halflings average about 3 feet tall and weigh about 40 pounds. Your size is Small."
+      },
+      "speed": {
+        "walk": 30
+      },
+      "ability_score_increase": [
+        {
+          "ability": "dex",
+          "value": 2
+        }
+      ],
+      "languages": [
+        "common",
+        "halfling"
+      ],
+      "language_desc": {
+        "uk": "Ви можете розмовляти, читати та писати Спільною мовою та мовою Галфлінґів. Мова галфлінґів не є секретною, але вони неохоче діляться нею з іншими. Вони пишуть дуже мало, тому не мають багатої літературної спадщини. Проте їхня усна традиція дуже сильна. Майже всі галфлінґі розмовляють Спільною мовою, щоб спілкуватися з людьми на чиїх землях вони живуть або якими подорожують.",
+        "ru": "Вы можете говорить, читать и писать на Общем и языке Полуросликов. Язык полуросликов не является секретным, но они неохотно делятся им с другими. Они пишут очень мало, поэтому у них нет богатого литературного наследия. Однако их устная традиция очень сильна. Почти все полурослики говорят на Общем языке, чтобы общаться с людьми, на чьих землях они живут или по которым путешествуют.",
+        "en": "You can speak, read, and write Common and Halfling. The Halfling language isn't secret, but halflings are loath to share it with others. They write very little, so they don't have a rich body of literature. Their oral tradition, however, is very strong. Almost all halflings speak Common to converse with the people in whose lands they dwell or through which they are traveling."
+      },
+      "vision": {},
+      "traits": [
+        {
+          "id": "brave",
+          "name": {
+            "uk": "Хоробрість",
+            "ru": "Храбрость",
+            "en": "Brave"
+          },
+          "description": {
+            "uk": "Ви маєте перевагу на рятівні кидки проти стану переляку.",
+            "ru": "Вы совершаете с преимуществом спасброски от испуга.",
+            "en": "You have advantage on saving throw against being frightened."
+          }
+        },
+        {
+          "id": "halfling-nimbleness",
+          "name": {
+            "uk": "Галфлінґська спритність",
+            "ru": "Проворство полуросликов",
+            "en": "Halfling Nimbleness"
+          },
+          "description": {
+            "uk": "Ви можете проходити крізь простір будь-якої істоти, розмір якої більший за ваш.",
+            "ru": "Вы можете проходить сквозь пространство любого существа, чей размер больше вашего.",
+            "en": "You can move through the space of any creature that is of a size larger than yours."
+          }
+        },
+        {
+          "id": "lucky",
+          "name": {
+            "uk": "Вдачливість",
+            "ru": "Везучесть",
+            "en": "Lucky"
+          },
+          "description": {
+            "uk": "Якщо під час кидка атаки, перевірки характеристики або рятівного кидка на d20 випадає 1, ви можете перекинути кубик і повинні використати новий результат.",
+            "ru": "Если при броске атаки, проверке характеристики или спасброске на d20 выпадает 1, вы можете перебросить кубик и должны использовать новый результат.",
+            "en": "When you roll a 1 on the d20 for an attack roll, ability check, or saving throw, you can reroll the die and must use the new roll."
+          }
+        }
+      ],
+      "alignment_description": {
+        "uk": "Більшість галфлінґів — законно-добрі. Як правило, вони добросерді та добрі, ненавидять бачити страждання інших і не терплять гноблення. Вони також дуже організовані та традиційні, сильно покладаючись на підтримку своєї громади та комфорт своїх старих звичаїв.",
+        "ru": "Большинство полуросликов — законопослушно-добрые. Как правило, они добросердечны и добры, ненавидят видеть страдания других и не терпят угнетения. Они также очень организованны и традиционны, сильно полагаясь на поддержку своей общины и комфорт своих старых обычаев.",
+        "en": "Most halflings are lawful good. As a rule, they are good-hearted and kind, hate to see others in pain, and have no tolerance for oppression. They are also very orderly and traditional, leaning heavily on the support of their community and the comfort of their old ways."
+      },
+      "age_description": {
+        "uk": "Галфлінґ стає дорослим у віці 20 років і зазвичай живе до середини другого століття.",
+        "ru": "Полурослик становится взрослым в возрасте 20 лет и обычно живет до середины второго столетия.",
+        "en": "A halfling reaches adulthood at the age of 20 and generally lives into the middle of his or her second century."
+      },
+      "description": {
+        "uk": "## Риси галфлінґа\nВаш персонаж-галфлінґ має низку рис, спільних з усіма іншими галфлінґами.",
+        "ru": "## Черты полурослика\nВаш персонаж-полурослик обладает рядом черт, общих со всеми остальными полуросликами.",
+        "en": "## Halfling Traits\nYour halfling character has a number of traits in common with all other halflings."
+      },
+      "lore": {
+        "uk": "Халфлінги не будують столиць і не ведуть воєн за території — їхні поселення розкидані по горбах і берегах річок, зливаючись з ландшафтом. Через зовнішню безтурботність багато хто вважає їх мирними і нецікавими. Це помилка, яку зазвичай усвідомлюють запізно: халфлінг-злодюжка вже зник з кишеньками, повними золота, а халфлінг-лучник встиг зробити три постріли раніше, ніж орк помітив стрілу в руці.",
+        "ru": "Полурослики не строят столиц и не ведут войн — их поселения разбросаны по холмам и берегам рек, сливаясь с ландшафтом. Из-за внешней безмятежности многие считают их мирными и скучными. Это заблуждение, которое обычно осознают слишком поздно: воришка-полурослик уже скрылся с полными золота карманами, а лучник-полурослик успел сделать три выстрела еще до того, как орк заметил стрелу в своей руке.",
+        "en": "Halflings don't build capitals or wage wars. Their settlements scatter across hills and riverbanks, blending into the landscape. Mistaking their outward peace for dullness is a mistake most people learn too late."
+      },
+      "physical_description": null,
+      "personality_hint": {
+        "uk": "Вʼюнкі, доброзичливі, напрочуд стійкі. Рідко зляться, але їхнє терпіння — не слабкість.",
+        "ru": "Проворные, доброжелательные и удивительно стойкие. Их редко можно разозлить, но их терпение — не признак слабости.",
+        "en": "Agile, kind, surprisingly resilient. Slow to anger — but patience is not weakness."
+      },
+      "suggested_classes": [],
+      "short_description": {
+        "uk": "Народ приємних дрібниць — теплого хліба, доброго пива і тихих вечорів біля каміну. Халфлінги не мріють про імперії, але їхня спокійна привабливість часто робить мандрівним халфлінгом найкращого компаньйона у будь-якій пригоді."
+      }
+    },
+    {
+      "id": "human",
+      "name": {
+        "uk": "Людина",
+        "ru": "Человек",
+        "en": "Human"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "playable",
+        "race"
+      ],
+      "version": 1,
+      "created_at": "2026-05-11T21:19:18Z",
+      "updated_at": "2026-05-11T21:19:18Z",
+      "ruleset": "2014",
+      "is_subrace": false,
+      "parent_race_id": null,
+      "size": "medium",
+      "size_description": {
+        "uk": "Зріст і статура людей сильно варіюються: від ледь досягаючих 5 футів (150 см) до понад 6 футів (180 см). Незалежно від вашого зросту, ваш розмір — Середній.",
+        "ru": "Рост и телосложение людей сильно варьируются: от едва достигающих 5 футов (150 см) до более чем 6 футов (180 см). Независимо от вашего роста, ваш размер — Средний.",
+        "en": "Humans vary widely in height and build, from barely 5 feet to well over 6 feet tall. Regardless of your position in that range, your size is Medium."
+      },
+      "speed": {
+        "walk": 30
+      },
+      "ability_score_increase": [
+        {
+          "ability": "str",
+          "value": 1
+        },
+        {
+          "ability": "dex",
+          "value": 1
+        },
+        {
+          "ability": "con",
+          "value": 1
+        },
+        {
+          "ability": "int",
+          "value": 1
+        },
+        {
+          "ability": "wis",
+          "value": 1
+        },
+        {
+          "ability": "cha",
+          "value": 1
+        }
+      ],
+      "languages": [
+        "common"
+      ],
+      "extra_language_count": 1,
+      "language_desc": {
+        "uk": "Ви можете розмовляти, читати та писати Спільною мовою та ще однією мовою на ваш вибір. Люди зазвичай вивчають мови інших народів, з якими вони мають справу, включаючи рідкісні діалекти. Вони люблять вкраплювати у свою мову слова, запозичені з інших мов: орочі прокльони, ельфійські музичні вирази, дварфійські військові фрази тощо.",
+        "ru": "Вы можете говорить, читать и писать на Общем и еще одном языке на ваш выбор. Люди обычно учат языки других народов, с которыми они имеют дело, включая редкие диалекты. Они любят вкраплять в свою речь слова, заимствованные из других языков: орочьи проклятья, эльфийские музыкальные выражения, дварфские военные фразы и так далее.",
+        "en": "You can speak, read, and write Common and one extra language of your choice. Humans typically learn the languages of other peoples they deal with, including obscure dialects. They are fond of sprinkling their speech with words borrowed from other tongues: Orc curses, Elvish musical expressions, Dwarvish military phrases, and so on."
+      },
+      "vision": {},
+      "traits": [],
+      "alignment_description": {
+        "uk": "Люди не мають схильності до певного світогляду. Серед них зустрічаються як найкращі, так і найгірші.",
+        "ru": "Люди не имеют склонности к определенному мировоззрению. Среди них встречаются как лучшие, так и худшие представители.",
+        "en": "Humans tend toward no particular alignment. The best and the worst are found among them."
+      },
+      "age_description": {
+        "uk": "Люди стають дорослими ближче до 20 років і живуть менше століття.",
+        "ru": "Люди становятся взрослыми ближе к 20 годам и живут меньше столетия.",
+        "en": "Humans reach adulthood in their late teens and live less than a century."
+      },
+      "description": {
+        "uk": "## Риси людини\nПро людей важко робити узагальнення, але ваш персонаж-людина має ці риси.",
+        "ru": "## Черты человека\nО людях трудно делать обобщения, но ваш персонаж-человек обладает этими чертами.",
+        "en": "## Human Traits\nIt's hard to make generalizations about humans, but your human character has these traits."
+      },
+      "lore": {
+        "uk": "Там, де інші раси тримаються за традиції століть, люди змінюють світ швидко — і не завжди дбайливо. Саме вони першими перетинають кордони, змішують культури і мови, стають послами, мореплавцями та першопрохідцями. Універсальність тіла й розуму робить їх здатними до будь-якої професії: людина може бути знаменитим лучником, видатним чарівником або мовчазним вбивцею з однаковою ймовірністю.",
+        "ru": "Там, где другие народы веками хранят традиции, люди меняют мир стремительно — и не всегда бережно. Именно они первыми пересекают границы, смешивают культуры и становятся послами, мореплавателями и первопроходцами. Универсальность тела и разума позволяет им преуспеть в любой профессии: человек с одинаковой вероятностью может стать прославленным лучником, выдающимся волшебником или молчаливым убийцей.",
+        "en": "Where other peoples cling to centuries of tradition, humans reshape the world quickly — not always gently. They're the first to cross borders, blend cultures, and become envoys, sailors, and pioneers."
+      },
+      "physical_description": null,
+      "personality_hint": {
+        "uk": "Різноманітні й адаптивні. Серед людей є і честолюбні герої, і жорстокі тирани — характер визначається вихованням, а не кровʼю.",
+        "ru": "Разнообразные и адаптивные. Среди людей встречаются как честолюбивые герои, так и жестокие тираны — характер определяется воспитанием, а не кровью.",
+        "en": "Varied and adaptive — character is shaped by upbringing, not blood."
+      },
+      "suggested_classes": [],
+      "short_description": {
+        "uk": "Найчисленніший і найамбітніший народ у більшості світів. Люди живуть недовго за мірками ельфів чи дварфів, тому встигають за одне покоління зробити те, на що інші витрачають століття — будують королівства, торгові імперії та міста, які стають осердям цивілізації."
+      }
+    },
+    {
+      "id": "dragonborn",
+      "name": {
+        "uk": "Дракононароджений",
+        "ru": "Драконорожденный",
+        "en": "Dragonborn"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "playable",
+        "race"
+      ],
+      "version": 1,
+      "created_at": "2026-05-11T21:19:18Z",
+      "updated_at": "2026-05-11T21:19:18Z",
+      "ruleset": "2014",
+      "is_subrace": false,
+      "parent_race_id": null,
+      "size": "medium",
+      "size_description": {
+        "uk": "Дракононароджені вищі та важчі за людей, їхній зріст значно перевищує 6 футів (180 см), а середня вага становить майже 250 фунтів (113 кг). Ваш розмір — Середній.",
+        "ru": "Драконорожденные выше и тяжелее людей, их рост значительно превышает 6 футов (180 см), а средний вес составляет почти 250 фунтов (113 кг). Ваш размер — Средний.",
+        "en": "Dragonborn are taller and heavier than humans, standing well over 6 feet tall and averaging almost 250 pounds. Your size is Medium."
+      },
+      "speed": {
+        "walk": 30
+      },
+      "ability_score_increase": [
+        {
+          "ability": "str",
+          "value": 2
+        },
+        {
+          "ability": "cha",
+          "value": 1
+        }
+      ],
+      "languages": [
+        "common",
+        "draconic"
+      ],
+      "language_desc": {
+        "uk": "Ви можете розмовляти, читати та писати Спільною мовою та Драконячою. Драконяча вважається однією з найдавніших мов і часто використовується у вивченні магії. Для більшості інших істот ця мова звучить різко і містить багато твердих приголосних та шиплячих звуків.",
+        "ru": "Вы можете говорить, читать и писать на Общем и Драконьем языках. Драконий считается одним из старейших языков и часто используется в изучении магии. Для большинства других существ этот язык звучит резко и включает в себя множество твердых согласных и шипящих звуков.",
+        "en": "You can speak, read, and write Common and Draconic. Draconic is thought to be one of the oldest languages and is often used in the study of magic. The language sounds harsh to most other creatures and includes numerous hard consonants and sibilants."
+      },
+      "vision": {},
+      "traits": [
+        {
+          "id": "draconic-ancestry",
+          "name": {
+            "uk": "Драконяча родословна",
+            "ru": "Драконье наследие",
+            "en": "Draconic Ancestry"
+          },
+          "description": {
+            "uk": "Ви маєте драконячу родословну. Оберіть один тип дракона з таблиці «Драконяча родословна». Ваша зброя подиху та опір до шкоди визначаються типом дракона, як показано в таблиці.",
+            "ru": "У вас есть драконье наследие. Выберите один тип дракона из таблицы «Драконье наследие». Ваше оружие дыхания и сопротивление урону определяются типом дракона, как показано в таблице.",
+            "en": "You have draconic ancestry. Choose one type of dragon from the Draconic Ancestry table. Your breath weapon and damage resistance are determined by the dragon type, as shown in the table."
+          }
+        },
+        {
+          "id": "breath-weapon",
+          "name": {
+            "uk": "Зброя подиху",
+            "ru": "Оружие дыхания",
+            "en": "Breath Weapon"
+          },
+          "description": {
+            "uk": "Ви можете використати свою дію, щоб видихнути руйнівну енергію. Ваша драконяча родословна визначає розмір, форму та тип шкоди видиху.\n\nКоли ви використовуєте зброю подиху, кожна істота в зоні видиху повинна зробити рятівний кидок, тип якого визначається вашою драконячою родословною. Складність (DC) цього рятівного кидка дорівнює 8 + ваш модифікатор Статури + ваш бонус майстерності. Істота отримує 2d6 шкоди у разі провалу і вдвічі менше у разі успіху. Шкода зростає до 3d6 на 6-му рівні, 4d6 на 11-му рівні та 5d6 на 16-му рівні.\n\nВикориставши зброю подиху, ви не можете зробити це знову, поки не завершите короткий або тривалий відпочинок.",
+            "ru": "Вы можете использовать свое действие, чтобы выдохнуть разрушительную энергию. Ваше драконье наследие определяет размер, форму и тип урона выдоха.\n\nКогда вы используете оружие дыхания, каждое существо в области выдоха должно совершить спасбросок, тип которого определяется вашим драконьим наследием. Сложность (Сл) этого спасброска равна 8 + ваш модификатор Телосложения + ваш бонус мастерства. Существо получает 2d6 урона при провале и вдвое меньше при успехе. Урон увеличивается до 3d6 на 6-м уровне, 4d6 на 11-м уровне и 5d6 на 16-м уровне.\n\nИспользовав оружие дыхания, вы не можете сделать это снова, пока не завершите короткий или длинный отдых.",
+            "en": "You can use your action to exhale destructive energy. Your draconic ancestry determines the size, shape, and damage type of the exhalation.\n\nWhen you use your breath weapon, each creature in the area of the exhalation must make a saving throw, the type of which is determined by your draconic ancestry. The DC for this saving throw equals 8 + your Constitution modifier + your proficiency bonus. A creature takes 2d6 damage on a failed save, and half as much damage on a successful one. The damage increases to 3d6 at 6th level, 4d6 at 11th level, and 5d6 at 16th level.\n\nAfter you use your breath weapon, you cannot use it again until you complete a short or long rest."
+          }
+        },
+        {
+          "id": "damage-resistance",
+          "name": {
+            "uk": "Опір до шкоди",
+            "ru": "Сопротивление урону",
+            "en": "Damage Resistance"
+          },
+          "description": {
+            "uk": "Ви маєте опір до типу шкоди, пов'язаного з вашою драконячою родословною.",
+            "ru": "У вас есть сопротивление к типу урона, связанному с вашим драконьим наследием.",
+            "en": "You have resistance to the damage type associated with your draconic ancestry."
+          }
+        }
+      ],
+      "alignment_description": {
+        "uk": "Дракононароджені схильні до крайнощів, роблячи свідомий вибір на користь тієї чи іншої сторони у космічній війні між добром і злом. Більшість дракононароджених добрі, але ті, хто стає на бік зла, можуть бути жахливими лиходіями.",
+        "ru": "Драконорожденные склонны к крайностям, делая сознательный выбор в пользу той или иной стороны в космической войне между добром и злом. Большинство драконорожденных добрые, но те, кто встает на сторону зла, могут быть ужасными злодеями.",
+        "en": "Dragonborn tend to extremes, making a conscious choice for one side or the other in the cosmic war between good and evil. Most dragonborn are good, but those who side with evil can be terrible villains."
+      },
+      "age_description": {
+        "uk": "Молоді дракононароджені ростуть швидко. Вони починають ходити вже через кілька годин після вилуплення, до 3 років досягають розмірів і розвитку 10-річної людської дитини, а до 15 років стають дорослими. Вони живуть близько 80 років.",
+        "ru": "Молодые драконорожденные растут быстро. Они начинают ходить уже через несколько часов после вылупления, к 3 годам достигают размеров и развития 10-летнего человеческого ребенка, а к 15 годам становятся взрослыми. Они живут около 80 лет.",
+        "en": "Young dragonborn grow quickly. They walk hours after hatching, attain the size and development of a 10-year-old human child by the age of 3, and reach adulthood by 15. They live to be around 80."
+      },
+      "description": {
+        "uk": "## Риси дракононародженого\nВаша драконяча спадщина проявляється в різноманітних рисах, які ви поділяєте з іншими дракононародженими.",
+        "ru": "## Черты драконорожденного\nВаше драконье наследие проявляется в различных чертах, которые вы разделяете с другими драконорожденными.",
+        "en": "## Dragonborn Traits\nYour draconic heritage manifests in a variety of traits you share with other dragonborn."
+      },
+      "lore": null,
+      "physical_description": null,
+      "personality_hint": null,
+      "suggested_classes": []
+    },
+    {
+      "id": "gnome",
+      "name": {
+        "uk": "Гном",
+        "ru": "Гном",
+        "en": "Gnome"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "playable",
+        "race"
+      ],
+      "version": 1,
+      "created_at": "2026-05-11T21:19:18Z",
+      "updated_at": "2026-05-11T21:19:18Z",
+      "ruleset": "2014",
+      "is_subrace": false,
+      "parent_race_id": null,
+      "size": "small",
+      "size_description": {
+        "uk": "Зріст гномів становить від 3 до 4 футів (90–120 см), а середня вага — близько 40 фунтів (18 кг). Ваш розмір — Малий.",
+        "ru": "Рост гномов составляет от 3 до 4 футов (90–120 см), а средний вес — около 40 фунтов (18 кг). Ваш размер — Маленький.",
+        "en": "Gnomes are between 3 and 4 feet tall and average about 40 pounds. Your size is Small."
+      },
+      "speed": {
+        "walk": 30
+      },
+      "ability_score_increase": [
+        {
+          "ability": "int",
+          "value": 2
+        }
+      ],
+      "languages": [
+        "common",
+        "gnomish"
+      ],
+      "language_desc": {
+        "uk": "Ви можете розмовляти, читати та писати Спільною мовою та Гномською. Гномська мова, яка використовує дварфійське письмо, відома своїми технічними трактатами та каталогами знань про світ природи.",
+        "ru": "Вы можете говорить, читать и писать на Общем и Гномьем языках. Гномий язык, использующий дварфское письмо, славится своими техническими трактатами и каталогами знаний о природном мире.",
+        "en": "You can speak, read, and write Common and Gnomish. The Gnomish language, which uses the Dwarvish script, is renowned for its technical treatises and its catalogs of knowledge about the natural world."
+      },
+      "vision": {
+        "darkvision": 60
+      },
+      "traits": [
+        {
+          "id": "darkvision",
+          "name": {
+            "uk": "Темнозір",
+            "ru": "Темное зрение",
+            "en": "Darkvision"
+          },
+          "description": {
+            "uk": "Ви маєте чудовий зір у темряві та за слабкого освітлення. У межах 60 футів (18 м) ви бачите при слабкому світлі так, ніби це яскраве світло, а в темряві — як при слабкому світлі. У темряві ви не розрізняєте кольори, лише відтінки сірого.",
+            "ru": "Вы обладаете превосходным зрением в темноте и в условиях слабой освещенности. В пределах 60 футов (18 м) вы видите при слабом свете так, как если бы это был яркий свет, и в темноте так, как если бы это был слабый свет. В темноте вы не различаете цвета, только оттенки серого.",
+            "en": "You have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You cannot discern color in darkness, only shades of gray."
+          }
+        },
+        {
+          "id": "gnome-cunning",
+          "name": {
+            "uk": "Гномська хитрість",
+            "ru": "Гномья хитрость",
+            "en": "Gnome Cunning"
+          },
+          "description": {
+            "uk": "Ви маєте перевагу на всі рятівні кидки Інтелекту, Мудрості та Харизми проти магії.",
+            "ru": "Вы совершаете с преимуществом все спасброски Интеллекта, Мудрости и Харизмы против магии.",
+            "en": "You have advantage on all Intelligence, Wisdom, and Charisma saving throws against magic."
+          }
+        }
+      ],
+      "alignment_description": {
+        "uk": "Гноми найчастіше добрі. Ті, хто схиляється до закону — це мудреці, інженери, дослідники, науковці, розслідувачі або винахідники. Ті, хто схиляється до хаосу — менестрелі, трюкачі, мандрівники або химерні ювеліри. Гноми добросерді, і навіть трюкачі серед них скоріше грайливі, ніж злі.",
+        "ru": "Гномы чаще всего добрые. Те, кто склоняется к закону — это мудрецы, инженеры, исследователи, ученые, следователи или изобретатели. Те, кто склоняется к хаосу — менестрели, трюкачи, путешественники или причудливые ювелиры. Гномы добросердечны, и даже трюкачи среди них скорее игривы, чем злы.",
+        "en": "Gnomes are most often good. Those who tend toward law are sages, engineers, researchers, scholars, investigators, or inventors. Those who tend toward chaos are minstrels, tricksters, wanderers, or fanciful jewelers. Gnomes are good-hearted, and even the tricksters among them are more playful than vicious."
+      },
+      "age_description": {
+        "uk": "Гноми дорослішають так само швидко, як і люди, і зазвичай починають доросле життя приблизно у віці 40 років. Вони можуть жити від 350 до майже 500 років.",
+        "ru": "Гномы взрослеют с той же скоростью, что и люди, и обычно начинают взрослую жизнь примерно к 40 годам. Они могут жить от 350 до почти 500 лет.",
+        "en": "Gnomes mature at the same rate humans do, and most are expected to settle down into an adult life by around age 40. They can live 350 to almost 500 years."
+      },
+      "description": {
+        "uk": "## Риси гнома\nВаш персонаж-гном має певні характеристики, спільні з усіма іншими гномами.",
+        "ru": "## Черты гнома\nВаш персонаж-гном обладает определенными характеристиками, общими со всеми остальными гномами.",
+        "en": "## Gnome Traits\nYour gnome character has certain characteristics in common with all other gnomes."
+      },
+      "lore": null,
+      "physical_description": null,
+      "personality_hint": null,
+      "suggested_classes": []
+    },
+    {
+      "id": "half-elf",
+      "name": {
+        "uk": "Напівельф",
+        "ru": "Полуэльф",
+        "en": "Half-Elf"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "playable",
+        "race"
+      ],
+      "version": 1,
+      "created_at": "2026-05-11T21:19:18Z",
+      "updated_at": "2026-05-11T21:19:18Z",
+      "ruleset": "2014",
+      "is_subrace": false,
+      "parent_race_id": null,
+      "size": "medium",
+      "size_description": {
+        "uk": "Напівельфи приблизно такого ж зросту, як і люди, від 5 до 6 футів (150–180 см). Ваш розмір — Середній.",
+        "ru": "Полуэльфы примерно того же роста, что и люди, от 5 до 6 футов (150–180 см). Ваш размер — Средний.",
+        "en": "Half-elves are about the same size as humans, ranging from 5 to 6 feet tall. Your size is Medium."
+      },
+      "speed": {
+        "walk": 30
+      },
+      "ability_score_increase": [
+        {
+          "ability": "cha",
+          "value": 2
+        },
+        {
+          "choice": {
+            "count": 2,
+            "value": 1,
+            "from": [
+              "str",
+              "dex",
+              "con",
+              "int",
+              "wis"
+            ]
+          }
+        }
+      ],
+      "languages": [
+        "common",
+        "elvish"
+      ],
+      "extra_language_count": 1,
+      "language_desc": {
+        "uk": "Ви можете розмовляти, читати та писати Спільною мовою, Ельфійською та ще однією мовою на ваш вибір.",
+        "ru": "Вы можете говорить, читать и писать на Общем, Эльфийском и еще одном языке на ваш выбор.",
+        "en": "You can speak, read, and write Common, Elvish, and one extra language of your choice."
+      },
+      "vision": {
+        "darkvision": 60
+      },
+      "traits": [
+        {
+          "id": "darkvision",
+          "name": {
+            "uk": "Темнозір",
+            "ru": "Темное зрение",
+            "en": "Darkvision"
+          },
+          "description": {
+            "uk": "Ви маєте чудовий зір у темряві та за слабкого освітлення. У межах 60 футів (18 м) ви бачите при слабкому світлі так, ніби це яскраве світло, а в темряві — як при слабкому світлі. У темряві ви не розрізняєте кольори, лише відтінки сірого.",
+            "ru": "Вы обладаете превосходным зрением в темноте и в условиях слабой освещенности. В пределах 60 футов (18 м) вы видите при слабом свете так, как если бы это был яркий свет, и в темноте так, как если бы это был слабый свет. В темноте вы не различаете цвета, только оттенки серого.",
+            "en": "You have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You cannot discern color in darkness, only shades of gray."
+          }
+        },
+        {
+          "id": "fey-ancestry",
+          "name": {
+            "uk": "Фейська родословна",
+            "ru": "Наследие фей",
+            "en": "Fey Ancestry"
+          },
+          "description": {
+            "uk": "Ви маєте перевагу на рятівні кидки проти зачарування, а магія не може вас приспати.",
+            "ru": "Вы совершаете с преимуществом спасброски от очарования, и магия не может вас усыпить.",
+            "en": "You have advantage on saving throws against being charmed, and magic cannot put you to sleep."
+          }
+        },
+        {
+          "id": "skill-versatility",
+          "name": {
+            "uk": "Універсальність навичок",
+            "ru": "Универсальность навыков",
+            "en": "Skill Versatility"
+          },
+          "description": {
+            "uk": "Ви отримуєте володіння двома навичками на ваш вибір.",
+            "ru": "Вы получаете владение двумя навыками на ваш выбор.",
+            "en": "You gain proficiency in two skills of your choice."
+          }
+        }
+      ],
+      "alignment_description": {
+        "uk": "Напівельфи поділяють хаотичну схильність своєї ельфійської спадщини. Вони цінують як особисту свободу, так і творче самовираження, не виявляючи ні любові до лідерів, ні бажання мати послідовників. Вони не люблять правила, обурюються вимогам інших і іноді виявляються ненадійними або, принаймні, непередбачуваними.",
+        "ru": "Полуэльфы разделяют хаотичную склонность своего эльфийского наследия. Они ценят как личную свободу, так и творческое самовыражение, не проявляя ни любви к лидерам, ни желания иметь последователей. Они тяготятся правилами, возмущаются требованиями других и иногда оказываются ненадежными или, по крайней мере, непредсказуемыми.",
+        "en": "Half-elves share the chaotic bent of their elven heritage. They value both personal freedom and creative expression, demonstrating neither love of leaders nor desire for followers. They chafe at rules, resent others' demands, and sometimes prove unreliable, or at least unpredictable."
+      },
+      "age_description": {
+        "uk": "Напівельфи дорослішають так само швидко, як і люди, і досягають зрілості приблизно у 20 років. Проте вони живуть набагато довше за людей, часто понад 180 років.",
+        "ru": "Полуэльфы взрослеют с той же скоростью, что и люди, и достигают зрелости примерно к 20 годам. Однако они живут намного дольше людей, часто превышая 180 лет.",
+        "en": "Half-elves mature at the same rate humans do and reach adulthood around the age of 20. They live much longer than humans, however, often exceeding 180 years."
+      },
+      "description": {
+        "uk": "## Риси напівельфа\nВаш персонаж-напівельф має деякі якості, спільні з ельфами, і деякі, що є унікальними для напівельфів.",
+        "ru": "## Черты полуэльфа\nВаш персонаж-полуэльф обладает некоторыми качествами, общими с эльфами, и некоторыми, уникальными для полуэльфов.",
+        "en": "## Half-Elf Traits\nYour half-elf character has some qualities in common with elves and some that are unique to half-elves."
+      },
+      "lore": null,
+      "physical_description": null,
+      "personality_hint": null,
+      "suggested_classes": []
+    },
+    {
+      "id": "half-orc",
+      "name": {
+        "uk": "Напіворк",
+        "ru": "Полуорк",
+        "en": "Half-Orc"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "playable",
+        "race"
+      ],
+      "version": 1,
+      "created_at": "2026-05-11T21:19:18Z",
+      "updated_at": "2026-05-11T21:19:18Z",
+      "ruleset": "2014",
+      "is_subrace": false,
+      "parent_race_id": null,
+      "size": "medium",
+      "size_description": {
+        "uk": "Напіворки трохи більші та масивніші за людей, їхній зріст становить від 5 до понад 6 футів (150–180 см). Ваш розмір — Середній.",
+        "ru": "Полуорки немного крупнее и массивнее людей, их рост составляет от 5 до более чем 6 футов (150–180 см). Ваш размер — Средний.",
+        "en": "Half-orcs are somewhat larger and bulkier than humans, and they range from 5 to well over 6 feet tall. Your size is Medium."
+      },
+      "speed": {
+        "walk": 30
+      },
+      "ability_score_increase": [
+        {
+          "ability": "str",
+          "value": 2
+        },
+        {
+          "ability": "con",
+          "value": 1
+        }
+      ],
+      "languages": [
+        "common",
+        "orc"
+      ],
+      "language_desc": {
+        "uk": "Ви можете розмовляти, читати та писати Спільною мовою та Орочою. Ороча — це різка, скрегітлива мова з твердими приголосними. Вона не має власного письма, але використовує дварфійський алфавіт.",
+        "ru": "Вы можете говорить, читать и писать на Общем и Орочьем языках. Орочий — это резкий, скрежещущий язык с твердыми согласными. У него нет собственной письменности, но он использует дварфский алфавит.",
+        "en": "You can speak, read, and write Common and Orc. Orc is a harsh, grating language with hard consonants. It has no script of its own but is written in the Dwarvish script."
+      },
+      "vision": {
+        "darkvision": 60
+      },
+      "traits": [
+        {
+          "id": "darkvision",
+          "name": {
+            "uk": "Темнозір",
+            "ru": "Темное зрение",
+            "en": "Darkvision"
+          },
+          "description": {
+            "uk": "Ви маєте чудовий зір у темряві та за слабкого освітлення. У межах 60 футів (18 м) ви бачите при слабкому світлі так, ніби це яскраве світло, а в темряві — як при слабкому світлі. У темряві ви не розрізняєте кольори, лише відтінки сірого.",
+            "ru": "Вы обладаете превосходным зрением в темноте и в условиях слабой освещенности. В пределах 60 футов (18 м) вы видите при слабом свете так, как если бы это был яркий свет, и в темноте так, как если бы это был слабый свет. В темноте вы не различаете цвета, только оттенки серого.",
+            "en": "You have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You cannot discern color in darkness, only shades of gray."
+          }
+        },
+        {
+          "id": "savage-attacks",
+          "name": {
+            "uk": "Дикі атаки",
+            "ru": "Дикие атаки",
+            "en": "Savage Attacks"
+          },
+          "description": {
+            "uk": "Коли ви завдаєте критичного удару атакою ближнього бою, ви можете кинути одну з кісток шкоди зброї ще один раз і додати результат до додаткової шкоди від критичного удару.",
+            "ru": "Когда вы наносите критический удар атакой ближнего боя, вы можете бросить одну из костей урона оружия еще один раз и добавить результат к дополнительному урону от критического удара.",
+            "en": "When you score a critical hit with a melee weapon attack, you can roll one of the weapon's damage dice one additional time and add it to the extra damage of the critical hit."
+          }
+        },
+        {
+          "id": "relentless-endurance",
+          "name": {
+            "uk": "Незламна витривалість",
+            "ru": "Непоколебимая стойкость",
+            "en": "Relentless Endurance"
+          },
+          "description": {
+            "uk": "Якщо ваші очки життя опускаються до 0, але ви не гинете миттєво, ви можете замість цього залишити собі 1 очко життя. Ви не можете використати цю особливість знову, поки не завершите тривалий відпочинок.",
+            "ru": "Если ваши хиты опускаются до 0, но вы не погибаете мгновенно, вы можете вместо этого оставить себе 1 хит. Вы не можете использовать эту особенность снова, пока не завершите длинный отдых.",
+            "en": "When you are reduced to 0 hit points but not killed outright, you can drop to 1 hit point instead. you cannot use this feature again until you finish a long rest."
+          }
+        },
+        {
+          "id": "menacing",
+          "name": {
+            "uk": "Загрозливість",
+            "ru": "Угрожающий вид",
+            "en": "Menacing"
+          },
+          "description": {
+            "uk": "Ви отримуєте володіння навичкою Залякування.",
+            "ru": "Вы получаете владение навыком Запугивание.",
+            "en": "You gain proficiency in the Intimidation skill."
+          }
+        }
+      ],
+      "alignment_description": {
+        "uk": "Напіворки успадковують схильність до хаосу від своїх орочих батьків і не мають сильної схильності до добра. Напіворки, виховані серед орків і готові прожити життя серед них, зазвичай злі.",
+        "ru": "Полуорки наследуют склонность к хаосу от своих орочьих родителей и не имеют сильной склонности к добру. Полуорки, воспитанные среди орков и готовые прожить жизнь среди них, обычно злые.",
+        "en": "Half-orcs inherit a tendency toward chaos from their orc parents and are not strongly inclined toward good. Half-orcs raised among orcs and willing to live out their lives among them are usually evil."
+      },
+      "age_description": {
+        "uk": "Напіворки дорослішають трохи швидше за людей, досягаючи зрілості приблизно у 14 років. Вони старіють помітно швидше і рідко живуть довше 75 років.",
+        "ru": "Полуорки взрослеют немного быстрее людей, достигая зрелости примерно к 14 годам. Они стареют заметно быстрее и редко живут дольше 75 лет.",
+        "en": "Half-orcs mature a little faster than humans, reaching adulthood around age 14. They age noticeably faster and rarely live longer than 75 years."
+      },
+      "description": {
+        "uk": "## Риси напіворка\nВаш персонаж-напіворк має певні риси, що походять від вашого орочого предка.",
+        "ru": "## Черты полуорка\nВаш персонаж-полуорк обладает определенными чертами, происходящими от вашего орочьего предка.",
+        "en": "## Half-Orc Traits\nYour half-orc character has certain traits deriving from your orc ancestry."
+      },
+      "lore": null,
+      "physical_description": null,
+      "personality_hint": null,
+      "suggested_classes": []
+    },
+    {
+      "id": "tiefling",
+      "name": {
+        "uk": "Тіфлінґ",
+        "ru": "Тифлинг",
+        "en": "Tiefling"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "playable",
+        "race"
+      ],
+      "version": 1,
+      "created_at": "2026-05-11T21:19:18Z",
+      "updated_at": "2026-05-11T21:19:18Z",
+      "ruleset": "2014",
+      "is_subrace": false,
+      "parent_race_id": null,
+      "size": "medium",
+      "size_description": {
+        "uk": "Тіфлінґи мають приблизно такий же зріст і статуру, як і люди. Ваш розмір — Середній.",
+        "ru": "Тифлинги имеют примерно тот же рост и телосложение, что и люди. Ваш размер — Средний.",
+        "en": "Tieflings are about the same size and build as humans. Your size is Medium."
+      },
+      "speed": {
+        "walk": 30
+      },
+      "ability_score_increase": [
+        {
+          "ability": "int",
+          "value": 1
+        },
+        {
+          "ability": "cha",
+          "value": 2
+        }
+      ],
+      "languages": [
+        "common",
+        "infernal"
+      ],
+      "language_desc": {
+        "uk": "Ви можете розмовляти, читати та писати Спільною мовою та Інфернальною.",
+        "ru": "Вы можете говорить, читать и писать на Общем и Инфернальном языках.",
+        "en": "You can speak, read, and write Common and Infernal."
+      },
+      "vision": {
+        "darkvision": 60
+      },
+      "traits": [
+        {
+          "id": "darkvision",
+          "name": {
+            "uk": "Темнозір",
+            "ru": "Темное зрение",
+            "en": "Darkvision"
+          },
+          "description": {
+            "uk": "Ви маєте чудовий зір у темряві та за слабкого освітлення. У межах 60 футів (18 м) ви бачите при слабкому світлі так, ніби це яскраве світло, а в темряві — як при слабкому світлі. У темряві ви не розрізняєте кольори, лише відтінки сірого.",
+            "ru": "Вы обладаете превосходным зрением в темноте и в условиях слабой освещенности. В пределах 60 футов (18 м) вы видите при слабом свете так, как если бы это был яркий свет, и в темноте так, как если бы это был слабый свет. В темноте вы не различаете цвета, только оттенки серого.",
+            "en": "You have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You cannot discern color in darkness, only shades of gray."
+          }
+        },
+        {
+          "id": "hellish-resistance",
+          "name": {
+            "uk": "Пекельний опір",
+            "ru": "Адское сопротивление",
+            "en": "Hellish Resistance"
+          },
+          "description": {
+            "uk": "Ви маєте опір до шкоди вогнем.",
+            "ru": "У вас есть сопротивление к урону огнем.",
+            "en": "You have resistance to fire damage."
+          }
+        },
+        {
+          "id": "infernal-legacy",
+          "name": {
+            "uk": "Інфернальна спадщина",
+            "ru": "Инфернальное наследие",
+            "en": "Infernal Legacy"
+          },
+          "description": {
+            "uk": "Ви знаєте замовляння «тавматургія» (thaumaturgy). Коли ви досягаєте 3-го рівня, ви можете один раз накласти заклинання «пекельна відплата» (hellish rebuke) як заклинання 2-го рівня за допомогою цієї риси; ви відновлюєте цю здатність після завершення тривалого відпочинку. Коли ви досягаєте 5-го рівня, ви можете один раз накласти заклинання «темрява» (darkness) за допомогою цієї риси; ви відновлюєте цю здатність після завершення тривалого відпочинку. Харизма є вашою базовою характеристикою для накладання цих заклинань.",
+            "ru": "Вы знаете заговор «тауматургия» (thaumaturgy). Когда вы достигаете 3-го уровня, вы можете один раз наложить заклинание «адское возмездие» (hellish rebuke) как заклинание 2-го уровня с помощью этой черты; вы восстанавливаете эту способность после завершения длинного отдыха. Когда вы достигаете 5-го уровня, вы можете один раз наложить заклинание «тьма» (darkness) с помощью этой черты; вы восстанавливаете эту способность после завершения длинного отдыха. Харизма является вашей базовой характеристикой для наложения этих заклинаний.",
+            "en": "You know the thaumaturgy cantrip. When you reach 3rd level, you can cast the hellish rebuke spell as a 2nd-level spell once with this trait and regain the ability to do so when you finish a long rest. When you reach 5th level, you can cast the darkness spell once with this trait and regain the ability to do so when you finish a long rest. Charisma is your spellcasting ability for these spells."
+          }
+        }
+      ],
+      "alignment_description": {
+        "uk": "Тіфлінґи можуть не мати вродженої схильності до зла, але багато з них стають на цей шлях. Незалежно від того, злі вони чи ні, незалежна природа схиляє багатьох тіфлінґів до хаотичного світогляду.",
+        "ru": "Тифлинги могут не иметь врожденной склонности к злу, но многие из них встают на этот путь. Независимо от того, злы они или нет, независимая природа склоняет многих тифлингов к хаотичному мировоззрению.",
+        "en": "Tieflings might not have an innate tendency toward evil, but many of them end up there. Evil or not, an independent nature inclines many tieflings toward a chaotic alignment."
+      },
+      "age_description": {
+        "uk": "Тіфлінґи дорослішають так само швидко, як і люди, але живуть на кілька років довше.",
+        "ru": "Тифлинги взрослеют с той же скоростью, что и люди, но живут на несколько лет дольше.",
+        "en": "Tieflings mature at the same rate as humans but live a few years longer."
+      },
+      "description": {
+        "uk": "## Риси тіфлінґа\nТіфлінґи мають певні расові риси, що є результатом їхнього інфернального походження.",
+        "ru": "## Черты тифлинга\nТифлинги обладают определенными расовыми чертами, ставшими результатом их инфернального происхождения.",
+        "en": "## Tiefling Traits\nTieflings share certain racial traits as a result of their infernal descent."
+      },
+      "lore": null,
+      "physical_description": null,
+      "personality_hint": null,
+      "suggested_classes": []
+    }
+  ]
+}

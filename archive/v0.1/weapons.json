@@ -1,0 +1,393 @@
+{
+  "schema_version": 1,
+  "data_version": 1,
+  "updated_at": "2026-05-11",
+  "languages": ["uk", "ru", "en"],
+  "items": [
+    {
+      "id": "club",
+      "name": { "uk": "Булава", "ru": "Дубина", "en": "Club" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "simple", "range_type": "melee",
+      "damage": { "dice": "1d4", "type": "bludgeoning" },
+      "weight_lb": 2, "cost": { "value": 1, "currency": "sp" },
+      "properties": ["light"],
+      "tags": ["simple", "melee"]
+    },
+    {
+      "id": "dagger",
+      "name": { "uk": "Кинджал", "ru": "Кинжал", "en": "Dagger" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "simple", "range_type": "melee",
+      "damage": { "dice": "1d4", "type": "piercing" },
+      "weight_lb": 1, "cost": { "value": 2, "currency": "gp" },
+      "properties": ["finesse", "light", "thrown"],
+      "range_ft": { "normal": 20, "long": 60 },
+      "tags": ["simple", "melee", "thrown"]
+    },
+    {
+      "id": "greatclub",
+      "name": { "uk": "Велика булава", "ru": "Большая дубина", "en": "Greatclub" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "simple", "range_type": "melee",
+      "damage": { "dice": "1d8", "type": "bludgeoning" },
+      "weight_lb": 10, "cost": { "value": 2, "currency": "sp" },
+      "properties": ["two-handed"],
+      "tags": ["simple", "melee", "two-handed"]
+    },
+    {
+      "id": "handaxe",
+      "name": { "uk": "Ручна сокира", "ru": "Ручной топор", "en": "Handaxe" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "simple", "range_type": "melee",
+      "damage": { "dice": "1d6", "type": "slashing" },
+      "weight_lb": 2, "cost": { "value": 5, "currency": "gp" },
+      "properties": ["light", "thrown"],
+      "range_ft": { "normal": 20, "long": 60 },
+      "tags": ["simple", "melee", "thrown"]
+    },
+    {
+      "id": "javelin",
+      "name": { "uk": "Дротик (спис)", "ru": "Дротик (копьё)", "en": "Javelin" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "simple", "range_type": "melee",
+      "damage": { "dice": "1d6", "type": "piercing" },
+      "weight_lb": 2, "cost": { "value": 5, "currency": "sp" },
+      "properties": ["thrown"],
+      "range_ft": { "normal": 30, "long": 120 },
+      "tags": ["simple", "melee", "thrown"]
+    },
+    {
+      "id": "light-hammer",
+      "name": { "uk": "Легкий молот", "ru": "Лёгкий молот", "en": "Light Hammer" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "simple", "range_type": "melee",
+      "damage": { "dice": "1d4", "type": "bludgeoning" },
+      "weight_lb": 2, "cost": { "value": 2, "currency": "gp" },
+      "properties": ["light", "thrown"],
+      "range_ft": { "normal": 20, "long": 60 },
+      "tags": ["simple", "melee", "thrown"]
+    },
+    {
+      "id": "mace",
+      "name": { "uk": "Моргенштерн", "ru": "Булава", "en": "Mace" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "simple", "range_type": "melee",
+      "damage": { "dice": "1d6", "type": "bludgeoning" },
+      "weight_lb": 4, "cost": { "value": 5, "currency": "gp" },
+      "properties": [],
+      "tags": ["simple", "melee"]
+    },
+    {
+      "id": "quarterstaff",
+      "name": { "uk": "Бойовий посох", "ru": "Боевой посох", "en": "Quarterstaff" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "simple", "range_type": "melee",
+      "damage": { "dice": "1d6", "type": "bludgeoning" },
+      "versatile_damage": "1d8",
+      "weight_lb": 4, "cost": { "value": 2, "currency": "sp" },
+      "properties": ["versatile"],
+      "tags": ["simple", "melee", "versatile"]
+    },
+    {
+      "id": "sickle",
+      "name": { "uk": "Серп", "ru": "Серп", "en": "Sickle" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "simple", "range_type": "melee",
+      "damage": { "dice": "1d4", "type": "slashing" },
+      "weight_lb": 2, "cost": { "value": 1, "currency": "gp" },
+      "properties": ["light"],
+      "tags": ["simple", "melee"]
+    },
+    {
+      "id": "spear",
+      "name": { "uk": "Спис", "ru": "Копьё", "en": "Spear" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "simple", "range_type": "melee",
+      "damage": { "dice": "1d6", "type": "piercing" },
+      "versatile_damage": "1d8",
+      "weight_lb": 3, "cost": { "value": 1, "currency": "gp" },
+      "properties": ["thrown", "versatile"],
+      "range_ft": { "normal": 20, "long": 60 },
+      "tags": ["simple", "melee", "thrown", "versatile"]
+    },
+    {
+      "id": "crossbow-light",
+      "name": { "uk": "Легкий арбалет", "ru": "Лёгкий арбалет", "en": "Crossbow, Light" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "simple", "range_type": "ranged",
+      "damage": { "dice": "1d8", "type": "piercing" },
+      "weight_lb": 5, "cost": { "value": 25, "currency": "gp" },
+      "properties": ["ammunition", "loading", "two-handed"],
+      "range_ft": { "normal": 80, "long": 320 },
+      "tags": ["simple", "ranged"]
+    },
+    {
+      "id": "dart",
+      "name": { "uk": "Дротик", "ru": "Дротик", "en": "Dart" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "simple", "range_type": "ranged",
+      "damage": { "dice": "1d4", "type": "piercing" },
+      "weight_lb": 0.25, "cost": { "value": 5, "currency": "cp" },
+      "properties": ["finesse", "thrown"],
+      "range_ft": { "normal": 20, "long": 60 },
+      "tags": ["simple", "ranged", "thrown"]
+    },
+    {
+      "id": "shortbow",
+      "name": { "uk": "Короткий лук", "ru": "Короткий лук", "en": "Shortbow" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "simple", "range_type": "ranged",
+      "damage": { "dice": "1d6", "type": "piercing" },
+      "weight_lb": 2, "cost": { "value": 25, "currency": "gp" },
+      "properties": ["ammunition", "two-handed"],
+      "range_ft": { "normal": 80, "long": 320 },
+      "tags": ["simple", "ranged"]
+    },
+    {
+      "id": "sling",
+      "name": { "uk": "Праща", "ru": "Праща", "en": "Sling" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "simple", "range_type": "ranged",
+      "damage": { "dice": "1d4", "type": "bludgeoning" },
+      "weight_lb": 0, "cost": { "value": 1, "currency": "sp" },
+      "properties": ["ammunition"],
+      "range_ft": { "normal": 30, "long": 120 },
+      "tags": ["simple", "ranged"]
+    },
+    {
+      "id": "battleaxe",
+      "name": { "uk": "Бойова сокира", "ru": "Боевой топор", "en": "Battleaxe" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "martial", "range_type": "melee",
+      "damage": { "dice": "1d8", "type": "slashing" },
+      "versatile_damage": "1d10",
+      "weight_lb": 4, "cost": { "value": 10, "currency": "gp" },
+      "properties": ["versatile"],
+      "tags": ["martial", "melee", "versatile"]
+    },
+    {
+      "id": "flail",
+      "name": { "uk": "Ціп", "ru": "Цеп", "en": "Flail" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "martial", "range_type": "melee",
+      "damage": { "dice": "1d8", "type": "bludgeoning" },
+      "weight_lb": 2, "cost": { "value": 10, "currency": "gp" },
+      "properties": [],
+      "tags": ["martial", "melee"]
+    },
+    {
+      "id": "glaive",
+      "name": { "uk": "Глефа", "ru": "Глефа", "en": "Glaive" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "martial", "range_type": "melee",
+      "damage": { "dice": "1d10", "type": "slashing" },
+      "weight_lb": 6, "cost": { "value": 20, "currency": "gp" },
+      "properties": ["heavy", "reach", "two-handed"],
+      "tags": ["martial", "melee", "reach", "two-handed"]
+    },
+    {
+      "id": "greataxe",
+      "name": { "uk": "Велика сокира", "ru": "Большой топор", "en": "Greataxe" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "martial", "range_type": "melee",
+      "damage": { "dice": "1d12", "type": "slashing" },
+      "weight_lb": 7, "cost": { "value": 30, "currency": "gp" },
+      "properties": ["heavy", "two-handed"],
+      "tags": ["martial", "melee", "heavy", "two-handed"]
+    },
+    {
+      "id": "greatsword",
+      "name": { "uk": "Дворучний меч", "ru": "Двуручный меч", "en": "Greatsword" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "martial", "range_type": "melee",
+      "damage": { "dice": "2d6", "type": "slashing" },
+      "weight_lb": 6, "cost": { "value": 50, "currency": "gp" },
+      "properties": ["heavy", "two-handed"],
+      "tags": ["martial", "melee", "heavy", "two-handed"]
+    },
+    {
+      "id": "halberd",
+      "name": { "uk": "Алебарда", "ru": "Алебарда", "en": "Halberd" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "martial", "range_type": "melee",
+      "damage": { "dice": "1d10", "type": "slashing" },
+      "weight_lb": 6, "cost": { "value": 20, "currency": "gp" },
+      "properties": ["heavy", "reach", "two-handed"],
+      "tags": ["martial", "melee", "reach", "two-handed"]
+    },
+    {
+      "id": "lance",
+      "name": { "uk": "Спис кавалерійський", "ru": "Копьё кавалерийское", "en": "Lance" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "martial", "range_type": "melee",
+      "damage": { "dice": "1d12", "type": "piercing" },
+      "weight_lb": 6, "cost": { "value": 10, "currency": "gp" },
+      "properties": ["reach", "special"],
+      "tags": ["martial", "melee", "reach", "mounted"]
+    },
+    {
+      "id": "longsword",
+      "name": { "uk": "Довгий меч", "ru": "Длинный меч", "en": "Longsword" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "martial", "range_type": "melee",
+      "damage": { "dice": "1d8", "type": "slashing" },
+      "versatile_damage": "1d10",
+      "weight_lb": 3, "cost": { "value": 15, "currency": "gp" },
+      "properties": ["versatile"],
+      "tags": ["martial", "melee", "versatile", "sword"]
+    },
+    {
+      "id": "maul",
+      "name": { "uk": "Кувалда", "ru": "Кувалда", "en": "Maul" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "martial", "range_type": "melee",
+      "damage": { "dice": "2d6", "type": "bludgeoning" },
+      "weight_lb": 10, "cost": { "value": 10, "currency": "gp" },
+      "properties": ["heavy", "two-handed"],
+      "tags": ["martial", "melee", "heavy", "two-handed"]
+    },
+    {
+      "id": "morningstar",
+      "name": { "uk": "Зірка ранку", "ru": "Утренняя звезда", "en": "Morningstar" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "martial", "range_type": "melee",
+      "damage": { "dice": "1d8", "type": "piercing" },
+      "weight_lb": 4, "cost": { "value": 15, "currency": "gp" },
+      "properties": [],
+      "tags": ["martial", "melee"]
+    },
+    {
+      "id": "pike",
+      "name": { "uk": "Піка", "ru": "Пика", "en": "Pike" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "martial", "range_type": "melee",
+      "damage": { "dice": "1d10", "type": "piercing" },
+      "weight_lb": 18, "cost": { "value": 5, "currency": "gp" },
+      "properties": ["heavy", "reach", "two-handed"],
+      "tags": ["martial", "melee", "reach", "two-handed"]
+    },
+    {
+      "id": "rapier",
+      "name": { "uk": "Рапіра", "ru": "Рапира", "en": "Rapier" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "martial", "range_type": "melee",
+      "damage": { "dice": "1d8", "type": "piercing" },
+      "weight_lb": 2, "cost": { "value": 25, "currency": "gp" },
+      "properties": ["finesse"],
+      "tags": ["martial", "melee", "finesse", "sword"]
+    },
+    {
+      "id": "scimitar",
+      "name": { "uk": "Шабля", "ru": "Скимитар", "en": "Scimitar" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "martial", "range_type": "melee",
+      "damage": { "dice": "1d6", "type": "slashing" },
+      "weight_lb": 3, "cost": { "value": 25, "currency": "gp" },
+      "properties": ["finesse", "light"],
+      "tags": ["martial", "melee", "finesse", "sword"]
+    },
+    {
+      "id": "shortsword",
+      "name": { "uk": "Короткий меч", "ru": "Короткий меч", "en": "Shortsword" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "martial", "range_type": "melee",
+      "damage": { "dice": "1d6", "type": "piercing" },
+      "weight_lb": 2, "cost": { "value": 10, "currency": "gp" },
+      "properties": ["finesse", "light"],
+      "tags": ["martial", "melee", "finesse", "sword"]
+    },
+    {
+      "id": "trident",
+      "name": { "uk": "Тризуб", "ru": "Трезубец", "en": "Trident" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "martial", "range_type": "melee",
+      "damage": { "dice": "1d6", "type": "piercing" },
+      "versatile_damage": "1d8",
+      "weight_lb": 4, "cost": { "value": 5, "currency": "gp" },
+      "properties": ["thrown", "versatile"],
+      "range_ft": { "normal": 20, "long": 60 },
+      "tags": ["martial", "melee", "thrown", "versatile"]
+    },
+    {
+      "id": "war-pick",
+      "name": { "uk": "Бойова кирка", "ru": "Боевая кирка", "en": "War Pick" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "martial", "range_type": "melee",
+      "damage": { "dice": "1d8", "type": "piercing" },
+      "weight_lb": 2, "cost": { "value": 5, "currency": "gp" },
+      "properties": [],
+      "tags": ["martial", "melee"]
+    },
+    {
+      "id": "warhammer",
+      "name": { "uk": "Бойовий молот", "ru": "Боевой молот", "en": "Warhammer" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "martial", "range_type": "melee",
+      "damage": { "dice": "1d8", "type": "bludgeoning" },
+      "versatile_damage": "1d10",
+      "weight_lb": 2, "cost": { "value": 15, "currency": "gp" },
+      "properties": ["versatile"],
+      "tags": ["martial", "melee", "versatile"]
+    },
+    {
+      "id": "whip",
+      "name": { "uk": "Батіг", "ru": "Кнут", "en": "Whip" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "martial", "range_type": "melee",
+      "damage": { "dice": "1d4", "type": "slashing" },
+      "weight_lb": 3, "cost": { "value": 2, "currency": "gp" },
+      "properties": ["finesse", "reach"],
+      "tags": ["martial", "melee", "finesse", "reach"]
+    },
+    {
+      "id": "crossbow-hand",
+      "name": { "uk": "Ручний арбалет", "ru": "Ручной арбалет", "en": "Crossbow, Hand" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "martial", "range_type": "ranged",
+      "damage": { "dice": "1d6", "type": "piercing" },
+      "weight_lb": 3, "cost": { "value": 75, "currency": "gp" },
+      "properties": ["ammunition", "light", "loading"],
+      "range_ft": { "normal": 30, "long": 120 },
+      "tags": ["martial", "ranged"]
+    },
+    {
+      "id": "crossbow-heavy",
+      "name": { "uk": "Важкий арбалет", "ru": "Тяжёлый арбалет", "en": "Crossbow, Heavy" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "martial", "range_type": "ranged",
+      "damage": { "dice": "1d10", "type": "piercing" },
+      "weight_lb": 18, "cost": { "value": 50, "currency": "gp" },
+      "properties": ["ammunition", "heavy", "loading", "two-handed"],
+      "range_ft": { "normal": 100, "long": 400 },
+      "tags": ["martial", "ranged", "heavy"]
+    },
+    {
+      "id": "longbow",
+      "name": { "uk": "Довгий лук", "ru": "Длинный лук", "en": "Longbow" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "martial", "range_type": "ranged",
+      "damage": { "dice": "1d8", "type": "piercing" },
+      "weight_lb": 2, "cost": { "value": 50, "currency": "gp" },
+      "properties": ["ammunition", "heavy", "two-handed"],
+      "range_ft": { "normal": 150, "long": 600 },
+      "tags": ["martial", "ranged", "heavy"]
+    },
+    {
+      "id": "net",
+      "name": { "uk": "Сітка", "ru": "Сеть", "en": "Net" },
+      "source": { "code": "SRD", "page": 149 },
+      "is_srd": true, "category": "martial", "range_type": "ranged",
+      "damage": { "dice": "—", "type": "special" },
+      "weight_lb": 3, "cost": { "value": 1, "currency": "gp" },
+      "properties": ["special", "thrown"],
+      "range_ft": { "normal": 5, "long": 15 },
+      "description": {
+        "uk": "Велика або менша істота, що влучила в сітку, стає спутаною, доки не звільниться. Звільнення — DC 10 перевірка Сили або 5 рублячих пошкоджень по сітці (AC 10).",
+        "ru": "Большое или меньшее существо, попавшее в сеть, становится опутанным, пока не освободится. Освобождение — DC 10 проверка Силы или 5 рубящего урона по сети (КЗ 10).",
+        "en": "A Large or smaller creature hit by a net is restrained until freed. DC 10 Strength check or 5 slashing damage to the net (AC 10) to escape."
+      },
+      "tags": ["martial", "ranged", "special", "control"]
+    }
+  ]
+}

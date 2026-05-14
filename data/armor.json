@@ -1,0 +1,626 @@
+{
+  "schema_version": 1,
+  "data_version": 1,
+  "updated_at": "2026-05-13T07:34:38Z",
+  "generated_from": [
+    "open5e/wotc-srd/Armor.json"
+  ],
+  "languages": [
+    "uk",
+    "ru",
+    "en"
+  ],
+  "count": 18,
+  "items": [
+    {
+      "id": "breastplate",
+      "name": {
+        "uk": "Нагрудник",
+        "ru": "Кираса",
+        "en": "Breastplate"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "armor",
+        "medium armor"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "medium armor",
+      "armor_class": {
+        "base": 14,
+        "plus_dex": true,
+        "max_modifier": 2
+      },
+      "strength_requirement": null,
+      "stealth_disadvantage": false,
+      "weight_lb": null,
+      "cost": {
+        "value": 400,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "chain-mail",
+      "name": {
+        "uk": "Кольчуга",
+        "ru": "Кольчуга",
+        "en": "Chain mail"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "armor",
+        "heavy armor"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "heavy armor",
+      "armor_class": {
+        "base": 16,
+        "max_modifier": 0
+      },
+      "strength_requirement": 13,
+      "stealth_disadvantage": true,
+      "weight_lb": null,
+      "cost": {
+        "value": 75,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "chain-shirt",
+      "name": {
+        "uk": "Кольчужна сорочка",
+        "ru": "Кольчужная рубаха",
+        "en": "Chain Shirt"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "armor",
+        "medium armor"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "medium armor",
+      "armor_class": {
+        "base": 13,
+        "plus_dex": true,
+        "max_modifier": 2
+      },
+      "strength_requirement": null,
+      "stealth_disadvantage": false,
+      "weight_lb": null,
+      "cost": {
+        "value": 50,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "draconic-resilience",
+      "name": {
+        "uk": "Драконяча стійкість",
+        "ru": "Драконья стойкость",
+        "en": "Draconic Resilience"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "armor",
+        "class feature"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "class feature",
+      "armor_class": {
+        "base": 13,
+        "plus_dex": true,
+        "max_modifier": 0
+      },
+      "strength_requirement": null,
+      "stealth_disadvantage": false,
+      "weight_lb": null,
+      "cost": {
+        "value": 0,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "half-plate",
+      "name": {
+        "uk": "Напівлати",
+        "ru": "Полулаты",
+        "en": "Half plate"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "armor",
+        "medium armor"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "medium armor",
+      "armor_class": {
+        "base": 15,
+        "plus_dex": true,
+        "max_modifier": 2
+      },
+      "strength_requirement": null,
+      "stealth_disadvantage": true,
+      "weight_lb": null,
+      "cost": {
+        "value": 750,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "hide",
+      "name": {
+        "uk": "Шкіряний обладунок (hide)",
+        "ru": "Шкурный доспех",
+        "en": "Hide"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "armor",
+        "medium armor"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "medium armor",
+      "armor_class": {
+        "base": 12,
+        "plus_dex": true,
+        "max_modifier": 2
+      },
+      "strength_requirement": null,
+      "stealth_disadvantage": false,
+      "weight_lb": null,
+      "cost": {
+        "value": 10,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "leather",
+      "name": {
+        "uk": "Шкіряний обладунок",
+        "ru": "Кожаный доспех",
+        "en": "Leather"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "armor",
+        "light armor"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "light armor",
+      "armor_class": {
+        "base": 11,
+        "plus_dex": true,
+        "max_modifier": 0
+      },
+      "strength_requirement": null,
+      "stealth_disadvantage": false,
+      "weight_lb": null,
+      "cost": {
+        "value": 10,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "mage-armor",
+      "name": {
+        "uk": "Обладунок мага",
+        "ru": "Доспехи мага",
+        "en": "Mage Armor"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "armor",
+        "spell"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "spell",
+      "armor_class": {
+        "base": 13,
+        "plus_dex": true,
+        "max_modifier": 0
+      },
+      "strength_requirement": null,
+      "stealth_disadvantage": false,
+      "weight_lb": null,
+      "cost": {
+        "value": 0,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "padded",
+      "name": {
+        "uk": "Стьобаний обладунок",
+        "ru": "Стеганый доспех",
+        "en": "Padded"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "armor",
+        "light armor"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "light armor",
+      "armor_class": {
+        "base": 11,
+        "plus_dex": true,
+        "max_modifier": 0
+      },
+      "strength_requirement": null,
+      "stealth_disadvantage": true,
+      "weight_lb": null,
+      "cost": {
+        "value": 5,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "plate",
+      "name": {
+        "uk": "Лати",
+        "ru": "Латы",
+        "en": "Plate"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "armor",
+        "heavy armor"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "heavy armor",
+      "armor_class": {
+        "base": 18,
+        "max_modifier": 0
+      },
+      "strength_requirement": 15,
+      "stealth_disadvantage": true,
+      "weight_lb": null,
+      "cost": {
+        "value": 1500,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "ring-mail",
+      "name": {
+        "uk": "Кільчастий обладунок",
+        "ru": "Кольчатый доспех",
+        "en": "Ring mail"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "armor",
+        "heavy armor"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "heavy armor",
+      "armor_class": {
+        "base": 14,
+        "max_modifier": 0
+      },
+      "strength_requirement": null,
+      "stealth_disadvantage": true,
+      "weight_lb": null,
+      "cost": {
+        "value": 30,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "scale-mail",
+      "name": {
+        "uk": "Лускатий обладунок",
+        "ru": "Чешуйчатый доспех",
+        "en": "Scale mail"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "armor",
+        "medium armor"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "medium armor",
+      "armor_class": {
+        "base": 14,
+        "plus_dex": true,
+        "max_modifier": 2
+      },
+      "strength_requirement": null,
+      "stealth_disadvantage": true,
+      "weight_lb": null,
+      "cost": {
+        "value": 50,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "shield",
+      "name": {
+        "uk": "Щит",
+        "ru": "Щит",
+        "en": "Shield"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "armor",
+        "shield"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "shield",
+      "armor_class": {
+        "base": 0,
+        "plus_flat": 2,
+        "max_modifier": 0
+      },
+      "strength_requirement": null,
+      "stealth_disadvantage": false,
+      "weight_lb": null,
+      "cost": {
+        "value": 10,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "splint",
+      "name": {
+        "uk": "Пластинчастий обладунок",
+        "ru": "Наборный доспех",
+        "en": "Splint"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "armor",
+        "heavy armor"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "heavy armor",
+      "armor_class": {
+        "base": 17,
+        "max_modifier": 0
+      },
+      "strength_requirement": 15,
+      "stealth_disadvantage": true,
+      "weight_lb": null,
+      "cost": {
+        "value": 200,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "studded-leather",
+      "name": {
+        "uk": "Клепана шкіра",
+        "ru": "Проклепанная кожа",
+        "en": "Studded Leather"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "armor",
+        "light armor"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "light armor",
+      "armor_class": {
+        "base": 12,
+        "plus_dex": true,
+        "max_modifier": 0
+      },
+      "strength_requirement": null,
+      "stealth_disadvantage": false,
+      "weight_lb": null,
+      "cost": {
+        "value": 45,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "unarmored",
+      "name": {
+        "uk": "Без обладунку",
+        "ru": "Без доспехов",
+        "en": "Unarmored"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "armor",
+        "no armor"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "no armor",
+      "armor_class": {
+        "base": 10,
+        "plus_dex": true,
+        "max_modifier": 0
+      },
+      "strength_requirement": null,
+      "stealth_disadvantage": false,
+      "weight_lb": null,
+      "cost": {
+        "value": 5,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "unarmored-defense-barbarian",
+      "name": {
+        "uk": "Захист без обладунку (Варвар)",
+        "ru": "Защита без доспехов (Варвар)",
+        "en": "Unarmored Defense (Barbarian)"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "armor",
+        "class feature"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "class feature",
+      "armor_class": {
+        "base": 10,
+        "plus_dex": true,
+        "plus_con": true,
+        "max_modifier": 0
+      },
+      "strength_requirement": null,
+      "stealth_disadvantage": false,
+      "weight_lb": null,
+      "cost": {
+        "value": 0,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "unarmored-defense-monk",
+      "name": {
+        "uk": "Захист без обладунку (Чернець)",
+        "ru": "Защита без доспехов (Монах)",
+        "en": "Unarmored Defense (Monk)"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "armor",
+        "class feature"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "class feature",
+      "armor_class": {
+        "base": 10,
+        "plus_dex": true,
+        "plus_wis": true,
+        "max_modifier": 0
+      },
+      "strength_requirement": null,
+      "stealth_disadvantage": false,
+      "weight_lb": null,
+      "cost": {
+        "value": 0,
+        "currency": "gp"
+      }
+    }
+  ]
+}

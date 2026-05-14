@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "data_version": 1,
+  "updated_at": "2026-05-13T07:34:38Z",
+  "generated_from": [
+    "5e-bits/5e-database@5.7.0/2014/en"
+  ],
+  "languages": [
+    "uk",
+    "ru",
+    "en"
+  ],
+  "count": 13,
+  "items": [
+    {
+      "id": "acid",
+      "name": {
+        "uk": "Кислота",
+        "ru": "Кислота",
+        "en": "Acid"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Корозійне розпилення подиху чорного дракона та розчиняючі ферменти, що виділяються чорним пудингом, завдають шкоди кислотою.",
+        "ru": "Едкие брызги дыхания черного дракона и растворяющие ферменты, выделяемые черным пудингом, наносят урон кислотой.",
+        "en": "The corrosive spray of a black dragon's breath and the dissolving enzymes secreted by a black pudding deal acid damage."
+      }
+    },
+    {
+      "id": "bludgeoning",
+      "name": {
+        "uk": "Дробильна шкода",
+        "ru": "Дробящий урон",
+        "en": "Bludgeoning"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Атаки тупою силою, падіння, здавлювання тощо завдають дробильної шкоди.",
+        "ru": "Атаки тупой силой, падение, сдавливание и тому подобное наносят дробящий урон.",
+        "en": "Blunt force attacks, falling, constriction, and the like deal bludgeoning damage."
+      }
+    },
+    {
+      "id": "cold",
+      "name": {
+        "uk": "Холод",
+        "ru": "Холод",
+        "en": "Cold"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Пекельний холод, що виходить від списа крижаного диявола, і морозний порив подиху білого дракона завдають шкоди холодом.",
+        "ru": "Адский холод, исходящий от копья ледяного дьявола, и морозный порыв дыхания белого дракона наносят урон холодом.",
+        "en": "The infernal chill radiating from an ice devil's spear and the frigid blast of a white dragon's breath deal cold damage."
+      }
+    },
+    {
+      "id": "fire",
+      "name": {
+        "uk": "Вогонь",
+        "ru": "Огонь",
+        "en": "Fire"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Червоні дракони видихають вогонь, і багато заклинань викликають полум'я, що завдає шкоди вогнем.",
+        "ru": "Красные драконы выдыхают огонь, и многие заклинания вызывают пламя, наносящее урон огнем.",
+        "en": "Red dragons breathe fire, and many spells conjure flames to deal fire damage."
+      }
+    },
+    {
+      "id": "force",
+      "name": {
+        "uk": "Силова енергія",
+        "ru": "Силовое поле",
+        "en": "Force"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Силова енергія — це чиста магічна енергія, сфокусована у формі, що завдає шкоди. Більшість ефектів, що завдають силової шкоди, є заклинаннями, включаючи «магічну стрілу» (magic missile) та «духовну зброю» (spiritual weapon).",
+        "ru": "Силовое поле — это чистая магическая энергия, сфокусированная в форме, наносящей урон. Большинство эффектов, наносящих урон силовым полем, являются заклинаниями, включая «магическую стрелу» (magic missile) и «духовное оружие» (spiritual weapon).",
+        "en": "Force is pure magical energy focused into a damaging form. Most effects that deal force damage are spells, including magic missile and spiritual weapon."
+      }
+    },
+    {
+      "id": "lightning",
+      "name": {
+        "uk": "Блискавка",
+        "ru": "Молния",
+        "en": "Lightning"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Заклинання «блискавка» (lightning bolt) та подих синього дракона завдають шкоди блискавкою.",
+        "ru": "Заклинание «молния» (lightning bolt) и дыхание синего дракона наносят урон молнией.",
+        "en": "A lightning bolt spell and a blue dragon's breath deal lightning damage."
+      }
+    },
+    {
+      "id": "necrotic",
+      "name": {
+        "uk": "Некротична шкода",
+        "ru": "Некротическая энергия",
+        "en": "Necrotic"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Некротична шкода, що завдається певною нежиттю та заклинаннями, такими як «дотик холоду» (chill touch), висушує матерію і навіть саму душу.",
+        "ru": "Некротическая энергия, наносимая некоторой нежитью и заклинаниями, такими как «леденящее прикосновение» (chill touch), иссушает материю и даже саму душу.",
+        "en": "Necrotic damage, dealt by certain undead and a spell such as chill touch, withers matter and even the soul."
+      }
+    },
+    {
+      "id": "piercing",
+      "name": {
+        "uk": "Колота шкода",
+        "ru": "Колющий урон",
+        "en": "Piercing"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Проколюючі та пронизуючі атаки, включаючи списи та укуси монстрів, завдають колотої шкоди.",
+        "ru": "Прокалывающие и пронзающие атаки, включая копья и укусы монстров, наносят колющий урон.",
+        "en": "Puncturing and impaling attacks, including spears and monsters' bites, deal piercing damage."
+      }
+    },
+    {
+      "id": "poison",
+      "name": {
+        "uk": "Отрута",
+        "ru": "Яд",
+        "en": "Poison"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Отруйні жала та токсичний газ подиху зеленого дракона завдають шкоди отрутою.",
+        "ru": "Ядовитые жала и токсичный газ дыхания зеленого дракона наносят урон ядом.",
+        "en": "Venomous stings and the toxic gas of a green dragon's breath deal poison damage."
+      }
+    },
+    {
+      "id": "psychic",
+      "name": {
+        "uk": "Психічна шкода",
+        "ru": "Психическая энергия",
+        "en": "Psychic"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Ментальні здібності, такі як псіонічний вибух, завдають психічної шкоди.",
+        "ru": "Ментальные способности, такие как псионический взрыв, наносят психический урон.",
+        "en": "Mental abilities such as a psionic blast deal psychic damage."
+      }
+    },
+    {
+      "id": "radiant",
+      "name": {
+        "uk": "Променева шкода",
+        "ru": "Лучистая энергия",
+        "en": "Radiant"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Променева шкода, що завдається заклинанням жерця «вогняний стовп» (flame strike) або зброєю ангела, обпікає плоть як вогонь і перевантажує дух силою.",
+        "ru": "Лучистая энергия, наносимая заклинанием жреца «огненный столб» (flame strike) или оружием ангела, опаляет плоть как огонь и перегружает дух силой.",
+        "en": "Radiant damage, dealt by a cleric's flame strike spell or an angel's smiting weapon, sears the flesh like fire and overloads the spirit with power."
+      }
+    },
+    {
+      "id": "slashing",
+      "name": {
+        "uk": "Рублена шкода",
+        "ru": "Рубящий урон",
+        "en": "Slashing"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Мечі, сокири та кігті монстрів завдають рубленої шкоди.",
+        "ru": "Мечи, топоры и когти монстров наносят рубящий урон.",
+        "en": "Swords, axes, and monsters' claws deal slashing damage."
+      }
+    },
+    {
+      "id": "thunder",
+      "name": {
+        "uk": "Грім",
+        "ru": "Звук",
+        "en": "Thunder"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Приголомшливий сплеск звуку, такий як ефект заклинання «хвиля грому» (thunderwave), завдає шкоди громом.",
+        "ru": "Оглушительный порыв звука, такой как эффект заклинания «волна грома» (thunderwave), наносит урон звуком.",
+        "en": "A concussive burst of sound, such as the effect of the thunderwave spell, deals thunder damage."
+      }
+    }
+  ]
+}

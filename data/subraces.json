@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "data_version": 1,
+  "updated_at": "2026-05-13T08:49:24Z",
+  "generated_from": [
+    "5e-bits/5e-database@5.7.0/2014/en",
+    "open5e/wotc-srd"
+  ],
+  "languages": [
+    "uk",
+    "ru",
+    "en"
+  ],
+  "count": 4,
+  "items": [
+    {
+      "id": "hill-dwarf",
+      "name": {
+        "uk": "Гірський дворф",
+        "ru": "Горный дворф",
+        "en": "Hill Dwarf"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "playable",
+        "subrace"
+      ],
+      "version": 1,
+      "created_at": "2026-05-11T21:19:18Z",
+      "updated_at": "2026-05-11T21:19:18Z",
+      "ruleset": "2014",
+      "is_subrace": true,
+      "parent_race_id": "dwarf",
+      "ability_score_increase": [
+        {
+          "ability": "wis",
+          "value": 1
+        }
+      ],
+      "description": {
+        "uk": "Як гірський дворф, ви маєте гострі відчуття, глибоку інтуїцію та надзвичайну витривалість.",
+        "ru": "Будучи горным дворфом, вы обладаете острыми чувствами, глубокой интуицией и недюжинной стойкостью.",
+        "en": "As a hill dwarf, you have keen senses, deep intuition, and remarkable resilience."
+      },
+      "traits": [
+        {
+          "id": "dwarven-toughness",
+          "name": {
+            "uk": "Дворфська стійкість",
+            "ru": "Дворфская стойкость",
+            "en": "Dwarven Toughness"
+          },
+          "description": {
+            "uk": "Максимум ваших пунктів здоров’я збільшується на 1, і він збільшується на 1 кожного разу, коли ви отримуєте рівень.",
+            "ru": "Максимум ваших хитов увеличивается на 1, и он увеличивается на 1 каждый раз, когда вы получаете уровень.",
+            "en": "Your hit point maximum increases by 1, and it increases by 1 every time you gain a level."
+          }
+        }
+      ]
+    },
+    {
+      "id": "high-elf",
+      "name": {
+        "uk": "Вищий ельф",
+        "ru": "Высший эльф",
+        "en": "High Elf"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "playable",
+        "subrace"
+      ],
+      "version": 1,
+      "created_at": "2026-05-11T21:19:18Z",
+      "updated_at": "2026-05-11T21:19:18Z",
+      "ruleset": "2014",
+      "is_subrace": true,
+      "parent_race_id": "elf",
+      "ability_score_increase": [
+        {
+          "ability": "int",
+          "value": 1
+        }
+      ],
+      "description": {
+        "uk": "Як вищий ельф, ви маєте гострий розум та володієте принаймні основами магії. У багатьох світах фентезійних ігор існує два види вищих ельфів. Один тип — пихатий і відлюкуватий, вважає себе кращим за неельфів і навіть за інших ельфів. Інший тип — більш поширений і привітний, його часто можна зустріти серед людей та інших рас.",
+        "ru": "Будучи высшим эльфом, вы обладаете острым умом и владеете хотя бы основами магии. Во многих мирах фэнтезийных игр существует два вида высших эльфов. Один тип — надменный и замкнутый, считающий себя выше не-эльфов и даже других эльфов. Другой тип — более распространенный и дружелюбный, его часто можно встретить среди людей и других рас.",
+        "en": "As a high elf, you have a keen mind and a mastery of at least the basics of magic. In many fantasy gaming worlds, there are two kinds of high elves. One type is haughty and reclusive, believing themselves to be superior to non-elves and even other elves. The other type is more common and more friendly, and often encountered among humans and other races."
+      },
+      "traits": [
+        {
+          "id": "elf-weapon-training",
+          "name": {
+            "uk": "Підготовка ельфійською зброєю",
+            "ru": "Владение эльфийским оружием",
+            "en": "Elf Weapon Training"
+          },
+          "description": {
+            "uk": "Ви вправно володієте довгим мечем, коротким мечем, коротким луком та довгим луком.",
+            "ru": "Вы владеете длинным мечом, коротким мечом, коротким луком и длинным луком.",
+            "en": "You have proficiency with the longsword, shortsword, shortbow, and longbow."
+          }
+        },
+        {
+          "id": "high-elf-cantrip",
+          "name": {
+            "uk": "Замовляння вищого ельфа",
+            "ru": "Заговор высшего эльфа",
+            "en": "High Elf Cantrip"
+          },
+          "description": {
+            "uk": "Ви знаєте одне замовляння на ваш вибір зі списку заклять чарівника. Інтелект є вашою заклинальною характеристикою для нього.",
+            "ru": "Вы знаете один заговор на ваш выбор из списка заклинаний волшебника. Вашей заклинательной характеристикой для него является Интеллект.",
+            "en": "You know one cantrip of your choice form the wizard spell list. Intelligence is your spellcasting ability for it."
+          }
+        },
+        {
+          "id": "extra-language",
+          "name": {
+            "uk": "Додаткова мова",
+            "ru": "Дополнительный язык",
+            "en": "Extra Language"
+          },
+          "description": {
+            "uk": "Ви можете говорити, читати та писати однією додатковою мовою на ваш вибір.",
+            "ru": "Вы можете говорить, читать и писать на одном дополнительном языке на ваш выбор.",
+            "en": "You can speak, read, and write one extra language of your choice."
+          }
+        }
+      ]
+    },
+    {
+      "id": "lightfoot-halfling",
+      "name": {
+        "uk": "Легконогий напіврослик",
+        "ru": "Легконогий полурослик",
+        "en": "Lightfoot Halfling"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "playable",
+        "subrace"
+      ],
+      "version": 1,
+      "created_at": "2026-05-11T21:19:18Z",
+      "updated_at": "2026-05-11T21:19:18Z",
+      "ruleset": "2014",
+      "is_subrace": true,
+      "parent_race_id": "halfling",
+      "ability_score_increase": [
+        {
+          "ability": "cha",
+          "value": 1
+        }
+      ],
+      "description": {
+        "uk": "Як легконогий напіврослик, ви можете легко ховатися від чужих очей, навіть використовуючи інших людей як укриття. Ви схильні бути привітними і добре ладнати з іншими. Легконоги більше схильні до мандрів, ніж інші напіврослики, і часто живуть поряд з іншими расами або ведуть кочовий спосіб життя.",
+        "ru": "Будучи легконогим полуросликом, вы можете легко скрываться от чужих глаз, даже используя других людей в качестве укрытия. Вы склонны быть приветливыми и хорошо ладить с другими. Легконоги больше склонны к странствиям, чем другие полурослики, и часто живут рядом с другими расами или ведут кочевой образ жизни.",
+        "en": "As a lightfoot halfling, you can easily hide from notice, even using other people as cover. You're inclined to be affable and get along well with others. Lightfoots are more prone to wanderlust than other halflings, and often dwell alongside other races or take up a nomadic life."
+      },
+      "traits": [
+        {
+          "id": "naturally-stealthy",
+          "name": {
+            "uk": "Природна скритність",
+            "ru": "Природная скрытность",
+            "en": "Naturally Stealthy"
+          },
+          "description": {
+            "uk": "Ви можете намагатися сховатися навіть тоді, коли вас затуляє лише істота, що хоча б на один розмір більша за вас.",
+            "ru": "Вы можете предпринять попытку скрыться, даже если вас заслоняет только существо, размер которого как минимум на одну категорию больше вашего.",
+            "en": "You can attempt to hide even when you are obscured only by a creature that is at least one size larger than you."
+          }
+        }
+      ]
+    },
+    {
+      "id": "rock-gnome",
+      "name": {
+        "uk": "Скельний гном",
+        "ru": "Скальный гном",
+        "en": "Rock Gnome"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "playable",
+        "subrace"
+      ],
+      "version": 1,
+      "created_at": "2026-05-11T21:19:18Z",
+      "updated_at": "2026-05-11T21:19:18Z",
+      "ruleset": "2014",
+      "is_subrace": true,
+      "parent_race_id": "gnome",
+      "ability_score_increase": [
+        {
+          "ability": "con",
+          "value": 1
+        }
+      ],
+      "description": {
+        "uk": "Як скельний гном, ви володієте природною винахідливістю та витривалістю, що перевищує якості інших гномів.",
+        "ru": "Будучи скальным гномом, вы обладаете природной изобретательностью и стойкостью, превосходящей качества других гномов.",
+        "en": "As a rock gnome, you have a natural inventiveness and hardiness beyond that of other gnomes."
+      },
+      "traits": [
+        {
+          "id": "artificers-lore",
+          "name": {
+            "uk": "Знання ремісника",
+            "ru": "Знания ремесленника",
+            "en": "Artificer's Lore"
+          },
+          "description": {
+            "uk": "Кожного разу, коли ви робите перевірку Інтелекту (Історія), пов’язану з магічними предметами, алхімічними об’єктами або технологічними пристроями, ви можете додати подвійний бонус майстерності замість будь-якого бонусу майстерності, який ви зазвичай застосовуєте.",
+            "ru": "Каждый раз, когда вы совершаете проверку Интеллекта (История), связанную с магическими предметами, алхимическими объектами или технологическими устройствами, вы можете добавить к проверке удвоенный бонус мастерства вместо обычного бонуса мастерства.",
+            "en": "Whenever you make an Intelligence (History) check related to magic items, alchemical objects, or technological devices, you can add twice your proficiency bonus, instead of any proficiency bonus you normally apply."
+          }
+        },
+        {
+          "id": "tinker",
+          "name": {
+            "uk": "Майстер на всі руки",
+            "ru": "Жестянщик",
+            "en": "Tinker"
+          },
+          "description": {
+            "uk": "Ви вправно володієте інструментами ремісника (інструментами лудильника). Використовуючи ці інструменти, ви можете витратити 1 годину та матеріали вартістю 10 зм, щоб сконструювати Крихітний механічний пристрій (КЗ 5, 1 пз). Пристрій перестає функціонувати через 24 години (якщо тільки ви не витратите 1 годину на його ремонт, щоб він продовжував працювати) або коли ви використаєте свою дію, щоб розібрати його; у цей час ви можете повернути матеріали, використані для його створення. Одночасно у вас може бути до трьох таких пристроїв.\\n\\nКоли ви створюєте пристрій, оберіть один із наступних варіантів:\\n\\nМеханічна іграшка: Ця іграшка — механічна тварина, монстр або людина, наприклад, жаба, миша, птах, дракон або солдат. Покладена на землю, іграшка рухається на 5 футів по землі під час кожного вашого ходу у випадковому напрямку. Вона видає звуки, відповідні істоті, яку вона представляє.\\n\\nЗапальничка: Пристрій створює мініатюрне полум’я, яке ви можете використовувати, щоб запалити свічку, смолоскип або багаття. Використання пристрою вимагає вашої дії.\\n\\nМузична скринька: Відкрита, ця музична скринька грає одну пісню на помірній гучності. Скринька перестає грати, коли пісня закінчується або коли її закривають.",
+            "ru": "Вы владеете инструментами ремесленника (инструментами жестянщика). Используя эти инструменты, вы можете потратить 1 час и материалы стоимостью 10 зм, чтобы создать Крошечное заводное устройство (КД 5, 1 хит). Устройство перестает работать через 24 часа (если только вы не потратите 1 час на его ремонт, чтобы оно продолжало работать) или когда вы используете свое действие, чтобы разобрать его; в это время вы можете вернуть материалы, использованные для его создания. У вас может быть до трех таких устройств одновременно.\\n\\nКогда вы создаете устройство, выберите один из следующих вариантов:\\n\\nЗаводная игрушка: Эта игрушка представляет собой заводное животное, монстра или человека, например, лягушку, мышь, птицу, дракона или солдата. Помещенная на землю, игрушка перемещается на 5 футов по земле в каждом вашем ходу в случайном направлении. Она издает звуки, соответствующие существу, которое она представляет.\\n\\nЗажигалка: Устройство производит миниатюрное пламя, которое вы можете использовать, чтобы зажечь свечу, факел или костер. Использование устройства требует вашего действия.\\n\\nМузыкальная шкатулка: При открытии эта музыкальная шкатулка проигрывает одну мелодию на умеренной громкости. Шкатулка перестает играть, когда мелодия заканчивается или когда шкатулка закрыта.",
+            "en": "You have proficiency with artisan's tools (tinker's tools). Using those tools, you can spend 1 hour and 10 gp worth of materials to construct a Tiny clockwork device (AC 5, 1 hp). The device ceases to function after 24 hours (unless you spend 1 hour repairing it to keep the device functioning), or when you use your action to dismantle it; at that time, you can reclaim the materials used to create it. You can have up to three such devices active at a time.\n\nWhen you create a device, choose one of the following options:\n\nClockwork Toy: This toy is a clockwork animal, monster, or person, such as a frog, mouse, bird, dragon, or soldier. When placed on the ground, the toy moves 5 feet across the ground on each of your turns in a random direction. It makes noises as appropriate to the creature it represents.\n\nFire Starter: The device produces a miniature flame, which you can use to light a candle, torch, or campfire. Using the device requires your action.\n\nMusic Box: When opened, this music box plays a single song at a moderate volume. The box stops playing when it reaches the song's end or when it is closed."
+          }
+        }
+      ]
+    }
+  ]
+}

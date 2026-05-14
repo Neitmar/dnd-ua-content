@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "data_version": 1,
+  "updated_at": "2026-05-13T08:15:37Z",
+  "generated_from": [
+    "5e-bits/5e-database@5.7.0/2014/en"
+  ],
+  "languages": [
+    "uk",
+    "ru",
+    "en"
+  ],
+  "count": 8,
+  "items": [
+    {
+      "id": "abjuration",
+      "name": {
+        "uk": "Огородження",
+        "ru": "Ограждение",
+        "en": "Abjuration"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Заклинання Огородження носять захисний характер, хоча деякі з них мають і агресивне застосування. Вони створюють магічні бар'єри, зводять нанівець шкідливі ефекти, завдають шкоди порушникам або виганяють істот до інших планів існування.",
+        "ru": "Заклинания Ограждения носят защитный характер, хотя некоторые из них имеют и агрессивное применение. Они создают магические барьеры, сводят на нет вредные эффекты, наносят урон нарушителям или изгоняют существ в другие планы существования.",
+        "en": "Abjuration spells are protective in nature, though some of them have aggressive uses. They create magical barriers, negate harmful effects, harm trespassers, or banish creatures to other planes of existence."
+      }
+    },
+    {
+      "id": "conjuration",
+      "name": {
+        "uk": "Викликання",
+        "ru": "Вызов",
+        "en": "Conjuration"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Заклинання Викликання пов'язані з переміщенням об'єктів та істот з одного місця в інше. Деякі заклинання закликають істот або об'єкти до чарівника, тоді як інші дозволяють чарівнику телепортуватися в інше місце. Деякі викликання створюють об'єкти або ефекти з нічого.",
+        "ru": "Заклинания Вызова связаны с перемещением предметов и существ из одного места в другое. Некоторые заклинания призывают существ или предметы к заклинателю, в то время как другие позволяют заклинателю телепортироваться в другое место. Некоторые вызовы создают предметы или эффекты из ничего.",
+        "en": "Conjuration spells involve the transportation of objects and creatures from one location to another. Some spells summon creatures or objects to the caster's side, whereas others allow the caster to teleport to another location. Some conjurations create objects or effects out of nothing."
+      }
+    },
+    {
+      "id": "divination",
+      "name": {
+        "uk": "Віщування",
+        "ru": "Прорицание",
+        "en": "Divination"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Заклинання Віщування розкривають інформацію, будь то у формі давно забутих таємниць, проблисків майбутнього, місцезнаходження прихованих речей, правди за ілюзіями або видінь далеких людей чи місць.",
+        "ru": "Заклинания Прорицания раскрывают информацию, будь то в форме давно забытых тайн, проблесков будущего, местоположения скрытых вещей, правды за иллюзиями или видений далеких людей или мест.",
+        "en": "Divination spells reveal information, whether in the form of secrets long forgotten, glimpses of the future, the locations of hidden things, the truth behind illusions, or visions of distant people or places."
+      }
+    },
+    {
+      "id": "enchantment",
+      "name": {
+        "uk": "Очарування",
+        "ru": "Очарование",
+        "en": "Enchantment"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Заклинання Очарування впливають на розум інших, впливаючи на їхню поведінку або контролюючи її. Такі заклинання можуть змусити ворогів бачити в чарівнику друга, змусити істот діяти певним чином або навіть керувати іншою істотою як маріонеткою.",
+        "ru": "Заклинания Очарования воздействуют на разум других, влияя на их поведение или контролируя его. Такие заклинания могут заставить врагов видеть в заклинателе друга, заставить существ действовать определенным образом или даже управлять другим существом как марионеткой.",
+        "en": "Enchantment spells affect the minds of others, influencing or controlling their behavior. Such spells can make enemies see the caster as a friend, force creatures to take a course of action, or even control another creature like a puppet."
+      }
+    },
+    {
+      "id": "evocation",
+      "name": {
+        "uk": "Втілення",
+        "ru": "Воплощение",
+        "en": "Evocation"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Заклинання Втілення маніпулюють магічною енергією, щоб створити бажаний ефект. Деякі викликають спалахи вогню або блискавки. Інші спрямовують позитивну енергію на лікування ран.",
+        "ru": "Заклинания Воплощения манипулируют магической энергией, чтобы создать желаемый эффект. Некоторые вызывают вспышки огня или молнии. Другие направляют позитивную энергию на исцеление ран.",
+        "en": "Evocation spells manipulate magical energy to produce a desired effect. Some call up blasts of fire or lightning. Others channel positive energy to heal wounds."
+      }
+    },
+    {
+      "id": "illusion",
+      "name": {
+        "uk": "Ілюзія",
+        "ru": "Иллюзия",
+        "en": "Illusion"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Заклинання Ілюзії обманюють почуття або розум інших. Вони змушують людей бачити те, чого немає, не помічати те, що є, чути фантомні шуми або пам'ятати речі, яких ніколи не було. Деякі ілюзії створюють фантомні образи, які може бачити будь-яка істота, але найпідступніші ілюзії поміщають образ безпосередньо в розум істоти.",
+        "ru": "Заклинания Иллюзии обманывают чувства или разум других. Они заставляют людей видеть то, чего нет, не замечать то, что есть, слышать фантомные шумы или помнить вещи, которых никогда не было. Некоторые иллюзии создают фантомные образы, которые может видеть любое существо, но самые коварные иллюзии помещают образ непосредственно в разум существа.",
+        "en": "Illusion spells deceive the senses or minds of others. They cause people to see things that are not there, to miss things that are there, to hear phantom noises, or to remember things that never happened. Some illusions create phantom images that any creature can see, but the most insidious illusions plant an image directly in the mind of a creature."
+      }
+    },
+    {
+      "id": "necromancy",
+      "name": {
+        "uk": "Некромантія",
+        "ru": "Некромантия",
+        "en": "Necromancy"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Заклинання Некромантії маніпулюють енергіями життя і смерті. Такі заклинання можуть дати додатковий запас життєвої сили, викачати життєву енергію з іншої істоти, створити нежить або навіть повернути мертвих до життя.",
+        "ru": "Заклинания Некромантии манипулируют энергиями жизни и смерти. Такие заклинания могут дать дополнительный запас жизненной силы, выкачать жизненную энергию из другого существа, создать нежить или даже вернуть мертвых к жизни.",
+        "en": "Necromancy spells manipulate the energies of life and death. Such spells can grant an extra reserve of life force, drain the life energy from another creature, create the undead, or even bring the dead back to life."
+      }
+    },
+    {
+      "id": "transmutation",
+      "name": {
+        "uk": "Перетворення",
+        "ru": "Преобразование",
+        "en": "Transmutation"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Заклинання Перетворення змінюють властивості істоти, об'єкта або середовища. Вони можуть перетворити ворога на нешкідливу істоту, посилити союзника, змусити предмет рухатися за командою чарівника або посилити вроджені здібності істоти до зцілення для швидкого відновлення після травми.",
+        "ru": "Заклинания Преобразования изменяют свойства существа, предмета или окружающей среды. Они могут превратить врага в безвредное существо, усилить союзника, заставить предмет двигаться по команде заклинателя или усилить врожденные способности существа к исцелению для быстрого восстановления после травмы.",
+        "en": "Transmutation spells change the properties of a creature, object, or environment. They might turn an enemy into a harmless creature, bolster the strength of an ally, make an object move at the caster's command, or enhance a creature's innate healing abilities to rapidly recover from injury."
+      }
+    }
+  ]
+}

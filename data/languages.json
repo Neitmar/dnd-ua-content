@@ -1,0 +1,400 @@
+{
+  "schema_version": 1,
+  "data_version": 1,
+  "updated_at": "2026-05-13T08:15:37Z",
+  "generated_from": [
+    "5e-bits/5e-database@5.7.0/2014/en"
+  ],
+  "languages": [
+    "uk",
+    "ru",
+    "en"
+  ],
+  "count": 16,
+  "items": [
+    {
+      "id": "common",
+      "name": {
+        "uk": "Спільна",
+        "ru": "Общий",
+        "en": "Common"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "script": "Common",
+      "type": "Standard",
+      "typical_speakers": [
+        "Humans"
+      ]
+    },
+    {
+      "id": "dwarvish",
+      "name": {
+        "uk": "Дварфійська",
+        "ru": "Дварфский",
+        "en": "Dwarvish"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Дварфійська мова сповнена твердих приголосних та гортанних звуків.",
+        "ru": "Дварфский язык полон твердых согласных и гортанных звуков.",
+        "en": "Dwarvish is full of hard consonants and guttural sounds."
+      },
+      "script": "Dwarvish",
+      "type": "Standard",
+      "typical_speakers": [
+        "Dwarves"
+      ]
+    },
+    {
+      "id": "elvish",
+      "name": {
+        "uk": "Ельфійська",
+        "ru": "Эльфийский",
+        "en": "Elvish"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Ельфійська мова плинна, з тонкими інтонаціями та складною граматикою. Ельфійська література багата і різноманітна, а їхні пісні та поеми відомі серед інших рас. Багато бардів вивчають їхню мову, щоб додати ельфійські балади до свого репертуару.",
+        "ru": "Эльфийский язык текуч, с тонкими интонациями и сложной грамматикой. Эльфийская литература богата и разнообразна, а их песни и поэмы знамениты среди других рас. Многие барды учат их язык, чтобы добавить эльфийские баллады в свой репертуар.",
+        "en": "Elvish is fluid, with subtle intonations and intricate grammar. Elven literature is rich and varied, and their songs and poems are famous among other races. Many bards learn their language so they can add Elvish ballads to their repertoires."
+      },
+      "script": "Elvish",
+      "type": "Standard",
+      "typical_speakers": [
+        "Elves"
+      ]
+    },
+    {
+      "id": "giant",
+      "name": {
+        "uk": "Велетенська",
+        "ru": "Великаний",
+        "en": "Giant"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "script": "Dwarvish",
+      "type": "Standard",
+      "typical_speakers": [
+        "Ogres",
+        "Giants"
+      ]
+    },
+    {
+      "id": "gnomish",
+      "name": {
+        "uk": "Гномська",
+        "ru": "Гномий",
+        "en": "Gnomish"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Гномська мова, яка використовує дварфійське письмо, відома своїми технічними трактатами та каталогами знань про світ природи.",
+        "ru": "Гномий язык, использующий дварфское письмо, славится своими техническими трактатами и каталогами знаний о природном мире.",
+        "en": "The Gnomish language, which uses the Dwarvish script, is renowned for its technical treatises and its catalogs of knowledge about the natural world."
+      },
+      "script": "Dwarvish",
+      "type": "Standard",
+      "typical_speakers": [
+        "Gnomes"
+      ]
+    },
+    {
+      "id": "goblin",
+      "name": {
+        "uk": "Гоблінська",
+        "ru": "Гоблинский",
+        "en": "Goblin"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "script": "Dwarvish",
+      "type": "Standard",
+      "typical_speakers": [
+        "Goblinoids"
+      ]
+    },
+    {
+      "id": "halfling",
+      "name": {
+        "uk": "Галфлінґська",
+        "ru": "Полуросликов",
+        "en": "Halfling"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Мова галфлінґів не є секретною, але вони неохоче діляться нею з іншими. Вони пишуть дуже мало, тому не мають багатої літературної спадщини. Проте їхня усна традиція дуже сильна.",
+        "ru": "Язык полуросликов не является секретным, но они неохотно делятся им с другими. Они пишут очень мало, поэтому у них нет богатого литературного наследия. Однако их устная традиция очень сильна.",
+        "en": "The Halfling language isn't secret, but halflings are loath to share it with others. They write very little, so they don't have a rich body of literature. Their oral tradition, however, is very strong."
+      },
+      "script": "Common",
+      "type": "Standard",
+      "typical_speakers": [
+        "Halflings"
+      ]
+    },
+    {
+      "id": "orc",
+      "name": {
+        "uk": "Ороча",
+        "ru": "Орочий",
+        "en": "Orc"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Ороча — це різка, скрегітлива мова з твердими приголосними. Вона не має власного письма, але використовує дварфійський алфавіт.",
+        "ru": "Орочий — это резкий, скрежещущий язык с твердыми согласными. У него нет собственной письменности, но он использует дварфский алфавит.",
+        "en": "Orc is a harsh, grating language with hard consonants. It has no script of its own but is written in the Dwarvish script."
+      },
+      "script": "Dwarvish",
+      "type": "Standard",
+      "typical_speakers": [
+        "Orcs"
+      ]
+    },
+    {
+      "id": "abyssal",
+      "name": {
+        "uk": "Безодньова",
+        "ru": "Бездны",
+        "en": "Abyssal"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "script": "Infernal",
+      "type": "Exotic",
+      "typical_speakers": [
+        "Demons"
+      ]
+    },
+    {
+      "id": "celestial",
+      "name": {
+        "uk": "Небесна",
+        "ru": "Небесный",
+        "en": "Celestial"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "script": "Celestial",
+      "type": "Exotic",
+      "typical_speakers": [
+        "Celestials"
+      ]
+    },
+    {
+      "id": "draconic",
+      "name": {
+        "uk": "Драконяча",
+        "ru": "Драконий",
+        "en": "Draconic"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Драконяча вважається однією з найдавніших мов і часто використовується у вивченні магії. Для більшості інших істот ця мова звучить різко і містить багато твердих приголосних та шиплячих звуків.",
+        "ru": "Драконий считается одним из старейших языков и часто используется в изучении магии. Для большинства других существ этот язык звучит резко и включает в себя множество твердых согласных и шипящих звуков.",
+        "en": "Draconic is thought to be one of the oldest languages and is often used in the study of magic. The language sounds harsh to most other creatures and includes numerous hard consonants and sibilants."
+      },
+      "script": "Draconic",
+      "type": "Exotic",
+      "typical_speakers": [
+        "Dragons",
+        "Dragonborn"
+      ]
+    },
+    {
+      "id": "deep-speech",
+      "name": {
+        "uk": "Глибинна мова",
+        "ru": "Глубинная речь",
+        "en": "Deep Speech"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "type": "Exotic",
+      "typical_speakers": [
+        "Aboleths",
+        "Cloakers"
+      ]
+    },
+    {
+      "id": "infernal",
+      "name": {
+        "uk": "Інфернальна",
+        "ru": "Инфернальный",
+        "en": "Infernal"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "script": "Infernal",
+      "type": "Exotic",
+      "typical_speakers": [
+        "Devils"
+      ]
+    },
+    {
+      "id": "primordial",
+      "name": {
+        "uk": "Первинна",
+        "ru": "Первичный",
+        "en": "Primordial"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "script": "Dwarvish",
+      "type": "Exotic",
+      "typical_speakers": [
+        "Elementals"
+      ]
+    },
+    {
+      "id": "sylvan",
+      "name": {
+        "uk": "Сільванська",
+        "ru": "Сильван",
+        "en": "Sylvan"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "script": "Elvish",
+      "type": "Exotic",
+      "typical_speakers": [
+        "Fey creatures"
+      ]
+    },
+    {
+      "id": "undercommon",
+      "name": {
+        "uk": "Підземна спільна",
+        "ru": "Подземный",
+        "en": "Undercommon"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "script": "Elvish",
+      "type": "Exotic",
+      "typical_speakers": [
+        "Underdark traders"
+      ]
+    }
+  ]
+}

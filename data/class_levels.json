@@ -1,0 +1,6359 @@
+{
+  "schema_version": 1,
+  "data_version": 1,
+  "updated_at": "2026-05-12T07:53:17Z",
+  "generated_from": [
+    "5e-bits/5e-database@5.7.0/2014/en",
+    "open5e/wotc-srd"
+  ],
+  "languages": [
+    "uk",
+    "ru",
+    "en"
+  ],
+  "count": 290,
+  "items": [
+    {
+      "id": "barbarian-1",
+      "class_id": "barbarian",
+      "level": 1,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "class_specific": {
+        "rage_count": 2,
+        "rage_damage_bonus": 2,
+        "brutal_critical_dice": 0
+      },
+      "feature_refs": [
+        "rage",
+        "barbarian-unarmored-defense"
+      ]
+    },
+    {
+      "id": "barbarian-2",
+      "class_id": "barbarian",
+      "level": 2,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "class_specific": {
+        "rage_count": 2,
+        "rage_damage_bonus": 2,
+        "brutal_critical_dice": 0
+      },
+      "feature_refs": [
+        "reckless-attack",
+        "danger-sense"
+      ]
+    },
+    {
+      "id": "barbarian-3",
+      "class_id": "barbarian",
+      "level": 3,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "class_specific": {
+        "rage_count": 3,
+        "rage_damage_bonus": 2,
+        "brutal_critical_dice": 0
+      },
+      "feature_refs": [
+        "primal-path"
+      ]
+    },
+    {
+      "id": "barbarian-4",
+      "class_id": "barbarian",
+      "level": 4,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 1,
+      "class_specific": {
+        "rage_count": 3,
+        "rage_damage_bonus": 2,
+        "brutal_critical_dice": 0
+      },
+      "feature_refs": [
+        "barbarian-ability-score-improvement-1"
+      ]
+    },
+    {
+      "id": "barbarian-5",
+      "class_id": "barbarian",
+      "level": 5,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "class_specific": {
+        "rage_count": 3,
+        "rage_damage_bonus": 2,
+        "brutal_critical_dice": 0
+      },
+      "feature_refs": [
+        "barbarian-extra-attack",
+        "fast-movement"
+      ]
+    },
+    {
+      "id": "barbarian-6",
+      "class_id": "barbarian",
+      "level": 6,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "class_specific": {
+        "rage_count": 4,
+        "rage_damage_bonus": 2,
+        "brutal_critical_dice": 0
+      },
+      "feature_refs": [
+        "primal-path-improvement-1"
+      ]
+    },
+    {
+      "id": "barbarian-7",
+      "class_id": "barbarian",
+      "level": 7,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "class_specific": {
+        "rage_count": 4,
+        "rage_damage_bonus": 2,
+        "brutal_critical_dice": 0
+      },
+      "feature_refs": [
+        "feral-instinct"
+      ]
+    },
+    {
+      "id": "barbarian-8",
+      "class_id": "barbarian",
+      "level": 8,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 2,
+      "class_specific": {
+        "rage_count": 4,
+        "rage_damage_bonus": 2,
+        "brutal_critical_dice": 0
+      },
+      "feature_refs": [
+        "barbarian-ability-score-improvement-2"
+      ]
+    },
+    {
+      "id": "barbarian-9",
+      "class_id": "barbarian",
+      "level": 9,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "class_specific": {
+        "rage_count": 4,
+        "rage_damage_bonus": 3,
+        "brutal_critical_dice": 1
+      },
+      "feature_refs": [
+        "brutal-critical-1-die"
+      ]
+    },
+    {
+      "id": "barbarian-10",
+      "class_id": "barbarian",
+      "level": 10,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "class_specific": {
+        "rage_count": 4,
+        "rage_damage_bonus": 3,
+        "brutal_critical_dice": 1
+      },
+      "feature_refs": [
+        "primal-path-improvement-2"
+      ]
+    },
+    {
+      "id": "barbarian-11",
+      "class_id": "barbarian",
+      "level": 11,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "class_specific": {
+        "rage_count": 4,
+        "rage_damage_bonus": 3,
+        "brutal_critical_dice": 1
+      },
+      "feature_refs": [
+        "relentless-rage"
+      ]
+    },
+    {
+      "id": "barbarian-12",
+      "class_id": "barbarian",
+      "level": 12,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 3,
+      "class_specific": {
+        "rage_count": 5,
+        "rage_damage_bonus": 3,
+        "brutal_critical_dice": 1
+      },
+      "feature_refs": [
+        "barbarian-ability-score-improvement-3"
+      ]
+    },
+    {
+      "id": "barbarian-13",
+      "class_id": "barbarian",
+      "level": 13,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "class_specific": {
+        "rage_count": 5,
+        "rage_damage_bonus": 3,
+        "brutal_critical_dice": 2
+      },
+      "feature_refs": [
+        "brutal-critical-2-dice"
+      ]
+    },
+    {
+      "id": "barbarian-14",
+      "class_id": "barbarian",
+      "level": 14,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "class_specific": {
+        "rage_count": 5,
+        "rage_damage_bonus": 3,
+        "brutal_critical_dice": 2
+      },
+      "feature_refs": [
+        "primal-path-improvement-3"
+      ]
+    },
+    {
+      "id": "barbarian-15",
+      "class_id": "barbarian",
+      "level": 15,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "class_specific": {
+        "rage_count": 5,
+        "rage_damage_bonus": 3,
+        "brutal_critical_dice": 2
+      },
+      "feature_refs": [
+        "persistent-rage"
+      ]
+    },
+    {
+      "id": "barbarian-16",
+      "class_id": "barbarian",
+      "level": 16,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 4,
+      "class_specific": {
+        "rage_count": 5,
+        "rage_damage_bonus": 4,
+        "brutal_critical_dice": 2
+      },
+      "feature_refs": [
+        "barbarian-ability-score-improvement-4"
+      ]
+    },
+    {
+      "id": "barbarian-17",
+      "class_id": "barbarian",
+      "level": 17,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 4,
+      "class_specific": {
+        "rage_count": 6,
+        "rage_damage_bonus": 4,
+        "brutal_critical_dice": 3
+      },
+      "feature_refs": [
+        "brutal-critical-3-dice"
+      ]
+    },
+    {
+      "id": "barbarian-18",
+      "class_id": "barbarian",
+      "level": 18,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 4,
+      "class_specific": {
+        "rage_count": 6,
+        "rage_damage_bonus": 4,
+        "brutal_critical_dice": 3
+      },
+      "feature_refs": [
+        "indomitable-might"
+      ]
+    },
+    {
+      "id": "barbarian-19",
+      "class_id": "barbarian",
+      "level": 19,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 5,
+      "class_specific": {
+        "rage_count": 6,
+        "rage_damage_bonus": 4,
+        "brutal_critical_dice": 3
+      },
+      "feature_refs": [
+        "barbarian-ability-score-improvement-5"
+      ]
+    },
+    {
+      "id": "barbarian-20",
+      "class_id": "barbarian",
+      "level": 20,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 5,
+      "class_specific": {
+        "rage_count": 9999,
+        "rage_damage_bonus": 4,
+        "brutal_critical_dice": 3
+      },
+      "feature_refs": [
+        "primal-champion"
+      ]
+    },
+    {
+      "id": "bard-1",
+      "class_id": "bard",
+      "level": 1,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "spellcasting": {
+        "cantrips_known": 2,
+        "spells_known": 4,
+        "spell_slots_level_1": 2,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "bardic_inspiration_die": 6,
+        "song_of_rest_die": 0,
+        "magical_secrets_max_5": 0,
+        "magical_secrets_max_7": 0,
+        "magical_secrets_max_9": 0
+      },
+      "feature_refs": [
+        "spellcasting-bard",
+        "bardic-inspiration-d6"
+      ]
+    },
+    {
+      "id": "bard-2",
+      "class_id": "bard",
+      "level": 2,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "spellcasting": {
+        "cantrips_known": 2,
+        "spells_known": 5,
+        "spell_slots_level_1": 3,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "bardic_inspiration_die": 6,
+        "song_of_rest_die": 6,
+        "magical_secrets_max_5": 0,
+        "magical_secrets_max_7": 0,
+        "magical_secrets_max_9": 0
+      },
+      "feature_refs": [
+        "jack-of-all-trades",
+        "song-of-rest-d6"
+      ]
+    },
+    {
+      "id": "bard-3",
+      "class_id": "bard",
+      "level": 3,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "spellcasting": {
+        "cantrips_known": 2,
+        "spells_known": 6,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 2,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "bardic_inspiration_die": 6,
+        "song_of_rest_die": 6,
+        "magical_secrets_max_5": 0,
+        "magical_secrets_max_7": 0,
+        "magical_secrets_max_9": 0
+      },
+      "feature_refs": [
+        "bard-expertise-1",
+        "bard-college"
+      ]
+    },
+    {
+      "id": "bard-4",
+      "class_id": "bard",
+      "level": 4,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "cantrips_known": 3,
+        "spells_known": 7,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "bardic_inspiration_die": 6,
+        "song_of_rest_die": 6,
+        "magical_secrets_max_5": 0,
+        "magical_secrets_max_7": 0,
+        "magical_secrets_max_9": 0
+      },
+      "feature_refs": [
+        "bard-ability-score-improvement-1"
+      ]
+    },
+    {
+      "id": "bard-5",
+      "class_id": "bard",
+      "level": 5,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "cantrips_known": 3,
+        "spells_known": 8,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 2,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "bardic_inspiration_die": 8,
+        "song_of_rest_die": 6,
+        "magical_secrets_max_5": 0,
+        "magical_secrets_max_7": 0,
+        "magical_secrets_max_9": 0
+      },
+      "feature_refs": [
+        "bardic-inspiration-d8",
+        "font-of-inspiration"
+      ]
+    },
+    {
+      "id": "bard-6",
+      "class_id": "bard",
+      "level": 6,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "cantrips_known": 3,
+        "spells_known": 9,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "bardic_inspiration_die": 8,
+        "song_of_rest_die": 6,
+        "magical_secrets_max_5": 0,
+        "magical_secrets_max_7": 0,
+        "magical_secrets_max_9": 0
+      },
+      "feature_refs": [
+        "countercharm",
+        "bard-college-improvement-1"
+      ]
+    },
+    {
+      "id": "bard-7",
+      "class_id": "bard",
+      "level": 7,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "cantrips_known": 3,
+        "spells_known": 10,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 1,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "bardic_inspiration_die": 8,
+        "song_of_rest_die": 6,
+        "magical_secrets_max_5": 0,
+        "magical_secrets_max_7": 0,
+        "magical_secrets_max_9": 0
+      }
+    },
+    {
+      "id": "bard-8",
+      "class_id": "bard",
+      "level": 8,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "cantrips_known": 3,
+        "spells_known": 11,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 2,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "bardic_inspiration_die": 8,
+        "song_of_rest_die": 6,
+        "magical_secrets_max_5": 0,
+        "magical_secrets_max_7": 0,
+        "magical_secrets_max_9": 0
+      },
+      "feature_refs": [
+        "bard-ability-score-improvement-2"
+      ]
+    },
+    {
+      "id": "bard-9",
+      "class_id": "bard",
+      "level": 9,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "cantrips_known": 3,
+        "spells_known": 12,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 1,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "bardic_inspiration_die": 8,
+        "song_of_rest_die": 8,
+        "magical_secrets_max_5": 0,
+        "magical_secrets_max_7": 0,
+        "magical_secrets_max_9": 0
+      },
+      "feature_refs": [
+        "song-of-rest-d8"
+      ]
+    },
+    {
+      "id": "bard-10",
+      "class_id": "bard",
+      "level": 10,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spells_known": 14,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "bardic_inspiration_die": 10,
+        "song_of_rest_die": 8,
+        "magical_secrets_max_5": 2,
+        "magical_secrets_max_7": 0,
+        "magical_secrets_max_9": 0
+      },
+      "feature_refs": [
+        "bard-expertise-2",
+        "bardic-inspiration-d10",
+        "magical-secrets-1"
+      ]
+    },
+    {
+      "id": "bard-11",
+      "class_id": "bard",
+      "level": 11,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spells_known": 15,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "bardic_inspiration_die": 10,
+        "song_of_rest_die": 8,
+        "magical_secrets_max_5": 2,
+        "magical_secrets_max_7": 0,
+        "magical_secrets_max_9": 0
+      }
+    },
+    {
+      "id": "bard-12",
+      "class_id": "bard",
+      "level": 12,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spells_known": 15,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "bardic_inspiration_die": 10,
+        "song_of_rest_die": 8,
+        "magical_secrets_max_5": 2,
+        "magical_secrets_max_7": 0,
+        "magical_secrets_max_9": 0
+      },
+      "feature_refs": [
+        "bard-ability-score-improvement-3"
+      ]
+    },
+    {
+      "id": "bard-13",
+      "class_id": "bard",
+      "level": 13,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spells_known": 16,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "bardic_inspiration_die": 10,
+        "song_of_rest_die": 10,
+        "magical_secrets_max_5": 2,
+        "magical_secrets_max_7": 0,
+        "magical_secrets_max_9": 0
+      },
+      "feature_refs": [
+        "song-of-rest-d10"
+      ]
+    },
+    {
+      "id": "bard-14",
+      "class_id": "bard",
+      "level": 14,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spells_known": 18,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "bardic_inspiration_die": 10,
+        "song_of_rest_die": 10,
+        "magical_secrets_max_5": 2,
+        "magical_secrets_max_7": 2,
+        "magical_secrets_max_9": 0
+      },
+      "feature_refs": [
+        "magical-secrets-2",
+        "bard-college-improvement-2"
+      ]
+    },
+    {
+      "id": "bard-15",
+      "class_id": "bard",
+      "level": 15,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spells_known": 19,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 1,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "bardic_inspiration_die": 12,
+        "song_of_rest_die": 10,
+        "magical_secrets_max_5": 2,
+        "magical_secrets_max_7": 2,
+        "magical_secrets_max_9": 0
+      },
+      "feature_refs": [
+        "bardic-inspiration-d12"
+      ]
+    },
+    {
+      "id": "bard-16",
+      "class_id": "bard",
+      "level": 16,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 4,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spells_known": 19,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 1,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "bardic_inspiration_die": 12,
+        "song_of_rest_die": 10,
+        "magical_secrets_max_5": 2,
+        "magical_secrets_max_7": 2,
+        "magical_secrets_max_9": 0
+      },
+      "feature_refs": [
+        "bard-ability-score-improvement-4"
+      ]
+    },
+    {
+      "id": "bard-17",
+      "class_id": "bard",
+      "level": 17,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 4,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spells_known": 20,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 1,
+        "spell_slots_level_9": 1
+      },
+      "class_specific": {
+        "bardic_inspiration_die": 12,
+        "song_of_rest_die": 12,
+        "magical_secrets_max_5": 2,
+        "magical_secrets_max_7": 2,
+        "magical_secrets_max_9": 0
+      },
+      "feature_refs": [
+        "song-of-rest-d12"
+      ]
+    },
+    {
+      "id": "bard-18",
+      "class_id": "bard",
+      "level": 18,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 4,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spells_known": 22,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 3,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 1,
+        "spell_slots_level_9": 1
+      },
+      "class_specific": {
+        "bardic_inspiration_die": 12,
+        "song_of_rest_die": 12,
+        "magical_secrets_max_5": 2,
+        "magical_secrets_max_7": 2,
+        "magical_secrets_max_9": 2
+      },
+      "feature_refs": [
+        "magical-secrets-3"
+      ]
+    },
+    {
+      "id": "bard-19",
+      "class_id": "bard",
+      "level": 19,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 5,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spells_known": 22,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 3,
+        "spell_slots_level_6": 2,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 1,
+        "spell_slots_level_9": 1
+      },
+      "class_specific": {
+        "bardic_inspiration_die": 12,
+        "song_of_rest_die": 12,
+        "magical_secrets_max_5": 2,
+        "magical_secrets_max_7": 2,
+        "magical_secrets_max_9": 2
+      },
+      "feature_refs": [
+        "bard-ability-score-improvement-5"
+      ]
+    },
+    {
+      "id": "bard-20",
+      "class_id": "bard",
+      "level": 20,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 5,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spells_known": 22,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 3,
+        "spell_slots_level_6": 2,
+        "spell_slots_level_7": 2,
+        "spell_slots_level_8": 1,
+        "spell_slots_level_9": 1
+      },
+      "class_specific": {
+        "bardic_inspiration_die": 12,
+        "song_of_rest_die": 12,
+        "magical_secrets_max_5": 2,
+        "magical_secrets_max_7": 2,
+        "magical_secrets_max_9": 2
+      },
+      "feature_refs": [
+        "superior-inspiration"
+      ]
+    },
+    {
+      "id": "cleric-1",
+      "class_id": "cleric",
+      "level": 1,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "spellcasting": {
+        "cantrips_known": 3,
+        "spell_slots_level_1": 2,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "channel_divinity_charges": 0,
+        "destroy_undead_cr": 0
+      },
+      "feature_refs": [
+        "spellcasting-cleric",
+        "divine-domain",
+        "domain-spells-1"
+      ]
+    },
+    {
+      "id": "cleric-2",
+      "class_id": "cleric",
+      "level": 2,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "spellcasting": {
+        "cantrips_known": 3,
+        "spell_slots_level_1": 3,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "channel_divinity_charges": 1,
+        "destroy_undead_cr": 0
+      },
+      "feature_refs": [
+        "channel-divinity-1-rest",
+        "channel-divinity-turn-undead",
+        "divine-domain-improvement-1"
+      ]
+    },
+    {
+      "id": "cleric-3",
+      "class_id": "cleric",
+      "level": 3,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "spellcasting": {
+        "cantrips_known": 3,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 2,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "channel_divinity_charges": 1,
+        "destroy_undead_cr": 0
+      },
+      "feature_refs": [
+        "domain-spells-2"
+      ]
+    },
+    {
+      "id": "cleric-4",
+      "class_id": "cleric",
+      "level": 4,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "channel_divinity_charges": 1,
+        "destroy_undead_cr": 0
+      },
+      "feature_refs": [
+        "cleric-ability-score-improvement-1"
+      ]
+    },
+    {
+      "id": "cleric-5",
+      "class_id": "cleric",
+      "level": 5,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 2,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "channel_divinity_charges": 1,
+        "destroy_undead_cr": 0.5
+      },
+      "feature_refs": [
+        "domain-spells-3",
+        "destroy-undead-cr-1-2-or-below"
+      ]
+    },
+    {
+      "id": "cleric-6",
+      "class_id": "cleric",
+      "level": 6,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "channel_divinity_charges": 2,
+        "destroy_undead_cr": 0.5
+      },
+      "feature_refs": [
+        "channel-divinity-2-rest",
+        "divine-domain-improvement-2"
+      ]
+    },
+    {
+      "id": "cleric-7",
+      "class_id": "cleric",
+      "level": 7,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 1,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "channel_divinity_charges": 2,
+        "destroy_undead_cr": 0.5
+      },
+      "feature_refs": [
+        "domain-spells-4"
+      ]
+    },
+    {
+      "id": "cleric-8",
+      "class_id": "cleric",
+      "level": 8,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 2,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "channel_divinity_charges": 2,
+        "destroy_undead_cr": 1
+      },
+      "feature_refs": [
+        "cleric-ability-score-improvement-2",
+        "destroy-undead-cr-1-or-below",
+        "divine-domain-improvement-3"
+      ]
+    },
+    {
+      "id": "cleric-9",
+      "class_id": "cleric",
+      "level": 9,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 1,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "channel_divinity_charges": 2,
+        "destroy_undead_cr": 1
+      },
+      "feature_refs": [
+        "domain-spells-5"
+      ]
+    },
+    {
+      "id": "cleric-10",
+      "class_id": "cleric",
+      "level": 10,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "cantrips_known": 5,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "channel_divinity_charges": 2,
+        "destroy_undead_cr": 1
+      },
+      "feature_refs": [
+        "divine-intervention"
+      ]
+    },
+    {
+      "id": "cleric-11",
+      "class_id": "cleric",
+      "level": 11,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "cantrips_known": 5,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "channel_divinity_charges": 2,
+        "destroy_undead_cr": 2
+      },
+      "feature_refs": [
+        "destroy-undead-cr-2-or-below"
+      ]
+    },
+    {
+      "id": "cleric-12",
+      "class_id": "cleric",
+      "level": 12,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "cantrips_known": 5,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "channel_divinity_charges": 2,
+        "destroy_undead_cr": 2
+      },
+      "feature_refs": [
+        "cleric-ability-score-improvement-3"
+      ]
+    },
+    {
+      "id": "cleric-13",
+      "class_id": "cleric",
+      "level": 13,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "cantrips_known": 5,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "channel_divinity_charges": 2,
+        "destroy_undead_cr": 2
+      }
+    },
+    {
+      "id": "cleric-14",
+      "class_id": "cleric",
+      "level": 14,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "cantrips_known": 5,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "channel_divinity_charges": 2,
+        "destroy_undead_cr": 3
+      },
+      "feature_refs": [
+        "destroy-undead-cr-3-or-below"
+      ]
+    },
+    {
+      "id": "cleric-15",
+      "class_id": "cleric",
+      "level": 15,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "cantrips_known": 5,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 1,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "channel_divinity_charges": 2,
+        "destroy_undead_cr": 3
+      }
+    },
+    {
+      "id": "cleric-16",
+      "class_id": "cleric",
+      "level": 16,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 4,
+      "spellcasting": {
+        "cantrips_known": 5,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 1,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "channel_divinity_charges": 2,
+        "destroy_undead_cr": 3
+      },
+      "feature_refs": [
+        "cleric-ability-score-improvement-4"
+      ]
+    },
+    {
+      "id": "cleric-17",
+      "class_id": "cleric",
+      "level": 17,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 4,
+      "spellcasting": {
+        "cantrips_known": 5,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 1,
+        "spell_slots_level_9": 1
+      },
+      "class_specific": {
+        "channel_divinity_charges": 2,
+        "destroy_undead_cr": 4
+      },
+      "feature_refs": [
+        "destroy-undead-cr-4-or-below",
+        "divine-domain-improvement-4"
+      ]
+    },
+    {
+      "id": "cleric-18",
+      "class_id": "cleric",
+      "level": 18,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 4,
+      "spellcasting": {
+        "cantrips_known": 5,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 3,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 1,
+        "spell_slots_level_9": 1
+      },
+      "class_specific": {
+        "channel_divinity_charges": 3,
+        "destroy_undead_cr": 4
+      },
+      "feature_refs": [
+        "channel-divinity-3-rest"
+      ]
+    },
+    {
+      "id": "cleric-19",
+      "class_id": "cleric",
+      "level": 19,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 5,
+      "spellcasting": {
+        "cantrips_known": 5,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 3,
+        "spell_slots_level_6": 2,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 1,
+        "spell_slots_level_9": 1
+      },
+      "class_specific": {
+        "channel_divinity_charges": 3,
+        "destroy_undead_cr": 4
+      },
+      "feature_refs": [
+        "cleric-ability-score-improvement-5"
+      ]
+    },
+    {
+      "id": "cleric-20",
+      "class_id": "cleric",
+      "level": 20,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 5,
+      "spellcasting": {
+        "cantrips_known": 5,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 3,
+        "spell_slots_level_6": 2,
+        "spell_slots_level_7": 2,
+        "spell_slots_level_8": 1,
+        "spell_slots_level_9": 1
+      },
+      "class_specific": {
+        "channel_divinity_charges": 3,
+        "destroy_undead_cr": 4
+      },
+      "feature_refs": [
+        "divine-intervention-improvement"
+      ]
+    },
+    {
+      "id": "druid-1",
+      "class_id": "druid",
+      "level": 1,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "spellcasting": {
+        "cantrips_known": 2,
+        "spell_slots_level_1": 2,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "wild_shape_max_cr": 0,
+        "wild_shape_swim": false,
+        "wild_shape_fly": false
+      },
+      "feature_refs": [
+        "spellcasting-druid",
+        "druidic"
+      ]
+    },
+    {
+      "id": "druid-2",
+      "class_id": "druid",
+      "level": 2,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "spellcasting": {
+        "cantrips_known": 2,
+        "spell_slots_level_1": 3,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "wild_shape_max_cr": 0.25,
+        "wild_shape_swim": false,
+        "wild_shape_fly": false
+      },
+      "feature_refs": [
+        "wild-shape-cr-1-4-or-below-no-flying-or-swim-speed",
+        "druid-circle"
+      ]
+    },
+    {
+      "id": "druid-3",
+      "class_id": "druid",
+      "level": 3,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "spellcasting": {
+        "cantrips_known": 2,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 2,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "wild_shape_max_cr": 0.25,
+        "wild_shape_swim": false,
+        "wild_shape_fly": false
+      }
+    },
+    {
+      "id": "druid-4",
+      "class_id": "druid",
+      "level": 4,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "cantrips_known": 3,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "wild_shape_max_cr": 0.5,
+        "wild_shape_swim": true,
+        "wild_shape_fly": false
+      },
+      "feature_refs": [
+        "wild-shape-cr-1-2-or-below-no-flying-speed",
+        "druid-ability-score-improvement-1"
+      ]
+    },
+    {
+      "id": "druid-5",
+      "class_id": "druid",
+      "level": 5,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "cantrips_known": 3,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 2,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "wild_shape_max_cr": 0.5,
+        "wild_shape_swim": true,
+        "wild_shape_fly": false
+      }
+    },
+    {
+      "id": "druid-6",
+      "class_id": "druid",
+      "level": 6,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "cantrips_known": 3,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "wild_shape_max_cr": 0.5,
+        "wild_shape_swim": true,
+        "wild_shape_fly": false
+      },
+      "feature_refs": [
+        "druid-circle-improvement-1"
+      ]
+    },
+    {
+      "id": "druid-7",
+      "class_id": "druid",
+      "level": 7,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "cantrips_known": 3,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 1,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "wild_shape_max_cr": 1,
+        "wild_shape_swim": true,
+        "wild_shape_fly": false
+      }
+    },
+    {
+      "id": "druid-8",
+      "class_id": "druid",
+      "level": 8,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "cantrips_known": 3,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 2,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "wild_shape_max_cr": 1,
+        "wild_shape_swim": true,
+        "wild_shape_fly": true
+      },
+      "feature_refs": [
+        "wild-shape-cr-1-or-below",
+        "druid-ability-score-improvement-2"
+      ]
+    },
+    {
+      "id": "druid-9",
+      "class_id": "druid",
+      "level": 9,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "cantrips_known": 3,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 1,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "wild_shape_max_cr": 1,
+        "wild_shape_swim": true,
+        "wild_shape_fly": true
+      }
+    },
+    {
+      "id": "druid-10",
+      "class_id": "druid",
+      "level": 10,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "wild_shape_max_cr": 1,
+        "wild_shape_swim": true,
+        "wild_shape_fly": true
+      },
+      "feature_refs": [
+        "druid-circle-improvement-2"
+      ]
+    },
+    {
+      "id": "druid-11",
+      "class_id": "druid",
+      "level": 11,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "wild_shape_max_cr": 1,
+        "wild_shape_swim": true,
+        "wild_shape_fly": true
+      }
+    },
+    {
+      "id": "druid-12",
+      "class_id": "druid",
+      "level": 12,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "wild_shape_max_cr": 1,
+        "wild_shape_swim": true,
+        "wild_shape_fly": true
+      },
+      "feature_refs": [
+        "druid-ability-score-improvement-3"
+      ]
+    },
+    {
+      "id": "druid-13",
+      "class_id": "druid",
+      "level": 13,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "wild_shape_max_cr": 1,
+        "wild_shape_swim": true,
+        "wild_shape_fly": true
+      }
+    },
+    {
+      "id": "druid-14",
+      "class_id": "druid",
+      "level": 14,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "wild_shape_max_cr": 1,
+        "wild_shape_swim": true,
+        "wild_shape_fly": true
+      },
+      "feature_refs": [
+        "druid-circle-improvement-3"
+      ]
+    },
+    {
+      "id": "druid-15",
+      "class_id": "druid",
+      "level": 15,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 1,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "wild_shape_max_cr": 1,
+        "wild_shape_swim": true,
+        "wild_shape_fly": true
+      }
+    },
+    {
+      "id": "druid-16",
+      "class_id": "druid",
+      "level": 16,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 4,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 1,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "wild_shape_max_cr": 1,
+        "wild_shape_swim": true,
+        "wild_shape_fly": true
+      },
+      "feature_refs": [
+        "druid-ability-score-improvement-4"
+      ]
+    },
+    {
+      "id": "druid-17",
+      "class_id": "druid",
+      "level": 17,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 4,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 1,
+        "spell_slots_level_9": 1
+      },
+      "class_specific": {
+        "wild_shape_max_cr": 1,
+        "wild_shape_swim": true,
+        "wild_shape_fly": true
+      }
+    },
+    {
+      "id": "druid-18",
+      "class_id": "druid",
+      "level": 18,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 4,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 3,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 1,
+        "spell_slots_level_9": 1
+      },
+      "class_specific": {
+        "wild_shape_max_cr": 1,
+        "wild_shape_swim": true,
+        "wild_shape_fly": true
+      },
+      "feature_refs": [
+        "druid-timeless-body",
+        "beast-spells"
+      ]
+    },
+    {
+      "id": "druid-19",
+      "class_id": "druid",
+      "level": 19,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 5,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 3,
+        "spell_slots_level_6": 2,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 1,
+        "spell_slots_level_9": 1
+      },
+      "class_specific": {
+        "wild_shape_max_cr": 1,
+        "wild_shape_swim": true,
+        "wild_shape_fly": true
+      },
+      "feature_refs": [
+        "druid-ability-score-improvement-5"
+      ]
+    },
+    {
+      "id": "druid-20",
+      "class_id": "druid",
+      "level": 20,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 5,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 3,
+        "spell_slots_level_6": 2,
+        "spell_slots_level_7": 2,
+        "spell_slots_level_8": 1,
+        "spell_slots_level_9": 1
+      },
+      "class_specific": {
+        "wild_shape_max_cr": 1,
+        "wild_shape_swim": true,
+        "wild_shape_fly": true
+      },
+      "feature_refs": [
+        "archdruid"
+      ]
+    },
+    {
+      "id": "fighter-1",
+      "class_id": "fighter",
+      "level": 1,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "class_specific": {
+        "action_surges": 0,
+        "indomitable_uses": 0,
+        "extra_attacks": 0
+      },
+      "feature_refs": [
+        "fighter-fighting-style",
+        "second-wind"
+      ]
+    },
+    {
+      "id": "fighter-2",
+      "class_id": "fighter",
+      "level": 2,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "class_specific": {
+        "action_surges": 1,
+        "indomitable_uses": 0,
+        "extra_attacks": 0
+      },
+      "feature_refs": [
+        "action-surge-1-use"
+      ]
+    },
+    {
+      "id": "fighter-3",
+      "class_id": "fighter",
+      "level": 3,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "class_specific": {
+        "action_surges": 1,
+        "indomitable_uses": 0,
+        "extra_attacks": 0
+      },
+      "feature_refs": [
+        "martial-archetype"
+      ]
+    },
+    {
+      "id": "fighter-4",
+      "class_id": "fighter",
+      "level": 4,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 1,
+      "class_specific": {
+        "action_surges": 1,
+        "indomitable_uses": 0,
+        "extra_attacks": 0
+      },
+      "feature_refs": [
+        "fighter-ability-score-improvement-1"
+      ]
+    },
+    {
+      "id": "fighter-5",
+      "class_id": "fighter",
+      "level": 5,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "class_specific": {
+        "action_surges": 1,
+        "indomitable_uses": 0,
+        "extra_attacks": 1
+      },
+      "feature_refs": [
+        "extra-attack-1"
+      ]
+    },
+    {
+      "id": "fighter-6",
+      "class_id": "fighter",
+      "level": 6,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 2,
+      "class_specific": {
+        "action_surges": 1,
+        "indomitable_uses": 0,
+        "extra_attacks": 1
+      },
+      "feature_refs": [
+        "fighter-ability-score-improvement-2"
+      ]
+    },
+    {
+      "id": "fighter-7",
+      "class_id": "fighter",
+      "level": 7,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 2,
+      "class_specific": {
+        "action_surges": 1,
+        "indomitable_uses": 0,
+        "extra_attacks": 1
+      },
+      "feature_refs": [
+        "martial-archetype-improvement-1"
+      ]
+    },
+    {
+      "id": "fighter-8",
+      "class_id": "fighter",
+      "level": 8,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 3,
+      "class_specific": {
+        "action_surges": 1,
+        "indomitable_uses": 0,
+        "extra_attacks": 1
+      },
+      "feature_refs": [
+        "fighter-ability-score-improvement-3"
+      ]
+    },
+    {
+      "id": "fighter-9",
+      "class_id": "fighter",
+      "level": 9,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 3,
+      "class_specific": {
+        "action_surges": 1,
+        "indomitable_uses": 1,
+        "extra_attacks": 1
+      },
+      "feature_refs": [
+        "indomitable-1-use"
+      ]
+    },
+    {
+      "id": "fighter-10",
+      "class_id": "fighter",
+      "level": 10,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 3,
+      "class_specific": {
+        "action_surges": 1,
+        "indomitable_uses": 1,
+        "extra_attacks": 1
+      },
+      "feature_refs": [
+        "martial-archetype-improvement-2"
+      ]
+    },
+    {
+      "id": "fighter-11",
+      "class_id": "fighter",
+      "level": 11,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 3,
+      "class_specific": {
+        "action_surges": 1,
+        "indomitable_uses": 1,
+        "extra_attacks": 2
+      },
+      "feature_refs": [
+        "extra-attack-2"
+      ]
+    },
+    {
+      "id": "fighter-12",
+      "class_id": "fighter",
+      "level": 12,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 4,
+      "class_specific": {
+        "action_surges": 1,
+        "indomitable_uses": 1,
+        "extra_attacks": 2
+      },
+      "feature_refs": [
+        "fighter-ability-score-improvement-4"
+      ]
+    },
+    {
+      "id": "fighter-13",
+      "class_id": "fighter",
+      "level": 13,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 4,
+      "class_specific": {
+        "action_surges": 1,
+        "indomitable_uses": 2,
+        "extra_attacks": 2
+      },
+      "feature_refs": [
+        "indomitable-2-uses"
+      ]
+    },
+    {
+      "id": "fighter-14",
+      "class_id": "fighter",
+      "level": 14,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 5,
+      "class_specific": {
+        "action_surges": 1,
+        "indomitable_uses": 2,
+        "extra_attacks": 2
+      },
+      "feature_refs": [
+        "fighter-ability-score-improvement-5"
+      ]
+    },
+    {
+      "id": "fighter-15",
+      "class_id": "fighter",
+      "level": 15,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 5,
+      "class_specific": {
+        "action_surges": 1,
+        "indomitable_uses": 2,
+        "extra_attacks": 2
+      },
+      "feature_refs": [
+        "martial-archetype-improvement-3"
+      ]
+    },
+    {
+      "id": "fighter-16",
+      "class_id": "fighter",
+      "level": 16,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 6,
+      "class_specific": {
+        "action_surges": 1,
+        "indomitable_uses": 2,
+        "extra_attacks": 2
+      },
+      "feature_refs": [
+        "fighter-ability-score-improvement-6"
+      ]
+    },
+    {
+      "id": "fighter-17",
+      "class_id": "fighter",
+      "level": 17,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 6,
+      "class_specific": {
+        "action_surges": 2,
+        "indomitable_uses": 3,
+        "extra_attacks": 2
+      },
+      "feature_refs": [
+        "action-surge-2-uses",
+        "indomitable-3-uses"
+      ]
+    },
+    {
+      "id": "fighter-18",
+      "class_id": "fighter",
+      "level": 18,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 6,
+      "class_specific": {
+        "action_surges": 2,
+        "indomitable_uses": 3,
+        "extra_attacks": 2
+      },
+      "feature_refs": [
+        "martial-archetype-improvement-4"
+      ]
+    },
+    {
+      "id": "fighter-19",
+      "class_id": "fighter",
+      "level": 19,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 7,
+      "class_specific": {
+        "action_surges": 2,
+        "indomitable_uses": 3,
+        "extra_attacks": 2
+      },
+      "feature_refs": [
+        "fighter-ability-score-improvement-7"
+      ]
+    },
+    {
+      "id": "fighter-20",
+      "class_id": "fighter",
+      "level": 20,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 7,
+      "class_specific": {
+        "action_surges": 2,
+        "indomitable_uses": 3,
+        "extra_attacks": 3
+      },
+      "feature_refs": [
+        "extra-attack-3"
+      ]
+    },
+    {
+      "id": "monk-1",
+      "class_id": "monk",
+      "level": 1,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "class_specific": {
+        "martial_arts": {
+          "dice_count": 1,
+          "dice_value": 4
+        },
+        "ki_points": 0,
+        "unarmored_movement": 0
+      },
+      "feature_refs": [
+        "monk-unarmored-defense",
+        "martial-arts"
+      ]
+    },
+    {
+      "id": "monk-2",
+      "class_id": "monk",
+      "level": 2,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "class_specific": {
+        "martial_arts": {
+          "dice_count": 1,
+          "dice_value": 4
+        },
+        "ki_points": 2,
+        "unarmored_movement": 10
+      },
+      "feature_refs": [
+        "ki",
+        "flurry-of-blows",
+        "patient-defense",
+        "step-of-the-wind",
+        "unarmored-movement-1"
+      ]
+    },
+    {
+      "id": "monk-3",
+      "class_id": "monk",
+      "level": 3,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "class_specific": {
+        "martial_arts": {
+          "dice_count": 1,
+          "dice_value": 4
+        },
+        "ki_points": 3,
+        "unarmored_movement": 10
+      },
+      "feature_refs": [
+        "monastic-tradition",
+        "deflect-missiles"
+      ]
+    },
+    {
+      "id": "monk-4",
+      "class_id": "monk",
+      "level": 4,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 1,
+      "class_specific": {
+        "martial_arts": {
+          "dice_count": 1,
+          "dice_value": 4
+        },
+        "ki_points": 4,
+        "unarmored_movement": 10
+      },
+      "feature_refs": [
+        "monk-ability-score-improvement-1",
+        "slow-fall"
+      ]
+    },
+    {
+      "id": "monk-5",
+      "class_id": "monk",
+      "level": 5,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "class_specific": {
+        "martial_arts": {
+          "dice_count": 1,
+          "dice_value": 6
+        },
+        "ki_points": 5,
+        "unarmored_movement": 10
+      },
+      "feature_refs": [
+        "monk-extra-attack",
+        "stunning-strike"
+      ]
+    },
+    {
+      "id": "monk-6",
+      "class_id": "monk",
+      "level": 6,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "class_specific": {
+        "martial_arts": {
+          "dice_count": 1,
+          "dice_value": 6
+        },
+        "ki_points": 6,
+        "unarmored_movement": 15
+      },
+      "feature_refs": [
+        "ki-empowered-strikes",
+        "monastic-tradition-improvement-1"
+      ]
+    },
+    {
+      "id": "monk-7",
+      "class_id": "monk",
+      "level": 7,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "class_specific": {
+        "martial_arts": {
+          "dice_count": 1,
+          "dice_value": 6
+        },
+        "ki_points": 7,
+        "unarmored_movement": 15
+      },
+      "feature_refs": [
+        "monk-evasion",
+        "stillness-of-mind"
+      ]
+    },
+    {
+      "id": "monk-8",
+      "class_id": "monk",
+      "level": 8,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 2,
+      "class_specific": {
+        "martial_arts": {
+          "dice_count": 1,
+          "dice_value": 6
+        },
+        "ki_points": 8,
+        "unarmored_movement": 15
+      },
+      "feature_refs": [
+        "monk-ability-score-improvement-2"
+      ]
+    },
+    {
+      "id": "monk-9",
+      "class_id": "monk",
+      "level": 9,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "class_specific": {
+        "martial_arts": {
+          "dice_count": 1,
+          "dice_value": 6
+        },
+        "ki_points": 9,
+        "unarmored_movement": 15
+      },
+      "feature_refs": [
+        "unarmored-movement-2"
+      ]
+    },
+    {
+      "id": "monk-10",
+      "class_id": "monk",
+      "level": 10,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "class_specific": {
+        "martial_arts": {
+          "dice_count": 1,
+          "dice_value": 6
+        },
+        "ki_points": 10,
+        "unarmored_movement": 20
+      },
+      "feature_refs": [
+        "purity-of-body"
+      ]
+    },
+    {
+      "id": "monk-11",
+      "class_id": "monk",
+      "level": 11,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "class_specific": {
+        "martial_arts": {
+          "dice_count": 1,
+          "dice_value": 8
+        },
+        "ki_points": 11,
+        "unarmored_movement": 20
+      },
+      "feature_refs": [
+        "monastic-tradition-improvement-2"
+      ]
+    },
+    {
+      "id": "monk-12",
+      "class_id": "monk",
+      "level": 12,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 3,
+      "class_specific": {
+        "martial_arts": {
+          "dice_count": 1,
+          "dice_value": 8
+        },
+        "ki_points": 12,
+        "unarmored_movement": 20
+      },
+      "feature_refs": [
+        "monk-ability-score-improvement-3"
+      ]
+    },
+    {
+      "id": "monk-13",
+      "class_id": "monk",
+      "level": 13,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "class_specific": {
+        "martial_arts": {
+          "dice_count": 1,
+          "dice_value": 8
+        },
+        "ki_points": 13,
+        "unarmored_movement": 20
+      },
+      "feature_refs": [
+        "tongue-of-the-sun-and-moon"
+      ]
+    },
+    {
+      "id": "monk-14",
+      "class_id": "monk",
+      "level": 14,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "class_specific": {
+        "martial_arts": {
+          "dice_count": 1,
+          "dice_value": 8
+        },
+        "ki_points": 14,
+        "unarmored_movement": 25
+      },
+      "feature_refs": [
+        "diamond-soul"
+      ]
+    },
+    {
+      "id": "monk-15",
+      "class_id": "monk",
+      "level": 15,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "class_specific": {
+        "martial_arts": {
+          "dice_count": 1,
+          "dice_value": 8
+        },
+        "ki_points": 15,
+        "unarmored_movement": 25
+      },
+      "feature_refs": [
+        "monk-timeless-body"
+      ]
+    },
+    {
+      "id": "monk-16",
+      "class_id": "monk",
+      "level": 16,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 4,
+      "class_specific": {
+        "martial_arts": {
+          "dice_count": 1,
+          "dice_value": 8
+        },
+        "ki_points": 16,
+        "unarmored_movement": 25
+      },
+      "feature_refs": [
+        "monk-ability-score-improvement-4"
+      ]
+    },
+    {
+      "id": "monk-17",
+      "class_id": "monk",
+      "level": 17,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 4,
+      "class_specific": {
+        "martial_arts": {
+          "dice_count": 1,
+          "dice_value": 10
+        },
+        "ki_points": 17,
+        "unarmored_movement": 25
+      },
+      "feature_refs": [
+        "monastic-tradition-improvement-3"
+      ]
+    },
+    {
+      "id": "monk-18",
+      "class_id": "monk",
+      "level": 18,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 4,
+      "class_specific": {
+        "martial_arts": {
+          "dice_count": 1,
+          "dice_value": 10
+        },
+        "ki_points": 18,
+        "unarmored_movement": 30
+      },
+      "feature_refs": [
+        "empty-body"
+      ]
+    },
+    {
+      "id": "monk-19",
+      "class_id": "monk",
+      "level": 19,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 5,
+      "class_specific": {
+        "martial_arts": {
+          "dice_count": 1,
+          "dice_value": 10
+        },
+        "ki_points": 19,
+        "unarmored_movement": 30
+      },
+      "feature_refs": [
+        "monk-ability-score-improvement-5"
+      ]
+    },
+    {
+      "id": "monk-20",
+      "class_id": "monk",
+      "level": 20,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 5,
+      "class_specific": {
+        "martial_arts": {
+          "dice_count": 1,
+          "dice_value": 10
+        },
+        "ki_points": 20,
+        "unarmored_movement": 30
+      },
+      "feature_refs": [
+        "perfect-self"
+      ]
+    },
+    {
+      "id": "paladin-1",
+      "class_id": "paladin",
+      "level": 1,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "spellcasting": {
+        "spell_slots_level_1": 0,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "aura_range": 0
+      },
+      "feature_refs": [
+        "divine-sense",
+        "lay-on-hands"
+      ]
+    },
+    {
+      "id": "paladin-2",
+      "class_id": "paladin",
+      "level": 2,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "spellcasting": {
+        "spell_slots_level_1": 2,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "aura_range": 0
+      },
+      "feature_refs": [
+        "paladin-fighting-style",
+        "spellcasting-paladin",
+        "divine-smite"
+      ]
+    },
+    {
+      "id": "paladin-3",
+      "class_id": "paladin",
+      "level": 3,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "spellcasting": {
+        "spell_slots_level_1": 3,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "aura_range": 0
+      },
+      "feature_refs": [
+        "divine-health",
+        "sacred-oath",
+        "oath-spells",
+        "channel-divinity"
+      ]
+    },
+    {
+      "id": "paladin-4",
+      "class_id": "paladin",
+      "level": 4,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "spell_slots_level_1": 3,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "aura_range": 0
+      },
+      "feature_refs": [
+        "paladin-ability-score-improvement-1"
+      ]
+    },
+    {
+      "id": "paladin-5",
+      "class_id": "paladin",
+      "level": 5,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 2,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "aura_range": 0
+      },
+      "feature_refs": [
+        "paladin-extra-attack"
+      ]
+    },
+    {
+      "id": "paladin-6",
+      "class_id": "paladin",
+      "level": 6,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 2,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "aura_range": 10
+      },
+      "feature_refs": [
+        "aura-of-protection"
+      ]
+    },
+    {
+      "id": "paladin-7",
+      "class_id": "paladin",
+      "level": 7,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "aura_range": 10
+      },
+      "feature_refs": [
+        "sacred-oath-improvement-1"
+      ]
+    },
+    {
+      "id": "paladin-8",
+      "class_id": "paladin",
+      "level": 8,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "aura_range": 10
+      },
+      "feature_refs": [
+        "paladin-ability-score-improvement-2"
+      ]
+    },
+    {
+      "id": "paladin-9",
+      "class_id": "paladin",
+      "level": 9,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 2,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "aura_range": 10
+      }
+    },
+    {
+      "id": "paladin-10",
+      "class_id": "paladin",
+      "level": 10,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 2,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "aura_range": 10
+      },
+      "feature_refs": [
+        "aura-of-courage"
+      ]
+    },
+    {
+      "id": "paladin-11",
+      "class_id": "paladin",
+      "level": 11,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "aura_range": 10
+      },
+      "feature_refs": [
+        "improved-divine-smite"
+      ]
+    },
+    {
+      "id": "paladin-12",
+      "class_id": "paladin",
+      "level": 12,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "aura_range": 10
+      },
+      "feature_refs": [
+        "paladin-ability-score-improvement-3"
+      ]
+    },
+    {
+      "id": "paladin-13",
+      "class_id": "paladin",
+      "level": 13,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 1,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "aura_range": 10
+      }
+    },
+    {
+      "id": "paladin-14",
+      "class_id": "paladin",
+      "level": 14,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 1,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "aura_range": 10
+      },
+      "feature_refs": [
+        "cleansing-touch"
+      ]
+    },
+    {
+      "id": "paladin-15",
+      "class_id": "paladin",
+      "level": 15,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 2,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "aura_range": 10
+      },
+      "feature_refs": [
+        "sacred-oath-improvement-2"
+      ]
+    },
+    {
+      "id": "paladin-16",
+      "class_id": "paladin",
+      "level": 16,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 4,
+      "spellcasting": {
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 2,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "aura_range": 10
+      },
+      "feature_refs": [
+        "paladin-ability-score-improvement-4"
+      ]
+    },
+    {
+      "id": "paladin-17",
+      "class_id": "paladin",
+      "level": 17,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 4,
+      "spellcasting": {
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 1
+      },
+      "class_specific": {
+        "aura_range": 10
+      }
+    },
+    {
+      "id": "paladin-18",
+      "class_id": "paladin",
+      "level": 18,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 4,
+      "spellcasting": {
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 1
+      },
+      "class_specific": {
+        "aura_range": 30
+      },
+      "feature_refs": [
+        "aura-improvements"
+      ]
+    },
+    {
+      "id": "paladin-19",
+      "class_id": "paladin",
+      "level": 19,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 5,
+      "spellcasting": {
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2
+      },
+      "class_specific": {
+        "aura_range": 30
+      },
+      "feature_refs": [
+        "paladin-ability-score-improvement-5"
+      ]
+    },
+    {
+      "id": "paladin-20",
+      "class_id": "paladin",
+      "level": 20,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 5,
+      "spellcasting": {
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2
+      },
+      "class_specific": {
+        "aura_range": 30
+      },
+      "feature_refs": [
+        "sacred-oath-improvement-3"
+      ]
+    },
+    {
+      "id": "ranger-1",
+      "class_id": "ranger",
+      "level": 1,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "spellcasting": {
+        "spells_known": 0,
+        "spell_slots_level_1": 0,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "favored_enemies": 1,
+        "favored_terrain": 1
+      },
+      "feature_refs": [
+        "favored-enemy-1-type",
+        "natural-explorer-1-terrain-type"
+      ]
+    },
+    {
+      "id": "ranger-2",
+      "class_id": "ranger",
+      "level": 2,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "spellcasting": {
+        "spells_known": 2,
+        "spell_slots_level_1": 2,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "favored_enemies": 1,
+        "favored_terrain": 1
+      },
+      "feature_refs": [
+        "ranger-fighting-style",
+        "spellcasting-ranger"
+      ]
+    },
+    {
+      "id": "ranger-3",
+      "class_id": "ranger",
+      "level": 3,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "spellcasting": {
+        "spells_known": 3,
+        "spell_slots_level_1": 3,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "favored_enemies": 1,
+        "favored_terrain": 1
+      },
+      "feature_refs": [
+        "ranger-archetype",
+        "primeval-awareness"
+      ]
+    },
+    {
+      "id": "ranger-4",
+      "class_id": "ranger",
+      "level": 4,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "spells_known": 3,
+        "spell_slots_level_1": 3,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "favored_enemies": 1,
+        "favored_terrain": 1
+      },
+      "feature_refs": [
+        "ranger-ability-score-improvement-1"
+      ]
+    },
+    {
+      "id": "ranger-5",
+      "class_id": "ranger",
+      "level": 5,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "spells_known": 4,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 2,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "favored_enemies": 1,
+        "favored_terrain": 1
+      },
+      "feature_refs": [
+        "ranger-extra-attack"
+      ]
+    },
+    {
+      "id": "ranger-6",
+      "class_id": "ranger",
+      "level": 6,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "spells_known": 4,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 2,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "favored_enemies": 2,
+        "favored_terrain": 2
+      },
+      "feature_refs": [
+        "favored-enemy-2-types",
+        "natural-explorer-2-terrain-types"
+      ]
+    },
+    {
+      "id": "ranger-7",
+      "class_id": "ranger",
+      "level": 7,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "spells_known": 5,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "favored_enemies": 2,
+        "favored_terrain": 2
+      },
+      "feature_refs": [
+        "ranger-archetype-improvement-1"
+      ]
+    },
+    {
+      "id": "ranger-8",
+      "class_id": "ranger",
+      "level": 8,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "spells_known": 5,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "favored_enemies": 2,
+        "favored_terrain": 2
+      },
+      "feature_refs": [
+        "ranger-ability-score-improvement-2",
+        "ranger-lands-stride"
+      ]
+    },
+    {
+      "id": "ranger-9",
+      "class_id": "ranger",
+      "level": 9,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "spells_known": 6,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 2,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "favored_enemies": 2,
+        "favored_terrain": 2
+      }
+    },
+    {
+      "id": "ranger-10",
+      "class_id": "ranger",
+      "level": 10,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "spells_known": 6,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 2,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "favored_enemies": 2,
+        "favored_terrain": 3
+      },
+      "feature_refs": [
+        "natural-explorer-3-terrain-types",
+        "hide-in-plain-sight"
+      ]
+    },
+    {
+      "id": "ranger-11",
+      "class_id": "ranger",
+      "level": 11,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "spells_known": 7,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "favored_enemies": 2,
+        "favored_terrain": 3
+      },
+      "feature_refs": [
+        "ranger-archetype-improvement-2"
+      ]
+    },
+    {
+      "id": "ranger-12",
+      "class_id": "ranger",
+      "level": 12,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "spells_known": 7,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "favored_enemies": 2,
+        "favored_terrain": 3
+      },
+      "feature_refs": [
+        "ranger-ability-score-improvement-3"
+      ]
+    },
+    {
+      "id": "ranger-13",
+      "class_id": "ranger",
+      "level": 13,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "spells_known": 8,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 1,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "favored_enemies": 2,
+        "favored_terrain": 3
+      }
+    },
+    {
+      "id": "ranger-14",
+      "class_id": "ranger",
+      "level": 14,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "spells_known": 8,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 1,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "favored_enemies": 3,
+        "favored_terrain": 3
+      },
+      "feature_refs": [
+        "favored-enemy-3-enemies",
+        "vanish"
+      ]
+    },
+    {
+      "id": "ranger-15",
+      "class_id": "ranger",
+      "level": 15,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "spells_known": 9,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 2,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "favored_enemies": 3,
+        "favored_terrain": 3
+      },
+      "feature_refs": [
+        "ranger-archetype-improvement-3"
+      ]
+    },
+    {
+      "id": "ranger-16",
+      "class_id": "ranger",
+      "level": 16,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 4,
+      "spellcasting": {
+        "spells_known": 9,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 2,
+        "spell_slots_level_5": 0
+      },
+      "class_specific": {
+        "favored_enemies": 3,
+        "favored_terrain": 3
+      },
+      "feature_refs": [
+        "ranger-ability-score-improvement-4"
+      ]
+    },
+    {
+      "id": "ranger-17",
+      "class_id": "ranger",
+      "level": 17,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 4,
+      "spellcasting": {
+        "spells_known": 10,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 1
+      },
+      "class_specific": {
+        "favored_enemies": 3,
+        "favored_terrain": 3
+      }
+    },
+    {
+      "id": "ranger-18",
+      "class_id": "ranger",
+      "level": 18,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 4,
+      "spellcasting": {
+        "spells_known": 10,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 1
+      },
+      "class_specific": {
+        "favored_enemies": 3,
+        "favored_terrain": 3
+      },
+      "feature_refs": [
+        "feral-senses"
+      ]
+    },
+    {
+      "id": "ranger-19",
+      "class_id": "ranger",
+      "level": 19,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 5,
+      "spellcasting": {
+        "spells_known": 11,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2
+      },
+      "class_specific": {
+        "favored_enemies": 3,
+        "favored_terrain": 3
+      },
+      "feature_refs": [
+        "ranger-ability-score-improvement-5"
+      ]
+    },
+    {
+      "id": "ranger-20",
+      "class_id": "ranger",
+      "level": 20,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 5,
+      "spellcasting": {
+        "spells_known": 11,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2
+      },
+      "class_specific": {
+        "favored_enemies": 3,
+        "favored_terrain": 3
+      },
+      "feature_refs": [
+        "foe-slayer"
+      ]
+    },
+    {
+      "id": "rogue-1",
+      "class_id": "rogue",
+      "level": 1,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "class_specific": {
+        "sneak_attack": {
+          "dice_count": 1,
+          "dice_value": 6
+        }
+      },
+      "feature_refs": [
+        "rogue-expertise-1",
+        "sneak-attack",
+        "thieves-cant"
+      ]
+    },
+    {
+      "id": "rogue-2",
+      "class_id": "rogue",
+      "level": 2,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "class_specific": {
+        "sneak_attack": {
+          "dice_count": 1,
+          "dice_value": 6
+        }
+      },
+      "feature_refs": [
+        "cunning-action"
+      ]
+    },
+    {
+      "id": "rogue-3",
+      "class_id": "rogue",
+      "level": 3,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "class_specific": {
+        "sneak_attack": {
+          "dice_count": 2,
+          "dice_value": 6
+        }
+      },
+      "feature_refs": [
+        "roguish-archetype"
+      ]
+    },
+    {
+      "id": "rogue-4",
+      "class_id": "rogue",
+      "level": 4,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 1,
+      "class_specific": {
+        "sneak_attack": {
+          "dice_count": 2,
+          "dice_value": 6
+        }
+      },
+      "feature_refs": [
+        "rogue-ability-score-improvement-1"
+      ]
+    },
+    {
+      "id": "rogue-5",
+      "class_id": "rogue",
+      "level": 5,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "class_specific": {
+        "sneak_attack": {
+          "dice_count": 3,
+          "dice_value": 6
+        }
+      },
+      "feature_refs": [
+        "uncanny-dodge"
+      ]
+    },
+    {
+      "id": "rogue-6",
+      "class_id": "rogue",
+      "level": 6,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "class_specific": {
+        "sneak_attack": {
+          "dice_count": 3,
+          "dice_value": 6
+        }
+      },
+      "feature_refs": [
+        "rogue-expertise-2"
+      ]
+    },
+    {
+      "id": "rogue-7",
+      "class_id": "rogue",
+      "level": 7,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "class_specific": {
+        "sneak_attack": {
+          "dice_count": 4,
+          "dice_value": 6
+        }
+      },
+      "feature_refs": [
+        "rogue-evasion"
+      ]
+    },
+    {
+      "id": "rogue-8",
+      "class_id": "rogue",
+      "level": 8,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 2,
+      "class_specific": {
+        "sneak_attack": {
+          "dice_count": 4,
+          "dice_value": 6
+        }
+      },
+      "feature_refs": [
+        "rogue-ability-score-improvement-2"
+      ]
+    },
+    {
+      "id": "rogue-9",
+      "class_id": "rogue",
+      "level": 9,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "class_specific": {
+        "sneak_attack": {
+          "dice_count": 5,
+          "dice_value": 6
+        }
+      },
+      "feature_refs": [
+        "roguish-archetype-improvement-1"
+      ]
+    },
+    {
+      "id": "rogue-10",
+      "class_id": "rogue",
+      "level": 10,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 3,
+      "class_specific": {
+        "sneak_attack": {
+          "dice_count": 5,
+          "dice_value": 6
+        }
+      },
+      "feature_refs": [
+        "rogue-ability-score-improvement-3"
+      ]
+    },
+    {
+      "id": "rogue-11",
+      "class_id": "rogue",
+      "level": 11,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "class_specific": {
+        "sneak_attack": {
+          "dice_count": 6,
+          "dice_value": 6
+        }
+      },
+      "feature_refs": [
+        "reliable-talent"
+      ]
+    },
+    {
+      "id": "rogue-12",
+      "class_id": "rogue",
+      "level": 12,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 4,
+      "class_specific": {
+        "sneak_attack": {
+          "dice_count": 6,
+          "dice_value": 6
+        }
+      },
+      "feature_refs": [
+        "rogue-ability-score-improvement-4"
+      ]
+    },
+    {
+      "id": "rogue-13",
+      "class_id": "rogue",
+      "level": 13,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "class_specific": {
+        "sneak_attack": {
+          "dice_count": 7,
+          "dice_value": 6
+        }
+      },
+      "feature_refs": [
+        "roguish-archetype-improvement-2"
+      ]
+    },
+    {
+      "id": "rogue-14",
+      "class_id": "rogue",
+      "level": 14,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "class_specific": {
+        "sneak_attack": {
+          "dice_count": 7,
+          "dice_value": 6
+        }
+      },
+      "feature_refs": [
+        "blindsense"
+      ]
+    },
+    {
+      "id": "rogue-15",
+      "class_id": "rogue",
+      "level": 15,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "class_specific": {
+        "sneak_attack": {
+          "dice_count": 8,
+          "dice_value": 6
+        }
+      },
+      "feature_refs": [
+        "slippery-mind"
+      ]
+    },
+    {
+      "id": "rogue-16",
+      "class_id": "rogue",
+      "level": 16,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 5,
+      "class_specific": {
+        "sneak_attack": {
+          "dice_count": 8,
+          "dice_value": 6
+        }
+      },
+      "feature_refs": [
+        "rogue-ability-score-improvement-5"
+      ]
+    },
+    {
+      "id": "rogue-17",
+      "class_id": "rogue",
+      "level": 17,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 4,
+      "class_specific": {
+        "sneak_attack": {
+          "dice_count": 9,
+          "dice_value": 6
+        }
+      },
+      "feature_refs": [
+        "roguish-archetype-improvement-3"
+      ]
+    },
+    {
+      "id": "rogue-18",
+      "class_id": "rogue",
+      "level": 18,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 4,
+      "class_specific": {
+        "sneak_attack": {
+          "dice_count": 9,
+          "dice_value": 6
+        }
+      },
+      "feature_refs": [
+        "elusive"
+      ]
+    },
+    {
+      "id": "rogue-19",
+      "class_id": "rogue",
+      "level": 19,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 6,
+      "class_specific": {
+        "sneak_attack": {
+          "dice_count": 10,
+          "dice_value": 6
+        }
+      },
+      "feature_refs": [
+        "rogue-ability-score-improvement-6"
+      ]
+    },
+    {
+      "id": "rogue-20",
+      "class_id": "rogue",
+      "level": 20,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 5,
+      "class_specific": {
+        "sneak_attack": {
+          "dice_count": 10,
+          "dice_value": 6
+        }
+      },
+      "feature_refs": [
+        "stroke-of-luck"
+      ]
+    },
+    {
+      "id": "sorcerer-1",
+      "class_id": "sorcerer",
+      "level": 1,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spells_known": 2,
+        "spell_slots_level_1": 2,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "sorcery_points": 0,
+        "metamagic_known": 0,
+        "creating_spell_slots": []
+      },
+      "feature_refs": [
+        "spellcasting-sorcerer",
+        "sorcerous-origin"
+      ]
+    },
+    {
+      "id": "sorcerer-2",
+      "class_id": "sorcerer",
+      "level": 2,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spells_known": 3,
+        "spell_slots_level_1": 3,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "sorcery_points": 2,
+        "metamagic_known": 0,
+        "creating_spell_slots": [
+          {
+            "spell_slot_level": 1,
+            "sorcery_point_cost": 2
+          },
+          {
+            "spell_slot_level": 2,
+            "sorcery_point_cost": 3
+          },
+          {
+            "spell_slot_level": 3,
+            "sorcery_point_cost": 5
+          },
+          {
+            "spell_slot_level": 4,
+            "sorcery_point_cost": 6
+          },
+          {
+            "spell_slot_level": 5,
+            "sorcery_point_cost": 7
+          }
+        ]
+      },
+      "feature_refs": [
+        "font-of-magic",
+        "flexible-casting-creating-spell-slots",
+        "flexible-casting-converting-spell-slot"
+      ]
+    },
+    {
+      "id": "sorcerer-3",
+      "class_id": "sorcerer",
+      "level": 3,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spells_known": 4,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 2,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "sorcery_points": 3,
+        "metamagic_known": 2,
+        "creating_spell_slots": [
+          {
+            "spell_slot_level": 1,
+            "sorcery_point_cost": 2
+          },
+          {
+            "spell_slot_level": 2,
+            "sorcery_point_cost": 3
+          },
+          {
+            "spell_slot_level": 3,
+            "sorcery_point_cost": 5
+          },
+          {
+            "spell_slot_level": 4,
+            "sorcery_point_cost": 6
+          },
+          {
+            "spell_slot_level": 5,
+            "sorcery_point_cost": 7
+          }
+        ]
+      },
+      "feature_refs": [
+        "metamagic-1"
+      ]
+    },
+    {
+      "id": "sorcerer-4",
+      "class_id": "sorcerer",
+      "level": 4,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "cantrips_known": 5,
+        "spells_known": 5,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "sorcery_points": 4,
+        "metamagic_known": 2,
+        "creating_spell_slots": [
+          {
+            "spell_slot_level": 1,
+            "sorcery_point_cost": 2
+          },
+          {
+            "spell_slot_level": 2,
+            "sorcery_point_cost": 3
+          },
+          {
+            "spell_slot_level": 3,
+            "sorcery_point_cost": 5
+          },
+          {
+            "spell_slot_level": 4,
+            "sorcery_point_cost": 6
+          },
+          {
+            "spell_slot_level": 5,
+            "sorcery_point_cost": 7
+          }
+        ]
+      },
+      "feature_refs": [
+        "sorcerer-ability-score-improvement-1"
+      ]
+    },
+    {
+      "id": "sorcerer-5",
+      "class_id": "sorcerer",
+      "level": 5,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "cantrips_known": 5,
+        "spells_known": 6,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 2,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "sorcery_points": 5,
+        "metamagic_known": 2,
+        "creating_spell_slots": [
+          {
+            "spell_slot_level": 1,
+            "sorcery_point_cost": 2
+          },
+          {
+            "spell_slot_level": 2,
+            "sorcery_point_cost": 3
+          },
+          {
+            "spell_slot_level": 3,
+            "sorcery_point_cost": 5
+          },
+          {
+            "spell_slot_level": 4,
+            "sorcery_point_cost": 6
+          },
+          {
+            "spell_slot_level": 5,
+            "sorcery_point_cost": 7
+          }
+        ]
+      }
+    },
+    {
+      "id": "sorcerer-6",
+      "class_id": "sorcerer",
+      "level": 6,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "cantrips_known": 5,
+        "spells_known": 7,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "sorcery_points": 6,
+        "metamagic_known": 2,
+        "creating_spell_slots": [
+          {
+            "spell_slot_level": 1,
+            "sorcery_point_cost": 2
+          },
+          {
+            "spell_slot_level": 2,
+            "sorcery_point_cost": 3
+          },
+          {
+            "spell_slot_level": 3,
+            "sorcery_point_cost": 5
+          },
+          {
+            "spell_slot_level": 4,
+            "sorcery_point_cost": 6
+          },
+          {
+            "spell_slot_level": 5,
+            "sorcery_point_cost": 7
+          }
+        ]
+      },
+      "feature_refs": [
+        "sorcerous-origin-improvement-1"
+      ]
+    },
+    {
+      "id": "sorcerer-7",
+      "class_id": "sorcerer",
+      "level": 7,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "cantrips_known": 5,
+        "spells_known": 8,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 1,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "sorcery_points": 7,
+        "metamagic_known": 2,
+        "creating_spell_slots": [
+          {
+            "spell_slot_level": 1,
+            "sorcery_point_cost": 2
+          },
+          {
+            "spell_slot_level": 2,
+            "sorcery_point_cost": 3
+          },
+          {
+            "spell_slot_level": 3,
+            "sorcery_point_cost": 5
+          },
+          {
+            "spell_slot_level": 4,
+            "sorcery_point_cost": 6
+          },
+          {
+            "spell_slot_level": 5,
+            "sorcery_point_cost": 7
+          }
+        ]
+      }
+    },
+    {
+      "id": "sorcerer-8",
+      "class_id": "sorcerer",
+      "level": 8,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "cantrips_known": 5,
+        "spells_known": 9,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 2,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "sorcery_points": 8,
+        "metamagic_known": 2,
+        "creating_spell_slots": [
+          {
+            "spell_slot_level": 1,
+            "sorcery_point_cost": 2
+          },
+          {
+            "spell_slot_level": 2,
+            "sorcery_point_cost": 3
+          },
+          {
+            "spell_slot_level": 3,
+            "sorcery_point_cost": 5
+          },
+          {
+            "spell_slot_level": 4,
+            "sorcery_point_cost": 6
+          },
+          {
+            "spell_slot_level": 5,
+            "sorcery_point_cost": 7
+          }
+        ]
+      },
+      "feature_refs": [
+        "sorcerer-ability-score-improvement-2"
+      ]
+    },
+    {
+      "id": "sorcerer-9",
+      "class_id": "sorcerer",
+      "level": 9,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "cantrips_known": 5,
+        "spells_known": 10,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 1,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "sorcery_points": 9,
+        "metamagic_known": 2,
+        "creating_spell_slots": [
+          {
+            "spell_slot_level": 1,
+            "sorcery_point_cost": 2
+          },
+          {
+            "spell_slot_level": 2,
+            "sorcery_point_cost": 3
+          },
+          {
+            "spell_slot_level": 3,
+            "sorcery_point_cost": 5
+          },
+          {
+            "spell_slot_level": 4,
+            "sorcery_point_cost": 6
+          },
+          {
+            "spell_slot_level": 5,
+            "sorcery_point_cost": 7
+          }
+        ]
+      }
+    },
+    {
+      "id": "sorcerer-10",
+      "class_id": "sorcerer",
+      "level": 10,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "cantrips_known": 6,
+        "spells_known": 11,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "sorcery_points": 10,
+        "metamagic_known": 3,
+        "creating_spell_slots": [
+          {
+            "spell_slot_level": 1,
+            "sorcery_point_cost": 2
+          },
+          {
+            "spell_slot_level": 2,
+            "sorcery_point_cost": 3
+          },
+          {
+            "spell_slot_level": 3,
+            "sorcery_point_cost": 5
+          },
+          {
+            "spell_slot_level": 4,
+            "sorcery_point_cost": 6
+          },
+          {
+            "spell_slot_level": 5,
+            "sorcery_point_cost": 7
+          }
+        ]
+      },
+      "feature_refs": [
+        "metamagic-2"
+      ]
+    },
+    {
+      "id": "sorcerer-11",
+      "class_id": "sorcerer",
+      "level": 11,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "cantrips_known": 6,
+        "spells_known": 12,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "sorcery_points": 11,
+        "metamagic_known": 3,
+        "creating_spell_slots": [
+          {
+            "spell_slot_level": 1,
+            "sorcery_point_cost": 2
+          },
+          {
+            "spell_slot_level": 2,
+            "sorcery_point_cost": 3
+          },
+          {
+            "spell_slot_level": 3,
+            "sorcery_point_cost": 5
+          },
+          {
+            "spell_slot_level": 4,
+            "sorcery_point_cost": 6
+          },
+          {
+            "spell_slot_level": 5,
+            "sorcery_point_cost": 7
+          }
+        ]
+      }
+    },
+    {
+      "id": "sorcerer-12",
+      "class_id": "sorcerer",
+      "level": 12,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "cantrips_known": 6,
+        "spells_known": 12,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "sorcery_points": 12,
+        "metamagic_known": 3,
+        "creating_spell_slots": [
+          {
+            "spell_slot_level": 1,
+            "sorcery_point_cost": 2
+          },
+          {
+            "spell_slot_level": 2,
+            "sorcery_point_cost": 3
+          },
+          {
+            "spell_slot_level": 3,
+            "sorcery_point_cost": 5
+          },
+          {
+            "spell_slot_level": 4,
+            "sorcery_point_cost": 6
+          },
+          {
+            "spell_slot_level": 5,
+            "sorcery_point_cost": 7
+          }
+        ]
+      },
+      "feature_refs": [
+        "sorcerer-ability-score-improvement-3"
+      ]
+    },
+    {
+      "id": "sorcerer-13",
+      "class_id": "sorcerer",
+      "level": 13,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "cantrips_known": 6,
+        "spells_known": 13,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "sorcery_points": 13,
+        "metamagic_known": 3,
+        "creating_spell_slots": [
+          {
+            "spell_slot_level": 1,
+            "sorcery_point_cost": 2
+          },
+          {
+            "spell_slot_level": 2,
+            "sorcery_point_cost": 3
+          },
+          {
+            "spell_slot_level": 3,
+            "sorcery_point_cost": 5
+          },
+          {
+            "spell_slot_level": 4,
+            "sorcery_point_cost": 6
+          },
+          {
+            "spell_slot_level": 5,
+            "sorcery_point_cost": 7
+          }
+        ]
+      }
+    },
+    {
+      "id": "sorcerer-14",
+      "class_id": "sorcerer",
+      "level": 14,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "cantrips_known": 6,
+        "spells_known": 13,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "sorcery_points": 14,
+        "metamagic_known": 3,
+        "creating_spell_slots": [
+          {
+            "spell_slot_level": 1,
+            "sorcery_point_cost": 2
+          },
+          {
+            "spell_slot_level": 2,
+            "sorcery_point_cost": 3
+          },
+          {
+            "spell_slot_level": 3,
+            "sorcery_point_cost": 5
+          },
+          {
+            "spell_slot_level": 4,
+            "sorcery_point_cost": 6
+          },
+          {
+            "spell_slot_level": 5,
+            "sorcery_point_cost": 7
+          }
+        ]
+      },
+      "feature_refs": [
+        "sorcerous-origin-improvement-2"
+      ]
+    },
+    {
+      "id": "sorcerer-15",
+      "class_id": "sorcerer",
+      "level": 15,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "cantrips_known": 6,
+        "spells_known": 14,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 1,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "sorcery_points": 15,
+        "metamagic_known": 3,
+        "creating_spell_slots": [
+          {
+            "spell_slot_level": 1,
+            "sorcery_point_cost": 2
+          },
+          {
+            "spell_slot_level": 2,
+            "sorcery_point_cost": 3
+          },
+          {
+            "spell_slot_level": 3,
+            "sorcery_point_cost": 5
+          },
+          {
+            "spell_slot_level": 4,
+            "sorcery_point_cost": 6
+          },
+          {
+            "spell_slot_level": 5,
+            "sorcery_point_cost": 7
+          }
+        ]
+      }
+    },
+    {
+      "id": "sorcerer-16",
+      "class_id": "sorcerer",
+      "level": 16,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 4,
+      "spellcasting": {
+        "cantrips_known": 6,
+        "spells_known": 14,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 1,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "sorcery_points": 16,
+        "metamagic_known": 4,
+        "creating_spell_slots": [
+          {
+            "spell_slot_level": 1,
+            "sorcery_point_cost": 2
+          },
+          {
+            "spell_slot_level": 2,
+            "sorcery_point_cost": 3
+          },
+          {
+            "spell_slot_level": 3,
+            "sorcery_point_cost": 5
+          },
+          {
+            "spell_slot_level": 4,
+            "sorcery_point_cost": 6
+          },
+          {
+            "spell_slot_level": 5,
+            "sorcery_point_cost": 7
+          }
+        ]
+      },
+      "feature_refs": [
+        "sorcerer-ability-score-improvement-4"
+      ]
+    },
+    {
+      "id": "sorcerer-17",
+      "class_id": "sorcerer",
+      "level": 17,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 4,
+      "spellcasting": {
+        "cantrips_known": 6,
+        "spells_known": 15,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 1,
+        "spell_slots_level_9": 1
+      },
+      "class_specific": {
+        "sorcery_points": 17,
+        "metamagic_known": 4,
+        "creating_spell_slots": [
+          {
+            "spell_slot_level": 1,
+            "sorcery_point_cost": 2
+          },
+          {
+            "spell_slot_level": 2,
+            "sorcery_point_cost": 3
+          },
+          {
+            "spell_slot_level": 3,
+            "sorcery_point_cost": 5
+          },
+          {
+            "spell_slot_level": 4,
+            "sorcery_point_cost": 6
+          },
+          {
+            "spell_slot_level": 5,
+            "sorcery_point_cost": 7
+          }
+        ]
+      },
+      "feature_refs": [
+        "metamagic-3"
+      ]
+    },
+    {
+      "id": "sorcerer-18",
+      "class_id": "sorcerer",
+      "level": 18,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 4,
+      "spellcasting": {
+        "cantrips_known": 6,
+        "spells_known": 15,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 3,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 1,
+        "spell_slots_level_9": 1
+      },
+      "class_specific": {
+        "sorcery_points": 18,
+        "metamagic_known": 4,
+        "creating_spell_slots": [
+          {
+            "spell_slot_level": 1,
+            "sorcery_point_cost": 2
+          },
+          {
+            "spell_slot_level": 2,
+            "sorcery_point_cost": 3
+          },
+          {
+            "spell_slot_level": 3,
+            "sorcery_point_cost": 5
+          },
+          {
+            "spell_slot_level": 4,
+            "sorcery_point_cost": 6
+          },
+          {
+            "spell_slot_level": 5,
+            "sorcery_point_cost": 7
+          }
+        ]
+      },
+      "feature_refs": [
+        "sorcerous-origin-improvement-3"
+      ]
+    },
+    {
+      "id": "sorcerer-19",
+      "class_id": "sorcerer",
+      "level": 19,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 5,
+      "spellcasting": {
+        "cantrips_known": 6,
+        "spells_known": 15,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 3,
+        "spell_slots_level_6": 2,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 1,
+        "spell_slots_level_9": 1
+      },
+      "class_specific": {
+        "sorcery_points": 19,
+        "metamagic_known": 4,
+        "creating_spell_slots": [
+          {
+            "spell_slot_level": 1,
+            "sorcery_point_cost": 2
+          },
+          {
+            "spell_slot_level": 2,
+            "sorcery_point_cost": 3
+          },
+          {
+            "spell_slot_level": 3,
+            "sorcery_point_cost": 5
+          },
+          {
+            "spell_slot_level": 4,
+            "sorcery_point_cost": 6
+          },
+          {
+            "spell_slot_level": 5,
+            "sorcery_point_cost": 7
+          }
+        ]
+      },
+      "feature_refs": [
+        "sorcerer-ability-score-improvement-5"
+      ]
+    },
+    {
+      "id": "sorcerer-20",
+      "class_id": "sorcerer",
+      "level": 20,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 5,
+      "spellcasting": {
+        "cantrips_known": 6,
+        "spells_known": 15,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 3,
+        "spell_slots_level_6": 2,
+        "spell_slots_level_7": 2,
+        "spell_slots_level_8": 1,
+        "spell_slots_level_9": 1
+      },
+      "class_specific": {
+        "sorcery_points": 20,
+        "metamagic_known": 4,
+        "creating_spell_slots": [
+          {
+            "spell_slot_level": 1,
+            "sorcery_point_cost": 2
+          },
+          {
+            "spell_slot_level": 2,
+            "sorcery_point_cost": 3
+          },
+          {
+            "spell_slot_level": 3,
+            "sorcery_point_cost": 5
+          },
+          {
+            "spell_slot_level": 4,
+            "sorcery_point_cost": 6
+          },
+          {
+            "spell_slot_level": 5,
+            "sorcery_point_cost": 7
+          }
+        ]
+      },
+      "feature_refs": [
+        "sorcerous-restoration"
+      ]
+    },
+    {
+      "id": "warlock-1",
+      "class_id": "warlock",
+      "level": 1,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "spellcasting": {
+        "cantrips_known": 2,
+        "spells_known": 2,
+        "spell_slots_level_1": 1,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "invocations_known": 0,
+        "mystic_arcanum_level_6": 0,
+        "mystic_arcanum_level_7": 0,
+        "mystic_arcanum_level_8": 0,
+        "mystic_arcanum_level_9": 0
+      },
+      "feature_refs": [
+        "otherworldly-patron",
+        "pact-magic"
+      ]
+    },
+    {
+      "id": "warlock-2",
+      "class_id": "warlock",
+      "level": 2,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "spellcasting": {
+        "cantrips_known": 2,
+        "spells_known": 3,
+        "spell_slots_level_1": 2,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "invocations_known": 2,
+        "mystic_arcanum_level_6": 0,
+        "mystic_arcanum_level_7": 0,
+        "mystic_arcanum_level_8": 0,
+        "mystic_arcanum_level_9": 0
+      },
+      "feature_refs": [
+        "eldritch-invocations"
+      ]
+    },
+    {
+      "id": "warlock-3",
+      "class_id": "warlock",
+      "level": 3,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "spellcasting": {
+        "cantrips_known": 2,
+        "spells_known": 4,
+        "spell_slots_level_1": 0,
+        "spell_slots_level_2": 2,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "invocations_known": 2,
+        "mystic_arcanum_level_6": 0,
+        "mystic_arcanum_level_7": 0,
+        "mystic_arcanum_level_8": 0,
+        "mystic_arcanum_level_9": 0
+      },
+      "feature_refs": [
+        "pact-boon"
+      ]
+    },
+    {
+      "id": "warlock-4",
+      "class_id": "warlock",
+      "level": 4,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "cantrips_known": 3,
+        "spells_known": 5,
+        "spell_slots_level_1": 0,
+        "spell_slots_level_2": 2,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "invocations_known": 3,
+        "mystic_arcanum_level_6": 0,
+        "mystic_arcanum_level_7": 0,
+        "mystic_arcanum_level_8": 0,
+        "mystic_arcanum_level_9": 0
+      },
+      "feature_refs": [
+        "warlock-ability-score-improvement-1"
+      ]
+    },
+    {
+      "id": "warlock-5",
+      "class_id": "warlock",
+      "level": 5,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "cantrips_known": 3,
+        "spells_known": 6,
+        "spell_slots_level_1": 0,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 2,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "invocations_known": 3,
+        "mystic_arcanum_level_6": 0,
+        "mystic_arcanum_level_7": 0,
+        "mystic_arcanum_level_8": 0,
+        "mystic_arcanum_level_9": 0
+      }
+    },
+    {
+      "id": "warlock-6",
+      "class_id": "warlock",
+      "level": 6,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "cantrips_known": 3,
+        "spells_known": 7,
+        "spell_slots_level_1": 0,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 2,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "invocations_known": 4,
+        "mystic_arcanum_level_6": 0,
+        "mystic_arcanum_level_7": 0,
+        "mystic_arcanum_level_8": 0,
+        "mystic_arcanum_level_9": 0
+      },
+      "feature_refs": [
+        "otherworldly-patron-improvement-1"
+      ]
+    },
+    {
+      "id": "warlock-7",
+      "class_id": "warlock",
+      "level": 7,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "cantrips_known": 3,
+        "spells_known": 8,
+        "spell_slots_level_1": 0,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 2,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "invocations_known": 4,
+        "mystic_arcanum_level_6": 0,
+        "mystic_arcanum_level_7": 0,
+        "mystic_arcanum_level_8": 0,
+        "mystic_arcanum_level_9": 0
+      }
+    },
+    {
+      "id": "warlock-8",
+      "class_id": "warlock",
+      "level": 8,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "cantrips_known": 3,
+        "spells_known": 9,
+        "spell_slots_level_1": 0,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 2,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "invocations_known": 4,
+        "mystic_arcanum_level_6": 0,
+        "mystic_arcanum_level_7": 0,
+        "mystic_arcanum_level_8": 0,
+        "mystic_arcanum_level_9": 0
+      },
+      "feature_refs": [
+        "warlock-ability-score-improvement-2"
+      ]
+    },
+    {
+      "id": "warlock-9",
+      "class_id": "warlock",
+      "level": 9,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "cantrips_known": 3,
+        "spells_known": 10,
+        "spell_slots_level_1": 0,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "invocations_known": 5,
+        "mystic_arcanum_level_6": 0,
+        "mystic_arcanum_level_7": 0,
+        "mystic_arcanum_level_8": 0,
+        "mystic_arcanum_level_9": 0
+      }
+    },
+    {
+      "id": "warlock-10",
+      "class_id": "warlock",
+      "level": 10,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spells_known": 10,
+        "spell_slots_level_1": 0,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "invocations_known": 5,
+        "mystic_arcanum_level_6": 0,
+        "mystic_arcanum_level_7": 0,
+        "mystic_arcanum_level_8": 0,
+        "mystic_arcanum_level_9": 0
+      },
+      "feature_refs": [
+        "otherworldly-patron-improvement-2"
+      ]
+    },
+    {
+      "id": "warlock-11",
+      "class_id": "warlock",
+      "level": 11,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spells_known": 11,
+        "spell_slots_level_1": 0,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 3,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "invocations_known": 5,
+        "mystic_arcanum_level_6": 1,
+        "mystic_arcanum_level_7": 0,
+        "mystic_arcanum_level_8": 0,
+        "mystic_arcanum_level_9": 0
+      },
+      "feature_refs": [
+        "mystic-arcanum-6th-level"
+      ]
+    },
+    {
+      "id": "warlock-12",
+      "class_id": "warlock",
+      "level": 12,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spells_known": 11,
+        "spell_slots_level_1": 0,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 3,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "invocations_known": 6,
+        "mystic_arcanum_level_6": 1,
+        "mystic_arcanum_level_7": 0,
+        "mystic_arcanum_level_8": 0,
+        "mystic_arcanum_level_9": 0
+      },
+      "feature_refs": [
+        "warlock-ability-score-improvement-3"
+      ]
+    },
+    {
+      "id": "warlock-13",
+      "class_id": "warlock",
+      "level": 13,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spells_known": 12,
+        "spell_slots_level_1": 0,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 3,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "invocations_known": 6,
+        "mystic_arcanum_level_6": 1,
+        "mystic_arcanum_level_7": 1,
+        "mystic_arcanum_level_8": 0,
+        "mystic_arcanum_level_9": 0
+      },
+      "feature_refs": [
+        "mystic-arcanum-7th-level"
+      ]
+    },
+    {
+      "id": "warlock-14",
+      "class_id": "warlock",
+      "level": 14,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spells_known": 12,
+        "spell_slots_level_1": 0,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 3,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "invocations_known": 6,
+        "mystic_arcanum_level_6": 1,
+        "mystic_arcanum_level_7": 1,
+        "mystic_arcanum_level_8": 0,
+        "mystic_arcanum_level_9": 0
+      },
+      "feature_refs": [
+        "otherworldly-patron-improvement-3"
+      ]
+    },
+    {
+      "id": "warlock-15",
+      "class_id": "warlock",
+      "level": 15,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spells_known": 13,
+        "spell_slots_level_1": 0,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 3,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "invocations_known": 7,
+        "mystic_arcanum_level_6": 1,
+        "mystic_arcanum_level_7": 1,
+        "mystic_arcanum_level_8": 1,
+        "mystic_arcanum_level_9": 0
+      },
+      "feature_refs": [
+        "mystic-arcanum-8th-level"
+      ]
+    },
+    {
+      "id": "warlock-16",
+      "class_id": "warlock",
+      "level": 16,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 4,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spells_known": 13,
+        "spell_slots_level_1": 0,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 3,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "invocations_known": 7,
+        "mystic_arcanum_level_6": 1,
+        "mystic_arcanum_level_7": 1,
+        "mystic_arcanum_level_8": 1,
+        "mystic_arcanum_level_9": 0
+      },
+      "feature_refs": [
+        "warlock-ability-score-improvement-4"
+      ]
+    },
+    {
+      "id": "warlock-17",
+      "class_id": "warlock",
+      "level": 17,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 4,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spells_known": 14,
+        "spell_slots_level_1": 0,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 4,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "invocations_known": 7,
+        "mystic_arcanum_level_6": 1,
+        "mystic_arcanum_level_7": 1,
+        "mystic_arcanum_level_8": 1,
+        "mystic_arcanum_level_9": 1
+      },
+      "feature_refs": [
+        "mystic-arcanum-9th-level"
+      ]
+    },
+    {
+      "id": "warlock-18",
+      "class_id": "warlock",
+      "level": 18,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 4,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spells_known": 14,
+        "spell_slots_level_1": 0,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 4,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "invocations_known": 8,
+        "mystic_arcanum_level_6": 1,
+        "mystic_arcanum_level_7": 1,
+        "mystic_arcanum_level_8": 1,
+        "mystic_arcanum_level_9": 1
+      }
+    },
+    {
+      "id": "warlock-19",
+      "class_id": "warlock",
+      "level": 19,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 5,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spells_known": 15,
+        "spell_slots_level_1": 0,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 4,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "invocations_known": 8,
+        "mystic_arcanum_level_6": 1,
+        "mystic_arcanum_level_7": 1,
+        "mystic_arcanum_level_8": 1,
+        "mystic_arcanum_level_9": 1
+      },
+      "feature_refs": [
+        "warlock-ability-score-improvement-5"
+      ]
+    },
+    {
+      "id": "warlock-20",
+      "class_id": "warlock",
+      "level": 20,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 5,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spells_known": 15,
+        "spell_slots_level_1": 0,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 4,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "invocations_known": 8,
+        "mystic_arcanum_level_6": 1,
+        "mystic_arcanum_level_7": 1,
+        "mystic_arcanum_level_8": 1,
+        "mystic_arcanum_level_9": 1
+      },
+      "feature_refs": [
+        "eldritch-master"
+      ]
+    },
+    {
+      "id": "wizard-1",
+      "class_id": "wizard",
+      "level": 1,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "spellcasting": {
+        "cantrips_known": 3,
+        "spell_slots_level_1": 2,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "arcane_recovery_levels": 1
+      },
+      "feature_refs": [
+        "spellcasting-wizard",
+        "arcane-recovery"
+      ]
+    },
+    {
+      "id": "wizard-2",
+      "class_id": "wizard",
+      "level": 2,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "spellcasting": {
+        "cantrips_known": 3,
+        "spell_slots_level_1": 3,
+        "spell_slots_level_2": 0,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "arcane_recovery_levels": 1
+      },
+      "feature_refs": [
+        "arcane-tradition"
+      ]
+    },
+    {
+      "id": "wizard-3",
+      "class_id": "wizard",
+      "level": 3,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 0,
+      "spellcasting": {
+        "cantrips_known": 3,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 2,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "arcane_recovery_levels": 2
+      }
+    },
+    {
+      "id": "wizard-4",
+      "class_id": "wizard",
+      "level": 4,
+      "proficiency_bonus": 2,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 0,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "arcane_recovery_levels": 2
+      },
+      "feature_refs": [
+        "wizard-ability-score-improvement-1"
+      ]
+    },
+    {
+      "id": "wizard-5",
+      "class_id": "wizard",
+      "level": 5,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 2,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "arcane_recovery_levels": 3
+      }
+    },
+    {
+      "id": "wizard-6",
+      "class_id": "wizard",
+      "level": 6,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 0,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "arcane_recovery_levels": 3
+      },
+      "feature_refs": [
+        "arcane-tradition-improvement-1"
+      ]
+    },
+    {
+      "id": "wizard-7",
+      "class_id": "wizard",
+      "level": 7,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 1,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 1,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "arcane_recovery_levels": 4
+      }
+    },
+    {
+      "id": "wizard-8",
+      "class_id": "wizard",
+      "level": 8,
+      "proficiency_bonus": 3,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 2,
+        "spell_slots_level_5": 0,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "arcane_recovery_levels": 4
+      },
+      "feature_refs": [
+        "wizard-ability-score-improvement-2"
+      ]
+    },
+    {
+      "id": "wizard-9",
+      "class_id": "wizard",
+      "level": 9,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "cantrips_known": 4,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 1,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "arcane_recovery_levels": 5
+      }
+    },
+    {
+      "id": "wizard-10",
+      "class_id": "wizard",
+      "level": 10,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "cantrips_known": 5,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 0,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "arcane_recovery_levels": 5
+      },
+      "feature_refs": [
+        "arcane-tradition-improvement-2"
+      ]
+    },
+    {
+      "id": "wizard-11",
+      "class_id": "wizard",
+      "level": 11,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 2,
+      "spellcasting": {
+        "cantrips_known": 5,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "arcane_recovery_levels": 6
+      }
+    },
+    {
+      "id": "wizard-12",
+      "class_id": "wizard",
+      "level": 12,
+      "proficiency_bonus": 4,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "cantrips_known": 5,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 0,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "arcane_recovery_levels": 6
+      },
+      "feature_refs": [
+        "wizard-ability-score-improvement-3"
+      ]
+    },
+    {
+      "id": "wizard-13",
+      "class_id": "wizard",
+      "level": 13,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "cantrips_known": 5,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "arcane_recovery_levels": 7
+      }
+    },
+    {
+      "id": "wizard-14",
+      "class_id": "wizard",
+      "level": 14,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "cantrips_known": 5,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 0,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "arcane_recovery_levels": 7
+      },
+      "feature_refs": [
+        "arcane-tradition-improvement-3"
+      ]
+    },
+    {
+      "id": "wizard-15",
+      "class_id": "wizard",
+      "level": 15,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 3,
+      "spellcasting": {
+        "cantrips_known": 5,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 1,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "arcane_recovery_levels": 8
+      }
+    },
+    {
+      "id": "wizard-16",
+      "class_id": "wizard",
+      "level": 16,
+      "proficiency_bonus": 5,
+      "ability_score_bonuses": 4,
+      "spellcasting": {
+        "cantrips_known": 5,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 1,
+        "spell_slots_level_9": 0
+      },
+      "class_specific": {
+        "arcane_recovery_levels": 8
+      },
+      "feature_refs": [
+        "wizard-ability-score-improvement-4"
+      ]
+    },
+    {
+      "id": "wizard-17",
+      "class_id": "wizard",
+      "level": 17,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 4,
+      "spellcasting": {
+        "cantrips_known": 5,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 2,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 1,
+        "spell_slots_level_9": 1
+      },
+      "class_specific": {
+        "arcane_recovery_levels": 9
+      }
+    },
+    {
+      "id": "wizard-18",
+      "class_id": "wizard",
+      "level": 18,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 4,
+      "spellcasting": {
+        "cantrips_known": 5,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 3,
+        "spell_slots_level_6": 1,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 1,
+        "spell_slots_level_9": 1
+      },
+      "class_specific": {
+        "arcane_recovery_levels": 9
+      },
+      "feature_refs": [
+        "spell-mastery"
+      ]
+    },
+    {
+      "id": "wizard-19",
+      "class_id": "wizard",
+      "level": 19,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 5,
+      "spellcasting": {
+        "cantrips_known": 5,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 3,
+        "spell_slots_level_6": 2,
+        "spell_slots_level_7": 1,
+        "spell_slots_level_8": 1,
+        "spell_slots_level_9": 1
+      },
+      "class_specific": {
+        "arcane_recovery_levels": 10
+      },
+      "feature_refs": [
+        "wizard-ability-score-improvement-5"
+      ]
+    },
+    {
+      "id": "wizard-20",
+      "class_id": "wizard",
+      "level": 20,
+      "proficiency_bonus": 6,
+      "ability_score_bonuses": 5,
+      "spellcasting": {
+        "cantrips_known": 5,
+        "spell_slots_level_1": 4,
+        "spell_slots_level_2": 3,
+        "spell_slots_level_3": 3,
+        "spell_slots_level_4": 3,
+        "spell_slots_level_5": 3,
+        "spell_slots_level_6": 2,
+        "spell_slots_level_7": 2,
+        "spell_slots_level_8": 1,
+        "spell_slots_level_9": 1
+      },
+      "class_specific": {
+        "arcane_recovery_levels": 10
+      },
+      "feature_refs": [
+        "signature-spell"
+      ]
+    },
+    {
+      "id": "berserker-3",
+      "class_id": "barbarian",
+      "level": 3,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "berserker",
+      "feature_refs": [
+        "frenzy"
+      ]
+    },
+    {
+      "id": "berserker-6",
+      "class_id": "barbarian",
+      "level": 6,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "berserker",
+      "feature_refs": [
+        "mindless-rage"
+      ]
+    },
+    {
+      "id": "berserker-10",
+      "class_id": "barbarian",
+      "level": 10,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "berserker",
+      "feature_refs": [
+        "intimidating-presence"
+      ]
+    },
+    {
+      "id": "berserker-14",
+      "class_id": "barbarian",
+      "level": 14,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "berserker",
+      "feature_refs": [
+        "retaliation"
+      ]
+    },
+    {
+      "id": "lore-3",
+      "class_id": "bard",
+      "level": 3,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "lore",
+      "feature_refs": [
+        "bonus-proficiencies",
+        "cutting-words"
+      ]
+    },
+    {
+      "id": "lore-6",
+      "class_id": "bard",
+      "level": 6,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "lore",
+      "feature_refs": [
+        "additional-magical-secrets"
+      ]
+    },
+    {
+      "id": "lore-14",
+      "class_id": "bard",
+      "level": 14,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "lore",
+      "feature_refs": [
+        "peerless-skill"
+      ]
+    },
+    {
+      "id": "life-1",
+      "class_id": "cleric",
+      "level": 1,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "life",
+      "feature_refs": [
+        "bonus-proficiency",
+        "disciple-of-life"
+      ]
+    },
+    {
+      "id": "life-2",
+      "class_id": "cleric",
+      "level": 2,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "life",
+      "feature_refs": [
+        "channel-divinity-preserve-life"
+      ]
+    },
+    {
+      "id": "life-6",
+      "class_id": "cleric",
+      "level": 6,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "life",
+      "feature_refs": [
+        "blessed-healer"
+      ]
+    },
+    {
+      "id": "life-8",
+      "class_id": "cleric",
+      "level": 8,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "life",
+      "feature_refs": [
+        "divine-strike"
+      ]
+    },
+    {
+      "id": "life-17",
+      "class_id": "cleric",
+      "level": 17,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "life",
+      "feature_refs": [
+        "supreme-healing"
+      ]
+    },
+    {
+      "id": "land-2",
+      "class_id": "druid",
+      "level": 2,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "land",
+      "feature_refs": [
+        "bonus-cantrip",
+        "natural-recovery"
+      ]
+    },
+    {
+      "id": "land-6",
+      "class_id": "druid",
+      "level": 6,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "land",
+      "feature_refs": [
+        "druid-lands-stride"
+      ]
+    },
+    {
+      "id": "land-10",
+      "class_id": "druid",
+      "level": 10,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "land",
+      "feature_refs": [
+        "natures-ward"
+      ]
+    },
+    {
+      "id": "land-14",
+      "class_id": "druid",
+      "level": 14,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "land",
+      "feature_refs": [
+        "natures-sanctuary"
+      ]
+    },
+    {
+      "id": "champion-3",
+      "class_id": "fighter",
+      "level": 3,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "champion",
+      "feature_refs": [
+        "improved-critical"
+      ]
+    },
+    {
+      "id": "champion-7",
+      "class_id": "fighter",
+      "level": 7,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "champion",
+      "feature_refs": [
+        "remarkable-athlete"
+      ]
+    },
+    {
+      "id": "champion-10",
+      "class_id": "fighter",
+      "level": 10,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "champion",
+      "feature_refs": [
+        "additional-fighting-style"
+      ]
+    },
+    {
+      "id": "champion-15",
+      "class_id": "fighter",
+      "level": 15,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "champion",
+      "feature_refs": [
+        "superior-critical"
+      ]
+    },
+    {
+      "id": "champion-18",
+      "class_id": "fighter",
+      "level": 18,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "champion",
+      "feature_refs": [
+        "survivor"
+      ]
+    },
+    {
+      "id": "open-hand-3",
+      "class_id": "monk",
+      "level": 3,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "open-hand",
+      "feature_refs": [
+        "open-hand-technique"
+      ]
+    },
+    {
+      "id": "open-hand-6",
+      "class_id": "monk",
+      "level": 6,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "open-hand",
+      "feature_refs": [
+        "wholeness-of-body"
+      ]
+    },
+    {
+      "id": "open-hand-11",
+      "class_id": "monk",
+      "level": 11,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "open-hand",
+      "feature_refs": [
+        "tranquility"
+      ]
+    },
+    {
+      "id": "open-hand-17",
+      "class_id": "monk",
+      "level": 17,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "open-hand",
+      "feature_refs": [
+        "quivering-palm"
+      ]
+    },
+    {
+      "id": "devotion-3",
+      "class_id": "paladin",
+      "level": 3,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "devotion",
+      "feature_refs": [
+        "channel-divinity-sacred-weapon",
+        "channel-divinity-turn-the-unholy"
+      ]
+    },
+    {
+      "id": "devotion-7",
+      "class_id": "paladin",
+      "level": 7,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "devotion",
+      "feature_refs": [
+        "aura-of-devotion"
+      ]
+    },
+    {
+      "id": "devotion-15",
+      "class_id": "paladin",
+      "level": 15,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "devotion",
+      "feature_refs": [
+        "purity-of-spirit"
+      ]
+    },
+    {
+      "id": "devotion-18",
+      "class_id": "paladin",
+      "level": 18,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "devotion"
+    },
+    {
+      "id": "devotion-20",
+      "class_id": "paladin",
+      "level": 20,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "devotion",
+      "feature_refs": [
+        "holy-nimbus"
+      ]
+    },
+    {
+      "id": "hunter-3",
+      "class_id": "ranger",
+      "level": 3,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "hunter",
+      "feature_refs": [
+        "hunters-prey"
+      ]
+    },
+    {
+      "id": "hunter-7",
+      "class_id": "ranger",
+      "level": 7,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "hunter",
+      "feature_refs": [
+        "defensive-tactics"
+      ]
+    },
+    {
+      "id": "hunter-11",
+      "class_id": "ranger",
+      "level": 11,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "hunter",
+      "feature_refs": [
+        "multiattack"
+      ]
+    },
+    {
+      "id": "hunter-15",
+      "class_id": "ranger",
+      "level": 15,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "hunter",
+      "feature_refs": [
+        "superior-hunters-defense"
+      ]
+    },
+    {
+      "id": "thief-3",
+      "class_id": "rogue",
+      "level": 3,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "thief",
+      "feature_refs": [
+        "fast-hands",
+        "second-story-work"
+      ]
+    },
+    {
+      "id": "thief-9",
+      "class_id": "rogue",
+      "level": 9,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "thief",
+      "feature_refs": [
+        "supreme-sneak"
+      ]
+    },
+    {
+      "id": "thief-13",
+      "class_id": "rogue",
+      "level": 13,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "thief",
+      "feature_refs": [
+        "use-magic-device"
+      ]
+    },
+    {
+      "id": "thief-17",
+      "class_id": "rogue",
+      "level": 17,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "thief",
+      "feature_refs": [
+        "thiefs-reflexes"
+      ]
+    },
+    {
+      "id": "draconic-1",
+      "class_id": "sorcerer",
+      "level": 1,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "draconic",
+      "feature_refs": [
+        "dragon-ancestor",
+        "draconic-resilience"
+      ]
+    },
+    {
+      "id": "draconic-6",
+      "class_id": "sorcerer",
+      "level": 6,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "draconic",
+      "feature_refs": [
+        "elemental-affinity"
+      ]
+    },
+    {
+      "id": "draconic-14",
+      "class_id": "sorcerer",
+      "level": 14,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "draconic",
+      "feature_refs": [
+        "dragon-wings"
+      ]
+    },
+    {
+      "id": "draconic-18",
+      "class_id": "sorcerer",
+      "level": 18,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "draconic",
+      "feature_refs": [
+        "draconic-presence"
+      ]
+    },
+    {
+      "id": "fiend-1",
+      "class_id": "warlock",
+      "level": 1,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "fiend",
+      "feature_refs": [
+        "dark-ones-blessing"
+      ]
+    },
+    {
+      "id": "fiend-6",
+      "class_id": "warlock",
+      "level": 6,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "fiend",
+      "feature_refs": [
+        "dark-ones-own-luck"
+      ]
+    },
+    {
+      "id": "fiend-10",
+      "class_id": "warlock",
+      "level": 10,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "fiend",
+      "feature_refs": [
+        "fiendish-resilience"
+      ]
+    },
+    {
+      "id": "fiend-14",
+      "class_id": "warlock",
+      "level": 14,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "fiend",
+      "feature_refs": [
+        "hurl-through-hell"
+      ]
+    },
+    {
+      "id": "evocation-2",
+      "class_id": "wizard",
+      "level": 2,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "evocation",
+      "feature_refs": [
+        "evocation-savant",
+        "sculpt-spells"
+      ]
+    },
+    {
+      "id": "evocation-6",
+      "class_id": "wizard",
+      "level": 6,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "evocation",
+      "feature_refs": [
+        "potent-cantrip"
+      ]
+    },
+    {
+      "id": "evocation-10",
+      "class_id": "wizard",
+      "level": 10,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "evocation",
+      "feature_refs": [
+        "empowered-evocation"
+      ]
+    },
+    {
+      "id": "evocation-14",
+      "class_id": "wizard",
+      "level": 14,
+      "proficiency_bonus": null,
+      "ability_score_bonuses": 0,
+      "subclass_id": "evocation",
+      "feature_refs": [
+        "overchannel"
+      ]
+    }
+  ]
+}

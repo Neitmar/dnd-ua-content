@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "data_version": 1,
+  "updated_at": "2026-05-13T06:54:58Z",
+  "generated_from": [
+    "5e-bits/5e-database@5.7.0/2014/en"
+  ],
+  "languages": [
+    "uk",
+    "ru",
+    "en"
+  ],
+  "count": 6,
+  "items": [
+    {
+      "id": "str",
+      "name": {
+        "uk": "Сила",
+        "ru": "Сила",
+        "en": "Strength"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Сила вимірює тілесну міць, атлетичну підготовку та ступінь, до якого ви можете застосовувати грубу фізичну силу.\n\nПеревірка Сили може моделювати будь-яку спробу підняти, штовхнути, потягнути або зламати щось, протиснути своє тіло крізь вузький простір або іншим чином застосувати грубу силу до ситуації. Навичка Атлетика відображає здібності до певних видів перевірок Сили.",
+        "ru": "Сила измеряет физическую мощь, атлетическую подготовку и степень, в которой вы можете применять грубую физическую силу.\n\nПроверка Силы может моделировать любую попытку поднять, толкнуть, потянуть или сломать что-то, протиснуть свое тело через узкое пространство или иным образом применить грубую силу к ситуации. Навык Атлетика отражает способности к определенным видам проверок Силы.",
+        "en": "Strength measures bodily power, athletic training, and the extent to which you can exert raw physical force.\n\nA Strength check can model any attempt to lift, push, pull, or break something, to force your body through a space, or to otherwise apply brute force to a situation. The Athletics skill reflects aptitude in certain kinds of Strength checks."
+      },
+      "abbreviation": "STR",
+      "skill_refs": [
+        "athletics"
+      ]
+    },
+    {
+      "id": "dex",
+      "name": {
+        "uk": "Спритність",
+        "ru": "Ловкость",
+        "en": "Dexterity"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Спритність вимірює спритність, рефлекси та рівновагу.\n\nПеревірка Спритності може моделювати будь-яку спробу рухатися швидко, тихо або спритно, або утриматися від падіння на слизькій чи нестійкій поверхні. Навички Акробатика, Спритність рук і Потайність відображають здібності до певних видів перевірок Спритності.",
+        "ru": "Ловкость измеряет проворство, рефлексы и равновесие.\n\nПроверка Ловкости может моделировать любую попытку двигаться быстро, тихо или ловко, или удержаться от падения на скользкой или неустойчивой поверхности. Навыки Акробатика, Ловкость рук и Скрытность отражают способности к определенным видам проверок Ловкости.",
+        "en": "Dexterity measures agility, reflexes, and balance.\n\nA Dexterity check can model any attempt to move nimbly, quickly, or quietly, or to keep from falling on tricky footing. The Acrobatics, Sleight of Hand, and Stealth skills reflect aptitude in certain kinds of Dexterity checks."
+      },
+      "abbreviation": "DEX",
+      "skill_refs": [
+        "acrobatics",
+        "sleight-of-hand",
+        "stealth"
+      ]
+    },
+    {
+      "id": "con",
+      "name": {
+        "uk": "Статура",
+        "ru": "Телосложение",
+        "en": "Constitution"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Статура вимірює здоров'я, витривалість і життєву силу.\n\nПеревірки Статури зустрічаються рідко, і до них не застосовуються жодні навички, оскільки витривалість, яку представляє ця характеристика, здебільшого є пасивною і не вимагає конкретних зусиль з боку персонажа чи монстра.",
+        "ru": "Телосложение измеряет здоровье, выносливость и жизненную силу.\n\nПроверки Телосложения встречаются редко, и к ним не применяются никакие навыки, поскольку выносливость, которую представляет эта характеристика, по большей части является пассивной и не требует конкретных усилий со стороны персонажа или монстра.",
+        "en": "Constitution measures health, stamina, and vital force.\n\nConstitution checks are uncommon, and no skills apply to Constitution checks, because the endurance this ability represents is largely passive rather than involving a specific effort on the part of a character or monster."
+      },
+      "abbreviation": "CON"
+    },
+    {
+      "id": "int",
+      "name": {
+        "uk": "Інтелект",
+        "ru": "Интеллект",
+        "en": "Intelligence"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Інтелект вимірює гостроту розуму, точність спогадів і здатність до міркування.\n\nПеревірка Інтелекту вступає в дію, коли вам потрібно скористатися логікою, освітою, пам'яттю або дедуктивним мисленням. Навички Магія, Історія, Розслідування, Природа та Релігія відображають здібності до певних видів перевірок Інтелекту.",
+        "ru": "Интеллект измеряет остроту ума, точность воспоминаний и способность к рассуждению.\n\nПроверка Интеллекта вступает в действие, когда вам нужно воспользоваться логикой, образованием, памятью или дедуктивным мышлением. Навыки Магия, История, Расследование, Природа и Религия отражают способности к определенным видам проверок Интеллекта.",
+        "en": "Intelligence measures mental acuity, accuracy of recall, and the ability to reason.\n\nAn Intelligence check comes into play when you need to draw on logic, education, memory, or deductive reasoning. The Arcana, History, Investigation, Nature, and Religion skills reflect aptitude in certain kinds of Intelligence checks."
+      },
+      "abbreviation": "INT",
+      "skill_refs": [
+        "arcana",
+        "history",
+        "investigation",
+        "nature",
+        "religion"
+      ]
+    },
+    {
+      "id": "wis",
+      "name": {
+        "uk": "Мудрість",
+        "ru": "Мудрость",
+        "en": "Wisdom"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Мудрість відображає те, наскільки ви налаштовані на навколишній світ, і уособлює проникливість та інтуїцію.\n\nПеревірка Мудрості може відображати зусилля, спрямовані на те, щоб прочитати мову тіла, зрозуміти чиїсь почуття, помітити щось у довкіллі або доглянути за пораненою людиною. Навички Поводження з тваринами, Проникливість, Медицина, Сприйняття та Виживання відображають здібності до певних видів перевірок Мудрості.",
+        "ru": "Мудрость отражает то, насколько вы настроены на окружающий мир, и олицетворяет проницательность и интуицию.\n\nПроверка Мудрости может отражать усилия, направленные на то, чтобы прочитать язык тела, понять чьи-то чувства, заметить что-то в окружении или присмотреть за раненым человеком. Навыки Обращение с животными, Проницательность, Медицина, Внимательность и Выживание отражают способности к определенным видам проверок Мудрости.",
+        "en": "Wisdom reflects how attuned you are to the world around you and represents perceptiveness and intuition.\n\nA Wisdom check might reflect an effort to read body language, understand someone's feelings, notice things about the environment, or care for an injured person. The Animal Handling, Insight, Medicine, Perception, and Survival skills reflect aptitude in certain kinds of Wisdom checks."
+      },
+      "abbreviation": "WIS",
+      "skill_refs": [
+        "animal-handling",
+        "insight",
+        "medicine",
+        "perception",
+        "survival"
+      ]
+    },
+    {
+      "id": "cha",
+      "name": {
+        "uk": "Харизма",
+        "ru": "Харизма",
+        "en": "Charisma"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Харизма вимірює вашу здатність ефективно взаємодіяти з іншими. Вона включає такі фактори, як впевненість і красномовство, і може представляти чарівну або владну особистість.\n\nПеревірка Харизми може знадобитися, коли ви намагаєтеся вплинути на інших або розважити їх, коли ви намагаєтеся справити враження або переконливо збрехати, або коли ви розбираєтеся в складній соціальній ситуації. Навички Обман, Залякування, Виступ і Переконання відображають здібності до певних видів перевірок Харизми.",
+        "ru": "Харизма измеряет вашу способность эффективно взаимодействовать с другими. Она включает такие факторы, как уверенность и красноречие, и может представлять обаятельную или властную личность.\n\nПроверка Харизмы может потребоваться, когда вы пытаетесь повлиять на других или развлечь их, когда вы пытаетесь произвести впечатление или убедительно солгать, или когда вы разбираетесь в сложной социальной ситуации. Навыки Обман, Запугивание, Выступление и Убеждение отражают способности к определенным видам проверок Харизмы.",
+        "en": "Charisma measures your ability to interact effectively with others. It includes such factors as confidence and eloquence, and it can represent a charming or commanding personality.\n\nA Charisma check might arise when you try to influence or entertain others, when you try to make an impression or tell a convincing lie, or when you are navigating a tricky social situation. The Deception, Intimidation, Performance, and Persuasion skills reflect aptitude in certain kinds of Charisma checks."
+      },
+      "abbreviation": "CHA",
+      "skill_refs": [
+        "deception",
+        "intimidation",
+        "performance",
+        "persuasion"
+      ]
+    }
+  ]
+}

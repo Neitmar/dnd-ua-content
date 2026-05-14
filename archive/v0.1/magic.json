@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "data_version": 1,
+  "updated_at": "2026-05-11",
+  "languages": ["uk", "ru", "en"],
+  "items": [
+    {
+      "id": "blade-ward",
+      "name": { "uk": "Захист від клинка", "ru": "Защита от клинка", "en": "Blade Ward" },
+      "source": { "code": "SRD", "page": 218 }, "is_srd": true,
+      "level": 0, "school": "abjuration", "is_ritual": false,
+      "casting_time": { "value": 1, "unit": "action" },
+      "range": { "type": "self" },
+      "components": { "verbal": true, "somatic": true, "material": false },
+      "duration": { "type": "timed", "value": 1, "unit": "round" },
+      "classes": ["bard", "sorcerer", "warlock", "wizard"],
+      "description": {
+        "uk": "Ти простягаєш долоню і накреслюєш у повітрі охоронний знак. До кінця свого наступного ходу ти маєш опір урону від ударних, колючих і рублячих атак зброєю.",
+        "ru": "Ты протягиваешь ладонь и чертишь в воздухе охранный знак. До конца своего следующего хода ты имеешь сопротивление урону от дробящих, колющих и рубящих атак оружием.",
+        "en": "You extend your hand and trace a sigil of warding. Until the end of your next turn, you have resistance against bludgeoning, piercing, and slashing damage dealt by weapon attacks."
+      },
+      "tags": ["cantrip", "defense", "self"]
+    },
+    {
+      "id": "dancing-lights",
+      "name": { "uk": "Танцюючі вогні", "ru": "Пляшущие огни", "en": "Dancing Lights" },
+      "source": { "code": "SRD", "page": 231 }, "is_srd": true,
+      "level": 0, "school": "evocation", "is_ritual": false,
+      "casting_time": { "value": 1, "unit": "action" },
+      "range": { "type": "ranged", "distance_ft": 120 },
+      "components": { "verbal": true, "somatic": true, "material": true,
+        "material_text": { "uk": "шматочок фосфору або гнилушки", "ru": "кусочек фосфора или гнилушки", "en": "a bit of phosphorus or wychwood" } },
+      "duration": { "type": "concentration", "value": 1, "unit": "minute" },
+      "classes": ["bard", "sorcerer", "wizard"],
+      "description": {
+        "uk": "Ти створюєш до чотирьох вогників розміром з факел у межах дальності. Вони висять у повітрі на час дії заклинання. Кожен вогник освітлює 10-футовий радіус тьмяним світлом. Ти можеш бонусною дією переміщати вогники на 60 футів у новий простір.",
+        "ru": "Ты создаёшь до четырёх огоньков размером с факел в пределах дальности. Они висят в воздухе на время действия заклинания. Каждый огонёк освещает 10-футовый радиус тусклым светом.",
+        "en": "You create up to four torch-sized lights within range that hover in the air for the duration. Each sheds dim light in a 10-foot radius. You can use a bonus action to move them up to 60 feet."
+      },
+      "tags": ["cantrip", "utility", "light"]
+    },
+    {
+      "id": "eldritch-blast",
+      "name": { "uk": "Пекельний вибух", "ru": "Мистический заряд", "en": "Eldritch Blast" },
+      "source": { "code": "SRD", "page": 237 }, "is_srd": true,
+      "level": 0, "school": "evocation", "is_ritual": false,
+      "casting_time": { "value": 1, "unit": "action" },
+      "range": { "type": "ranged", "distance_ft": 120 },
+      "components": { "verbal": true, "somatic": true, "material": false },
+      "duration": { "type": "instantaneous" },
+      "classes": ["warlock"],
+      "damage": { "dice": "1d10", "type": "force",
+        "scaling_by_character_level": { "5": "2d10", "11": "3d10", "17": "4d10" }
+      },
+      "attack": { "type": "ranged" },
+      "description": {
+        "uk": "Промінь тріскучої енергії спрямовується в обрану тобою істоту в межах дальності. Зроби атаку далекою зброєю проти цілі. При влученні ціль отримує 1d10 силових пошкоджень. Кількість промінів зростає з рівнем персонажа.",
+        "ru": "Луч потрескивающей энергии устремляется к выбранному тобой существу. Соверши атаку дальнобойным оружием по цели. При попадании цель получает 1d10 урона силовым полем. Количество лучей растёт с уровнем персонажа.",
+        "en": "A beam of crackling energy streaks toward a creature within range. Make a ranged spell attack against the target. On a hit, the target takes 1d10 force damage. The number of beams increases at higher levels."
+      },
+      "tags": ["cantrip", "damage", "force", "warlock"]
+    },
+    {
+      "id": "fire-bolt",
+      "name": { "uk": "Вогняний заряд", "ru": "Огненный снаряд", "en": "Fire Bolt" },
+      "source": { "code": "SRD", "page": 242 }, "is_srd": true,
+      "level": 0, "school": "evocation", "is_ritual": false,
+      "casting_time": { "value": 1, "unit": "action" },
+      "range": { "type": "ranged", "distance_ft": 120 },
+      "components": { "verbal": true, "somatic": true, "material": false },
+      "duration": { "type": "instantaneous" },
+      "classes": ["sorcerer", "wizard"],
+      "damage": { "dice": "1d10", "type": "fire",
+        "scaling_by_character_level": { "5": "2d10", "11": "3d10", "17": "4d10" }
+      },
+      "attack": { "type": "ranged" },
+      "description": {
+        "uk": "Ти кидаєш іскру вогню в істоту або предмет у межах дальності. Зроби далеку атаку закляттям по цілі. При влученні ціль отримує 1d10 вогняних пошкоджень. Незахищені горючі предмети займаються.",
+        "ru": "Ты бросаешь искру огня в существо или предмет. Соверши атаку заклинанием дальнего боя по цели. При попадании цель получает 1d10 урона огнём. Незащищённые горючие предметы воспламеняются.",
+        "en": "You hurl a mote of fire at a creature or object. Make a ranged spell attack against the target. On a hit, the target takes 1d10 fire damage. Flammable objects hit by this spell ignite."
+      },
+      "tags": ["cantrip", "damage", "fire"]
+    },
+    {
+      "id": "mage-hand",
+      "name": { "uk": "Рука чаклуна", "ru": "Рука мага", "en": "Mage Hand" },
+      "source": { "code": "SRD", "page": 256 }, "is_srd": true,
+      "level": 0, "school": "conjuration", "is_ritual": false,
+      "casting_time": { "value": 1, "unit": "action" },
+      "range": { "type": "ranged", "distance_ft": 30 },
+      "components": { "verbal": true, "somatic": true, "material": false },
+      "duration": { "type": "timed", "value": 1, "unit": "minute" },
+      "classes": ["bard", "sorcerer", "warlock", "wizard"],
+      "description": {
+        "uk": "У точці, обраній тобою в межах дальності, зʼявляється примарна рука. Рука існує протягом дії заклинання. Ти можеш бонусною дією управляти нею, підіймаючи предмети до 10 фунтів, відкриваючи незамкнені двері і контейнери.",
+        "ru": "В точке по вашему выбору в пределах дальности появляется призрачная рука. Она существует на время действия заклинания. Вы можете бонусным действием управлять ею, поднимая предметы весом до 10 фунтов, открывая незапертые двери и контейнеры.",
+        "en": "A spectral, floating hand appears at a point you choose within range for the duration. You can use a bonus action to control it — lift objects up to 10 pounds, open unlocked doors and containers."
+      },
+      "tags": ["cantrip", "utility", "conjuration"]
+    },
+    {
+      "id": "minor-illusion",
+      "name": { "uk": "Малий морок", "ru": "Малая иллюзия", "en": "Minor Illusion" },
+      "source": { "code": "SRD", "page": 260 }, "is_srd": true,
+      "level": 0, "school": "illusion", "is_ritual": false,
+      "casting_time": { "value": 1, "unit": "action" },
+      "range": { "type": "ranged", "distance_ft": 30 },
+      "components": { "somatic": true, "material": true, "verbal": false,
+        "material_text": { "uk": "шматочок вовни з вівці", "ru": "кусочек овечьей шерсти", "en": "a bit of fleece" } },
+      "duration": { "type": "timed", "value": 1, "unit": "minute" },
+      "classes": ["bard", "sorcerer", "warlock", "wizard"],
+      "description": {
+        "uk": "Ти створюєш звук або образ предмету протягом часу дії закляття. Звук може мати гучність від шепоту до крику. Образ предмету не може бути більшим за 5-футовий куб і не видає ні звуку, ні запаху.",
+        "ru": "Ты создаёшь звук или образ предмета на время действия заклинания. Звук может иметь громкость от шёпота до крика. Образ предмета не может быть больше 5-футового куба и не издаёт ни звука, ни запаха.",
+        "en": "You create a sound or an image of an object for the duration. A sound can range in volume from a whisper to a scream. An image can be no larger than a 5-foot cube with no sound or smell."
+      },
+      "tags": ["cantrip", "utility", "illusion"]
+    },
+    {
+      "id": "cure-wounds",
+      "name": { "uk": "Лікування ран", "ru": "Лечение ран", "en": "Cure Wounds" },
+      "source": { "code": "SRD", "page": 230 }, "is_srd": true,
+      "level": 1, "school": "evocation", "is_ritual": false,
+      "casting_time": { "value": 1, "unit": "action" },
+      "range": { "type": "touch" },
+      "components": { "verbal": true, "somatic": true, "material": false },
+      "duration": { "type": "instantaneous" },
+      "classes": ["bard", "cleric", "druid", "paladin", "ranger"],
+      "description": {
+        "uk": "Істота, яку ти торкаєшся, відновлює кількість КЗ, рівну 1d8 + твій модифікатор здібності для закляття. Це закляття не має жодного ефекту на нежить або конструктів.",
+        "ru": "Существо, которого вы касаетесь, восстанавливает количество хитов, равное 1d8 + ваш модификатор характеристики заклинателя. Это заклинание не оказывает никакого эффекта на нежить или конструктов.",
+        "en": "A creature you touch regains a number of hit points equal to 1d8 + your spellcasting ability modifier. This spell has no effect on undead or constructs."
+      },
+      "higher_levels": {
+        "uk": "Коли ви використовуєте слот 2-го рівня або вище, лікування збільшується на 1d8 за кожен рівень вище 1-го.",
+        "ru": "Когда вы используете ячейку 2-го уровня или выше, лечение увеличивается на 1d8 за каждый уровень выше 1-го.",
+        "en": "When you cast this spell using a spell slot of 2nd level or higher, the healing increases by 1d8 for each slot level above 1st."
+      },
+      "tags": ["healing", "touch", "level-1"]
+    },
+    {
+      "id": "magic-missile",
+      "name": { "uk": "Чарівна стріла", "ru": "Волшебная стрела", "en": "Magic Missile" },
+      "source": { "code": "SRD", "page": 257 }, "is_srd": true,
+      "level": 1, "school": "evocation", "is_ritual": false,
+      "casting_time": { "value": 1, "unit": "action" },
+      "range": { "type": "ranged", "distance_ft": 120 },
+      "components": { "verbal": true, "somatic": true, "material": false },
+      "duration": { "type": "instantaneous" },
+      "classes": ["sorcerer", "wizard"],
+      "damage": { "dice": "1d4+1", "type": "force" },
+      "description": {
+        "uk": "Ти створюєш три світних дротики магічної сили. Кожен дротик влучає у вибране тобою істоту, яку ти бачиш у межах дальності. Дротик завдає 1d4+1 силових пошкоджень. Усі дротики влучають одночасно і можуть бити в одну або різні цілі.",
+        "ru": "Ты создаёшь три светящихся дротика магической силы. Каждый дротик поражает выбранное тобой существо, которое ты видишь в пределах дальности. Дротик наносит 1d4+1 урона силовым полем. Все дротики поражают одновременно.",
+        "en": "You create three glowing darts of magical force. Each dart hits a creature of your choice that you can see within range. A dart deals 1d4+1 force damage to its target. The darts all strike simultaneously."
+      },
+      "higher_levels": {
+        "uk": "Ви створюєте ще один дротик за кожен рівень вище 1-го.",
+        "ru": "Вы создаёте ещё один дротик за каждый уровень выше 1-го.",
+        "en": "When you cast this spell using a spell slot of 2nd level or higher, the spell creates one more dart for each slot level above 1st."
+      },
+      "tags": ["damage", "force", "auto-hit", "level-1"]
+    },
+    {
+      "id": "burning-hands",
+      "name": { "uk": "Пекучі долоні", "ru": "Огненные ладони", "en": "Burning Hands" },
+      "source": { "code": "SRD", "page": 220 }, "is_srd": true,
+      "level": 1, "school": "evocation", "is_ritual": false,
+      "casting_time": { "value": 1, "unit": "action" },
+      "range": { "type": "self", "aoe": { "shape": "cone", "size_ft": 15 } },
+      "components": { "verbal": true, "somatic": true, "material": false },
+      "duration": { "type": "instantaneous" },
+      "classes": ["sorcerer", "wizard"],
+      "damage": { "dice": "3d6", "type": "fire", "save": "dex", "save_effect": "half",
+        "scaling_by_slot": { "2": "4d6", "3": "5d6", "4": "6d6", "5": "7d6" }
+      },
+      "description": {
+        "uk": "Тонкий аркуш полум'я вириваєтья з витягнутих пальців. Усі істоти у конусі 15 футів повинні зробити рятівний кидок Спритності. При невдачі отримують 3d6 вогняних пошкоджень, при успіху — половину. Горючі предмети, що не несуть, займаються.",
+        "ru": "Тонкий лист пламени вырывается из вытянутых пальцев. Все существа в конусе 15 футов должны совершить спасбросок Ловкости. При провале они получают 3d6 урона огнём, при успехе — половину. Незащищённые горючие предметы воспламеняются.",
+        "en": "A thin sheet of flames shoots forth from your fingertips. Each creature in a 15-foot cone must make a Dexterity saving throw. On a failed save, take 3d6 fire damage, or half on a success. Flammable objects ignite."
+      },
+      "tags": ["damage", "fire", "aoe", "level-1"]
+    },
+    {
+      "id": "shield",
+      "name": { "uk": "Щит", "ru": "Щит", "en": "Shield" },
+      "source": { "code": "SRD", "page": 275 }, "is_srd": true,
+      "level": 1, "school": "abjuration", "is_ritual": false,
+      "casting_time": { "value": 1, "unit": "reaction",
+        "reaction_trigger": { "uk": "коли ти потрапляєш під атаку або стаєш ціллю заклинання magic missile", "ru": "когда ты попадаешь под атаку или становишься целью заклинания magic missile", "en": "which you take when you are hit by an attack or targeted by magic missile" }
+      },
+      "range": { "type": "self" },
+      "components": { "verbal": true, "somatic": true, "material": false },
+      "duration": { "type": "timed", "value": 1, "unit": "round" },
+      "classes": ["sorcerer", "wizard"],
+      "description": {
+        "uk": "Невидимий бар'єр магічної сили виникає, щоб захистити тебе. Аж до початку твого наступного ходу ти маєш бонус +5 до КЗ, у тому числі проти атаки, що спровокувала це закляття. Ти не отримуєш пошкоджень від magic missile.",
+        "ru": "Невидимый барьер магической силы появляется, чтобы защитить тебя. До начала твоего следующего хода ты имеешь бонус +5 к КЗ, в том числе против атаки, спровоцировавшей это заклинание. Ты не получаешь урона от magic missile.",
+        "en": "An invisible barrier of magical force appears and protects you. Until the start of your next turn, you have a +5 bonus to AC, including against the triggering attack. You also take no damage from magic missile."
+      },
+      "tags": ["defense", "reaction", "ac-bonus", "level-1"]
+    },
+    {
+      "id": "misty-step",
+      "name": { "uk": "Туманний крок", "ru": "Туманный шаг", "en": "Misty Step" },
+      "source": { "code": "SRD", "page": 260 }, "is_srd": true,
+      "level": 2, "school": "conjuration", "is_ritual": false,
+      "casting_time": { "value": 1, "unit": "bonus-action" },
+      "range": { "type": "self" },
+      "components": { "verbal": true, "somatic": false, "material": false },
+      "duration": { "type": "instantaneous" },
+      "classes": ["sorcerer", "warlock", "wizard"],
+      "description": {
+        "uk": "Оточений золотавим мерехтінням, ти телепортуєшся на відстань до 30 футів у вільний простір, який ти можеш бачити.",
+        "ru": "Окружённый золотистым мерцанием, ты телепортируешься на расстояние до 30 футов в свободное место, которое ты можешь видеть.",
+        "en": "Briefly surrounded by silvery mist, you teleport up to 30 feet to an unoccupied space that you can see."
+      },
+      "tags": ["mobility", "teleport", "bonus-action", "level-2"]
+    },
+    {
+      "id": "fireball",
+      "name": { "uk": "Вогняна куля", "ru": "Огненный шар", "en": "Fireball" },
+      "source": { "code": "SRD", "page": 241 }, "is_srd": true,
+      "level": 3, "school": "evocation", "is_ritual": false,
+      "casting_time": { "value": 1, "unit": "action" },
+      "range": { "type": "ranged", "distance_ft": 150, "aoe": { "shape": "sphere", "size_ft": 20 } },
+      "components": { "verbal": true, "somatic": true, "material": true,
+        "material_text": { "uk": "крихітна кулька гуано кажана і сірки", "ru": "крошечный шарик гуано летучей мыши и серы", "en": "a tiny ball of bat guano and sulfur" },
+        "material_consumed": false },
+      "duration": { "type": "instantaneous" },
+      "classes": ["sorcerer", "wizard"],
+      "damage": { "dice": "8d6", "type": "fire", "save": "dex", "save_effect": "half",
+        "scaling_by_slot": { "4": "9d6", "5": "10d6", "6": "11d6", "7": "12d6", "8": "13d6", "9": "14d6" }
+      },
+      "description": {
+        "uk": "Яскравий промінь вривається з твого вказівного пальця у вибрану тобою точку в межах дальності, де розквітає з низьким гуркотом у вибух полум'я. Кожна істота у сфері радіусом 20 футів повинна зробити рятівний кидок Спритності. При невдачі — 8d6 вогняних пошкоджень, при успіху — половину. Вогонь огинає кути. Горючі предмети займаються.",
+        "ru": "Яркий луч вырывается из вашего указательного пальца в выбранную точку в пределах дальности, где расцветает низким гулом в огненный взрыв. Каждое существо в сфере радиусом 20 футов должно совершить спасбросок Ловкости. При провале — 8d6 урона огнём, при успехе — половину. Огонь огибает углы.",
+        "en": "A bright streak flashes from your pointing finger to a point you choose within range and then blossoms with a low roar into an explosion of flame. Each creature in a 20-foot-radius sphere must make a Dexterity saving throw. A target takes 8d6 fire damage on a failed save, or half as much on a successful one. The fire spreads around corners."
+      },
+      "higher_levels": {
+        "uk": "При використанні слоту вище 3-го, пошкодження зростають на 1d6 за кожен рівень.",
+        "ru": "При использовании ячейки выше 3-го уровня, урон растёт на 1d6 за каждый уровень.",
+        "en": "When you cast this spell using a spell slot of 4th level or higher, the damage increases by 1d6 for each slot level above 3rd."
+      },
+      "tags": ["damage", "fire", "aoe", "classic", "level-3"]
+    }
+  ]
+}

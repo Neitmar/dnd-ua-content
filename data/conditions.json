@@ -1,0 +1,346 @@
+{
+  "schema_version": 1,
+  "data_version": 1,
+  "updated_at": "2026-05-13T08:15:37Z",
+  "generated_from": [
+    "5e-bits/5e-database@5.7.0/2014/en"
+  ],
+  "languages": [
+    "uk",
+    "ru",
+    "en"
+  ],
+  "count": 15,
+  "items": [
+    {
+      "id": "blinded",
+      "name": {
+        "uk": "Засліплений",
+        "ru": "Ослеплённый",
+        "en": "Blinded"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "— Засліплена істота не бачить і автоматично провалює будь-яку перевірку характеристики, що вимагає зору.\n\n— Кидки атаки проти такої істоти мають перевагу, а кидки атаки самої істоти мають перешкоду.",
+        "ru": "— Ослепленное существо ничего не видит и автоматически проваливает любую проверку характеристики, требующую зрения.\n\n— Броски атаки по этому существу совершаются с преимуществом, а его собственные броски атаки совершаются с помехой.",
+        "en": "- A blinded creature can't see and automatically fails any ability check that requires sight.\n\n- Attack rolls against the creature have advantage, and the creature's attack rolls have disadvantage."
+      }
+    },
+    {
+      "id": "charmed",
+      "name": {
+        "uk": "Зачарований",
+        "ru": "Очарованный",
+        "en": "Charmed"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "— Зачарована істота не може атакувати того, хто її зачарував, або обирати його ціллю для шкідливих здібностей чи магічних ефектів.\n\n— Той, хто зачарував, має перевагу на будь-яку перевірку характеристики для соціальної взаємодії з цією істотою.",
+        "ru": "— Очарованное существо не может атаковать того, кто его очаровал, или выбирать его в качестве цели для вредоносных способностей или магических эффектов.\n\n— Тот, кто очаровал, обладает преимуществом на все проверки характеристик при социальном взаимодействии с этим существом.",
+        "en": "- A charmed creature can't attack the charmer or target the charmer with harmful abilities or magical effects.\n\n- The charmer has advantage on any ability check to interact socially with the creature."
+      }
+    },
+    {
+      "id": "deafened",
+      "name": {
+        "uk": "Оглушений (глухота)",
+        "ru": "Оглохший",
+        "en": "Deafened"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "— Оглушена істота не чує і автоматично провалює будь-яку перевірку характеристики, що вимагає слуху.",
+        "ru": "— Оглохшее существо ничего не слышит и автоматически проваливает любую проверку характеристики, требующую слуха.",
+        "en": "- A deafened creature can't hear and automatically fails any ability check that requires hearing."
+      }
+    },
+    {
+      "id": "frightened",
+      "name": {
+        "uk": "Переляканий",
+        "ru": "Испуганный",
+        "en": "Frightened"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "— Перелякана істота має перешкоду на перевірки характеристик та кидки атаки, поки джерело її страху перебуває в межах прямої видимості.\n\n— Істота не може добровільно наблизитися до джерела свого страху.",
+        "ru": "— Испуганное существо совершает проверки характеристик и броски атаки с помехой, пока источник его страха находится в пределах прямой видимости.\n\n— Существо не может добровольно приблизиться к источнику своего страха.",
+        "en": "- A frightened creature has disadvantage on ability checks and attack rolls while the source of its fear is within line of sight.\n\n- The creature can't willingly move closer to the source of its fear."
+      }
+    },
+    {
+      "id": "grappled",
+      "name": {
+        "uk": "Схоплений",
+        "ru": "Схваченный",
+        "en": "Grappled"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "— Швидкість схопленої істоти стає 0, і вона не може отримувати жодних бонусів до своєї швидкості.\n\n— Стан припиняється, якщо той, хто схопив, стає недієздатним.\n\n— Стан також припиняється, якщо ефект виводить схоплену істоту за межі досяжності того, хто її схопив, або за межі ефекту захоплення, наприклад, коли істоту відкидає заклинанням «хвиля грому» (thunderwave).",
+        "ru": "— Скорость схваченного существа становится равна 0, и оно не может пользоваться никакими бонусами к скорости.\n\n— Состояние прекращается, если схвативший становится недееспособен.\n\n— Состояние также превращается, если какой-либо эффект выводит схваченное существо из пределов досягаемости схватившего или зоны действия эффекта захвата, например, когда существо отбрасывает заклинанием «волна грома» (thunderwave).",
+        "en": "- A grappled creature's speed becomes 0, and it can't benefit from any bonus to its speed.\n\n- The condition ends if the grappler is incapacitated (see the condition).\n\n- The condition also ends if an effect removes the grappled creature from the reach of the grappler or grappling effect, such as when a creature is hurled away by the thunderwave spell."
+      }
+    },
+    {
+      "id": "incapacitated",
+      "name": {
+        "uk": "Недієздатний",
+        "ru": "Недееспособный",
+        "en": "Incapacitated"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "— Недієздатна істота не може виконувати дії чи реакції.",
+        "ru": "— Недееспособное существо не может совершать действия и реакции.",
+        "en": "- An incapacitated creature can't take actions or reactions."
+      }
+    },
+    {
+      "id": "invisible",
+      "name": {
+        "uk": "Невидимий",
+        "ru": "Невидимый",
+        "en": "Invisible"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "— Невидиму істоту неможливо побачити без допомоги магії або спеціального чуття. Для цілей потайності істота вважається сильно затіненою. Місцезнаходження істоти можна виявити за будь-яким шумом, який вона створює, або за слідами, які вона залишає.\n\n— Кидки атаки проти такої істоти мають перешкоду, а кидки атаки самої істоти мають перевагу.",
+        "ru": "— Невидимое существо невозможно увидеть без помощи магии или особого чувства. Для целей скрытности существо считается сильно заслоненным. Местоположение существа можно определить по любому издаваемому им шуму или оставленным следам.\n\n— Броски атаки по этому существу совершаются с помехой, а его собственные броски атаки совершаются с преимуществом.",
+        "en": "- An invisible creature is impossible to see without the aid of magic or a special sense. For the purpose of hiding, the creature is heavily obscured. The creature's location can be detected by any noise it makes or any tracks it leaves.\n\n- Attack rolls against the creature have disadvantage, and the creature's attack rolls have advantage."
+      }
+    },
+    {
+      "id": "paralyzed",
+      "name": {
+        "uk": "Паралізований",
+        "ru": "Парализованный",
+        "en": "Paralyzed"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "— Паралізована істота є недієздатною і не може рухатися або говорити.\n\n— Істота автоматично провалює рятівні кидки Сили та Спритності.\n\n— Кидки атаки проти такої істоти мають перевагу.\n\n— Будь-яка атака, що влучає в істоту, є критичним ударом, якщо нападник перебуває в межах 5 футів (1,5 м) від неї.",
+        "ru": "— Парализованное существо недееспособно, не может двигаться и говорить.\n\n— Существо автоматически проваливает спасброски Силы и Ловкости.\n\n— Броски атаки по этому существу совершаются с преимуществом.\n\n— Любая атака, попавшая по существу, является критическим попаданием, если атакующий находится в пределах 5 футов (1,5 м) от существа.",
+        "en": "- A paralyzed creature is incapacitated (see the condition) and can't move or speak.\n\n- The creature automatically fails Strength and Dexterity saving throws.\n\n- Attack rolls against the creature have advantage.\n\n- Any attack that hits the creature is a critical hit if the attacker is within 5 feet of the creature."
+      }
+    },
+    {
+      "id": "petrified",
+      "name": {
+        "uk": "Закам'янілий",
+        "ru": "Окаменевший",
+        "en": "Petrified"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "— Закам'яніла істота разом з усіма немагічними предметами, які вона носить або тримає, перетворюється на тверду неживу субстанцію (зазвичай камінь). Її вага збільшується в десять разів, і вона перестає старіти.\n\n— Істота стає недієздатною, не може рухатися або говорити і не усвідомлює оточення.\n\n— Кидки атаки проти такої істоти мають перевагу.\n\n— Істота автоматично провалює рятівні кидки Сили та Спритності.\n\n— Істота має опір до всіх видів шкоди.\n\n— Істота має імунітет до отрут і хвороб, хоча дія отрути чи хвороби, що вже була в її організмі, призупиняється, а не нейтралізується.",
+        "ru": "— Окаменевшее существо превращается вместе со всеми немагическими предметами, которые оно носит или несет, в твердую неодушевленную субстанцию (обычно камень). Его вес увеличивается в десять раз, и оно перестает стареть.\n\n— Существо недееспособно, не может двигаться и говорить, и не осознает происходящего вокруг.\n\n— Броски атаки по этому существу совершаются с преимуществом.\n\n— Существо автоматически проваливает спасброски Силы и Ловкости.\n\n— У существа есть сопротивление ко всему урону.\n\n— Существо обладает иммунитетом к ядам и болезням, хотя действие яда или болезни, уже находившихся в его организме, приостанавливается, а не нейтрализуется.",
+        "en": "- A petrified creature is transformed, along with any nonmagical object it is wearing or carrying, into a solid inanimate substance (usually stone). Its weight increases by a factor of ten, and it ceases aging.\n\n- The creature is incapacitated (see the condition), can't move or speak, and is unaware of its surroundings.\n\n- Attack rolls against the creature have advantage.\n\n- The creature automatically fails Strength and Dexterity saving throws.\n\n- The creature has resistance to all damage.\n\n- The creature is immune to poison and disease, although a poison or disease already in its system is suspended, not neutralized."
+      }
+    },
+    {
+      "id": "poisoned",
+      "name": {
+        "uk": "Отруєний",
+        "ru": "Отравленный",
+        "en": "Poisoned"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "— Отруєна істота має перешкоду на кидки атаки та перевірки характеристик.",
+        "ru": "— Отравленное существо совершает броски атаки и проверки характеристик с помехой.",
+        "en": "- A poisoned creature has disadvantage on attack rolls and ability checks."
+      }
+    },
+    {
+      "id": "prone",
+      "name": {
+        "uk": "Лежачий",
+        "ru": "Сбитый с ног",
+        "en": "Prone"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "— Єдиний варіант пересування для лежачої істоти — повзти, якщо тільки вона не встане, тим самим припинивши дію стану.\n\n— Істота має перешкоду на кидки атаки.\n\n— Кидок атаки проти такої істоти має перевагу, якщо нападник перебуває в межах 5 футів (1,5 м) від неї. В іншому випадку кидок атаки має перешкоду.",
+        "ru": "— Единственный вариант перемещения для лежачего существа — ползти, если только оно не встанет, тем самым прекратив действие состояния.\n\n— Существо совершает броски атаки с помехой.\n\n— Бросок атаки по этому существу совершается с преимуществом, если атакующий находится в пределах 5 футов (1,5 м) от него. В противном случае бросок атаки совершается с помехой.",
+        "en": "- A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition.\n\n- The creature has disadvantage on attack rolls.\n\n- An attack roll against the creature has advantage if the attacker is within 5 feet of the creature. Otherwise, the attack roll has disadvantage."
+      }
+    },
+    {
+      "id": "restrained",
+      "name": {
+        "uk": "Скований",
+        "ru": "Опутанный",
+        "en": "Restrained"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "— Швидкість скованої істоти стає 0, і вона не може отримувати жодних бонусів до своєї швидкості.\n\n— Кидки атаки проти такої істоти мають перевагу, а кидки атаки самої істоти мають перешкоду.\n\n— Істота має перешкоду на рятівні кидки Спритності.",
+        "ru": "— Скорость опутанного существа становится равна 0, и оно не может пользоваться никакими бонусами к скорости.\n\n— Броски атаки по этому существу совершаются с преимуществом, а его собственные броски атаки совершаются с помехой.\n\n— Существо совершает спасброски Ловкости с помехой.",
+        "en": "- A restrained creature's speed becomes 0, and it can't benefit from any bonus to its speed.\n\n- Attack rolls against the creature have advantage, and the creature's attack rolls have disadvantage.\n\n- The creature has disadvantage on Dexterity saving throws."
+      }
+    },
+    {
+      "id": "stunned",
+      "name": {
+        "uk": "Приголомшений",
+        "ru": "Оглушённый",
+        "en": "Stunned"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "— Приголомшена істота є недієздатною, не може рухатися і може говорити лише нескладно.\n\n— Істота автоматично провалює рятівні кидки Сили та Спритності.\n\n— Кидки атаки проти такої істоти мають перевагу.",
+        "ru": "— Оглушенное существо недееспособно, не может двигаться и может говорить только бессвязно.\n\n— Существо автоматически проваливает спасброски Силы и Ловкости.\n\n— Броски атаки по этому существу совершаются с преимуществом.",
+        "en": "- A stunned creature is incapacitated (see the condition), can't move, and can speak only falteringly.\n\n- The creature automatically fails Strength and Dexterity saving throws.\n\n- Attack rolls against the creature have advantage."
+      }
+    },
+    {
+      "id": "unconscious",
+      "name": {
+        "uk": "Притомлений (непритомність)",
+        "ru": "Бессознательный",
+        "en": "Unconscious"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "— Непритомна істота є недієздатною, не може рухатися або говорити і не усвідомлює оточення.\n\n— Істота випускає все, що тримає в руках, і падає долілиць.\n\n— Істота автоматично провалює рятівні кидки Сили та Спритності.\n\n— Кидки атаки проти такої істоти мають перевагу.\n\n— Будь-яка атака, що влучає в істоту, є критичним ударом, якщо нападник перебуває в межах 5 футів (1,5 м) від неї.",
+        "ru": "— Бессознательное существо недееспособно, не может двигаться и говорить, и не осознает происходящего вокруг.\n\n— Существо выпускает из рук всё, что держало, и падает ничком.\n\n— Существо автоматически проваливает спасброски Силы и Ловкости.\n\n— Броски атаки по этому существу совершаются с преимуществом.\n\n— Любая атака, попавшая по существу, является критическим попаданием, если атакующий находится в пределах 5 футов (1,5 м) от существа.",
+        "en": "- An unconscious creature is incapacitated (see the condition), can't move or speak, and is unaware of its surroundings.\n\n- The creature drops whatever it's holding and falls prone.\n\n- The creature automatically fails Strength and Dexterity saving throws.\n\n- Attack rolls against the creature have advantage.\n\n- Any attack that hits the creature is a critical hit if the attacker is within 5 feet of the creature."
+      }
+    },
+    {
+      "id": "exhaustion",
+      "name": {
+        "uk": "Виснаження",
+        "ru": "Истощение",
+        "en": "Exhaustion"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Деякі особливі здібності та небезпеки довкілля, такі як голодування та довготривалий вплив низьких або високих температур, можуть призвести до особливого стану, що називається виснаженням. Виснаження вимірюється шістьма рівнями. Ефект може дати істоті один або кілька рівнів виснаження, як зазначено в описі ефекту.\n\n1 - Перешкода на перевірки характеристик\n\n2 - Швидкість зменшується вдвічі\n\n3 - Перешкода на кидки атаки та рятівні кидки\n\n4 - Максимум очок життя зменшується вдвічі\n\n5 - Швидкість стає 0\n\n6 - Смерть\n\nЯкщо вже виснажена істота піддається іншому ефекту, що викликає виснаження, її поточний рівень виснаження збільшується на величину, зазначену в описі ефекту.\n\nІстота відчуває ефекти свого поточного рівня виснаження, а також усіх нижчих рівнів. Наприклад, істота з 2-м рівнем виснаження має вдвічі меншу швидкість і перешкоду на перевірки характеристик.\n\nЕфект, що зменшує виснаження, знижує його рівень відповідно до опису ефекту. Усі ефекти виснаження припиняються, якщо рівень виснаження істоти стає менше 1.\n\nЗавершення тривалого відпочинку зменшує рівень виснаження істоти на 1, за умови, що істота також спожила їжу та воду.",
+        "ru": "Некоторые особые способности и опасности окружающей среды, такие как голодание и длительное воздействие низких или высоких температур, могут привести к особому состоянию, называемому истощением. Истощение измеряется шестью уровнями. Эффект может дать существу один или несколько уровней истощения, как указано в описании эффекта.\n\n1 - Помеха при проверках характеристик\n\n2 - Скорость уменьшена вдвое\n\n3 - Помеха при бросках атаки и спасбросках\n\n4 - Максимум хитов уменьшен вдвое\n\n5 - Скорость уменьшена до 0\n\n6 - Смерть\n\nЕсли уже истощенное существо подвергается другому эффекту, вызывающему истощение, его текущий уровень истощения увеличивается на величину, указанную в описании эффекта.\n\nСущество страдает от эффектов своего текущего уровня истощения, а также от всех более низких уровней. Например, у существа со 2-м уровнем истощения скорость уменьшена вдвое и оно совершает проверки характеристик с помехой.\n\nЭффект, уменьшающий истощение, снижает его уровень, как указано в описании эффекта. Все эффекты истощения прекращаются, если уровень истощения существа опускается ниже 1.\n\nЗавершение длинного отдыха уменьшает уровень истощения существа на 1, при условии, что существо также потребило пищу и питье.",
+        "en": "Some special abilities and environmental hazards, such as starvation and the long-term effects of freezing or scorching temperatures, can lead to a special condition called exhaustion. Exhaustion is measured in six levels. An effect can give a creature one or more levels of exhaustion, as specified in the effect's description.\n\n1 - Disadvantage on ability checks\n\n2 - Speed halved\n\n3 - Disadvantage on attack rolls and saving throws\n\n4 - Hit point maximum halved\n\n5 - Speed reduced to 0\n\n6 - Death\n\nIf an already exhausted creature suffers another effect that causes exhaustion, its current level of exhaustion increases by the amount specified in the effect's description.\n\nA creature suffers the effect of its current level of exhaustion as well as all lower levels. For example, a creature suffering level 2 exhaustion has its speed halved and has disadvantage on ability checks.\n\nAn effect that removes exhaustion reduces its level as specified in the effect's description, with all exhaustion effects ending if a creature's exhaustion level is reduced below 1.\n\nFinishing a long rest reduces a creature's exhaustion level by 1, provided that the creature has also ingested some food and drink."
+      }
+    }
+  ]
+}

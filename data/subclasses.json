@@ -1,0 +1,401 @@
+{
+  "schema_version": 1,
+  "data_version": 1,
+  "updated_at": "2026-05-13T08:49:24Z",
+  "generated_from": [
+    "5e-bits/5e-database@5.7.0/2014/en",
+    "open5e/wotc-srd"
+  ],
+  "languages": [
+    "uk",
+    "ru",
+    "en"
+  ],
+  "count": 12,
+  "items": [
+    {
+      "id": "berserker",
+      "name": {
+        "uk": "Берсерк",
+        "ru": "Берсерк",
+        "en": "Berserker"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "subclass",
+        "barbarian"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:17Z",
+      "updated_at": "2026-05-12T07:53:17Z",
+      "parent_class_id": "barbarian",
+      "flavor": {
+        "uk": "Первісний шлях",
+        "ru": "Первобытный путь",
+        "en": "Primal Path"
+      },
+      "description": {
+        "uk": "Для деяких варварів лють — це засіб для досягнення мети, а цією метою є насильство. Шлях Берсерка — це шлях нестримної люті, залитої кров’ю. Коли ви входите в лють берсерка, ви насолоджуєтеся хаосом битви, не зважаючи на власне здоров’я чи самопочуття.",
+        "ru": "Для некоторых варваров ярость — это средство достижения цели, и эта цель — насилие. Путь Берсерка — это путь безудержной ярости, залитый кровью. Когда вы входите в ярость берсерка, вы упиваетесь хаосом битвы, не обращая внимания на собственное здоровье и благополучие.",
+        "en": "For some barbarians, rage is a means to an end--that end being violence. The Path of the Berserker is a path of untrammeled fury, slick with blood. As you enter the berserker's rage, you thrill in the chaos of battle, heedless of your own health or well-being."
+      }
+    },
+    {
+      "id": "lore",
+      "name": {
+        "uk": "Знання",
+        "ru": "Знания",
+        "en": "Lore"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "subclass",
+        "bard"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:17Z",
+      "updated_at": "2026-05-12T07:53:17Z",
+      "parent_class_id": "bard",
+      "flavor": {
+        "uk": "Колегія бардів",
+        "ru": "Бардовская коллегия",
+        "en": "Bard College"
+      },
+      "description": {
+        "uk": "Барди Колегії Знань знають дещо про більшість речей, збираючи крихти знань із найрізноманітніших джерел — від вчених фоліантів до селянських казок. Чи співають вони народні балади в тавернах, чи виконують складні композиції в королівських дворах, ці барди використовують свої таланти, щоб заворожувати слухачів. Коли оплески вщухають, слухачі можуть виявити, що піддають сумніву все, що вважали істинним: від віри в духовенство місцевого храму до вірності королю. Вірність цих бардів належить пошуку краси та істини, а не служінню монарху чи дотриманню догматів божества. Дворянин, який тримає такого барда як герольда чи радника, знає, що бард воліє бути чесним, а не дипломатичним. Члени колегії збираються в бібліотеках, а іноді й у справжніх коледжах, з навчальними класами та гуртожитками, щоб ділитися своїми знаннями один з одним. Вони також зустрічаються на фестивалях або державних заходах, де можуть викривати корупцію, розплутувати брехню та висміювати самовпевнених представників влади.",
+        "ru": "Барды Коллегии Знаний знают понемногу обо всем, собирая крупицы знаний из самых разных источников: от ученых фолиантов до крестьянских сказок. Поют ли они народные баллады в тавернах или исполняют сложные композиции в королевских дворах, эти барды используют свои дары, чтобы заворожить аудиторию. Когда аплодисменты стихают, слушатели могут обнаружить, что ставят под сомнение все, что считали истинным: от веры в духовенство местного храма до верности королю. Верность этих бардов заключается в поиске красоты и истины, а не в преданности монарху или следовании догматам божества. Дворянин, держащий такого барда в качестве герольда или советника, знает, что бард скорее будет честным, чем дипломатичным. Члены коллегии собираются в библиотеках, а иногда и в настоящих колледжах, с учебными классами и общежитиями, чтобы делиться своими знаниями друг с другом. Они также встречаются на фестивалях или государственных мероприятиях, где могут разоблачать коррупцию, распутывать ложь и высмеивать самодовольных представителей власти.",
+        "en": "Bards of the College of Lore know something about most things, collecting bits of knowledge from sources as diverse as scholarly tomes and peasant tales. Whether singing folk ballads in taverns or elaborate compositions in royal courts, these bards use their gifts to hold audiences spellbound. When the applause dies down, the audience members might find themselves questioning everything they held to be true, from their faith in the priesthood of the local temple to their loyalty to the king. The loyalty of these bards lies in the pursuit of beauty and truth, not in fealty to a monarch or following the tenets of a deity. A noble who keeps such a bard as a herald or advisor knows that the bard would rather be honest than politic. The college's members gather in libraries and sometimes in actual colleges, complete with classrooms and dormitories, to share their lore with one another. They also meet at festivals or affairs of state, where they can expose corruption, unravel lies, and poke fun at self-important figures of authority."
+      }
+    },
+    {
+      "id": "life",
+      "name": {
+        "uk": "Життя",
+        "ru": "Жизнь",
+        "en": "Life"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "subclass",
+        "cleric"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:17Z",
+      "updated_at": "2026-05-12T07:53:17Z",
+      "parent_class_id": "cleric",
+      "flavor": {
+        "uk": "Божественний домен",
+        "ru": "Божественный домен",
+        "en": "Divine Domain"
+      },
+      "description": {
+        "uk": "Домен Життя зосереджений на живій позитивній енергії — одній з фундаментальних сил всесвіту, яка підтримує все живе. Боги життя сприяють життєвій силі та здоров’ю, зцілюючи хворих і поранених, піклуючись про тих, хто цього потребує, і проганяючи сили смерті та нежиті. Майже будь-яке незле божество може претендувати на вплив над цим доменом, зокрема сільськогосподарські божества, боги сонця, боги зцілення чи витривалості, а також боги дому та громади.",
+        "ru": "Домен Жизни сосредоточен на живой положительной энергии — одной из фундаментальных сил вселенной, которая поддерживает всю жизнь. Боги жизни способствуют жизненной силе и здоровью, исцеляя больных и раненых, заботясь о нуждающихся и изгоняя силы смерти и нежити. Почти любое незлое божество может претендовать на влияние в этом домене, особенно сельскохозяйственные божества, боги солнца, боги исцеления или стойкости, а также боги дома и общины.",
+        "en": "The Life domain focuses on the vibrant positive energy--one of the fundamental forces of the universe--that sustains all life. The gods of life promote vitality and health through healing the sick and wounded, caring for those in need, and driving away the forces of death and undeath. Almost any non-evil deity can claim influence over this domain, particularly agricultural deities, sun gods, gods of healing or endurance, and gods of home and community."
+      }
+    },
+    {
+      "id": "land",
+      "name": {
+        "uk": "Земля",
+        "ru": "Земля",
+        "en": "Land"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "subclass",
+        "druid"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:17Z",
+      "updated_at": "2026-05-12T07:53:17Z",
+      "parent_class_id": "druid",
+      "flavor": {
+        "uk": "Коло друїдів",
+        "ru": "Друидический круг",
+        "en": "Druid Circle"
+      },
+      "description": {
+        "uk": "Коло Землі складається з містиків і мудреців, які оберігають стародавні знання та обряди через розгалужену усну традицію. Ці друїди зустрічаються в священних колах дерев або стоячих каменів, щоб шепотіти первісні таємниці друїдською мовою. Наймудріші члени кола головують як головні жерці громад, що дотримуються Старої Віри, і служать радниками правителів цих народів. Як член цього кола, ваша магія перебуває під впливом землі, де ви були посвячені в таємничі обряди кола.",
+        "ru": "Круг Земли состоит из мистиков и мудрецов, которые оберегают древние знания и обряды посредством обширной устной традиции. Эти друиды встречаются в священных кругах деревьев или стоячих камней, чтобы шептать первобытные тайны на друидике. Мудрейшие члены круга председательствуют в качестве главных жрецов общин, придерживающихся Старой Веры, и служат советниками правителей этих народов. Как участник этого круга, ваша магия находится под влиянием земли, на которой вы были посвящены в таинственные обряды круга.",
+        "en": "The Circle of the Land is made up of mystics and sages who safeguard ancient knowledge and rites through a vast oral tradition. These druids meet within sacred circles of trees or standing stones to whisper primal secrets in Druidic. The circle's wisest members preside as the chief priests of communities that hold to the Old Faith and serve as advisors to the rulers of those folk. As a member of this circle, your magic is influenced by the land where you were initiated into the circle's mysterious rites."
+      }
+    },
+    {
+      "id": "champion",
+      "name": {
+        "uk": "Чемпіон",
+        "ru": "Чемпион",
+        "en": "Champion"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "subclass",
+        "fighter"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:17Z",
+      "updated_at": "2026-05-12T07:53:17Z",
+      "parent_class_id": "fighter",
+      "flavor": {
+        "uk": "Бойовий архетип",
+        "ru": "Воинский архетип",
+        "en": "Martial Archetype"
+      },
+      "description": {
+        "uk": "Архетиповий Чемпіон зосереджується на розвитку сирої фізичної сили, відточеної до смертельної досконалості. Ті, хто обирає цей архетип, поєднують суворі тренування з фізичною досконалістю, щоб завдавати нищівних ударів.",
+        "ru": "Архетипичный Чемпион сосредотачивается на развитии необузданной физической силы, отточенной до смертоносного совершенства. Те, кто следует этому архетипу, сочетают строгие тренировки с физическим превосходством, чтобы наносить сокрушительные удары.",
+        "en": "The archetypal Champion focuses on the development of raw physical power honed to deadly perfection. Those who model themselves on this archetype combine rigorous training with physical excellence to deal devastating blows."
+      }
+    },
+    {
+      "id": "open-hand",
+      "name": {
+        "uk": "Відкрита долоня",
+        "ru": "Открытая ладонь",
+        "en": "Open Hand"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "subclass",
+        "monk"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:17Z",
+      "updated_at": "2026-05-12T07:53:17Z",
+      "parent_class_id": "monk",
+      "flavor": {
+        "uk": "Монастирська традиція",
+        "ru": "Монастырская традиция",
+        "en": "Monastic Tradition"
+      },
+      "description": {
+        "uk": "Ченці Шляху Відкритої Долоні є неперевершеними майстрами бойових мистецтв, як зі зброєю, так і без неї. Вони вивчають техніки, що дозволяють штовхати та збивати з ніг супротивників, маніпулювати кі для зцілення пошкоджень свого тіла та практикують просунуту медитацію, яка може захистити їх від шкоди.",
+        "ru": "Монахи Пути Открытой Ладони — непревзойденные мастера боевых искусств, как с оружием, так и без него. Они изучают техники, позволяющие толкать и сбивать с ног противников, манипулировать ци для исцеления повреждений своего тела и практикуют продвинутую медитацию, которая может защитить их от вреда.",
+        "en": "Monks of the Way of the Open Hand are the ultimate masters of martial arts combat, whether armed or unarmed. They learn techniques to push and trip their opponents, manipulate ki to heal damage to their bodies, and practice advanced meditation that can protect them from harm."
+      }
+    },
+    {
+      "id": "devotion",
+      "name": {
+        "uk": "Відданість",
+        "ru": "Преданность",
+        "en": "Devotion"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "subclass",
+        "paladin"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:17Z",
+      "updated_at": "2026-05-12T07:53:17Z",
+      "parent_class_id": "paladin",
+      "flavor": {
+        "uk": "Священна клятва",
+        "ru": "Священная клятва",
+        "en": "Sacred Oath"
+      },
+      "description": {
+        "uk": "Клятва Відданості зобов’язує паладина дотримуватися найвищих ідеалів справедливості, чесноти та порядку. Цих паладинів, яких іноді називають кавалерами, білими лицарями або святими воїнами, вважають ідеалом лицаря в сяючих обладунках, який діє з честю в гонитві за справедливістю та вищим благом. Вони висувають до себе найвищі вимоги до поведінки, а дехто, на краще чи на гірше, вимагає того самого від решти світу. Багато хто з тих, хто складає цю клятву, віддані богам закону та добра і використовують догмати своїх богів як мірило своєї відданості. Вони вважають ангелів — досконалих слуг добра — своїми ідеалами та додають зображення ангельських крил на свої шоломи чи герби.",
+        "ru": "Клятва Преданности обязывает паладина придерживаться высочайших идеалов справедливости, добродетели и порядка. Этих паладинов, которых иногда называют кавалерами, белыми рыцарями или святыми воинами, считают идеалом рыцаря в сияющих доспехах, действующего с честью в погоне за справедливостью и высшим благом. Они предъявляют к себе самые высокие требования, а некоторые, к лучшему или к худшему, требуют того же от остального мира. Многие из тех, кто приносит эту клятву, преданы богам закона и добра и используют догматы своих богов как мерило своей преданности. Они считают ангелов — совершенных слуг добра — своими идеалами и включают изображения ангельских крыльев в свои шлемы или гербы.",
+        "en": "The Oath of Devotion binds a paladin to the loftiest ideals of justice, virtue, and order. Sometimes called cavaliers, white knights, or holy warriors, these paladins meet the ideal of the knight in shining armor, acting with honor in pursuit of justice and the greater good. They hold themselves to the highest standards of conduct, and some, for better or worse, hold the rest of the world to the same standards. Many who swear this oath are devoted to gods of law and good and use their gods' tenets as the measure of their devotion. They hold angels--the perfect servants of good--as their ideals, and incorporate images of angelic wings into their helmets or coats of arms."
+      }
+    },
+    {
+      "id": "hunter",
+      "name": {
+        "uk": "Мисливець",
+        "ru": "Охотник",
+        "en": "Hunter"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "subclass",
+        "ranger"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:17Z",
+      "updated_at": "2026-05-12T07:53:17Z",
+      "parent_class_id": "ranger",
+      "flavor": {
+        "uk": "Архетип слідопита",
+        "ru": "Архетип следопыта",
+        "en": "Ranger Archetype"
+      },
+      "description": {
+        "uk": "Наслідування архетипу Мисливця означає прийняття своєї ролі як оплоту між цивілізацією та жахами дикої природи. Йдучи шляхом Мисливця, ви вивчаєте спеціалізовані техніки боротьби із загрозами, з якими стикаєтеся: від лютих огрів і орд орків до величезних велетнів і жахливих драконів.",
+        "ru": "Следование архетипу Охотника означает принятие своей роли как оплота между цивилизацией и ужасами дикой природы. Идя по пути Охотника, вы изучаете специализированные техники борьбы с угрозами, с которыми сталкиваетесь: от неистовствующих огров и орд орков до огромных великанов и ужасающих драконов.",
+        "en": "Emulating the Hunter archetype means accepting your place as a bulwark between civilization and the terrors of the wilderness. As you walk the Hunter's path, you learn specialized techniques for fighting the threats you face, from rampaging ogres and hordes of orcs to towering giants and terrifying dragons."
+      }
+    },
+    {
+      "id": "thief",
+      "name": {
+        "uk": "Злодій",
+        "ru": "Вор",
+        "en": "Thief"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "subclass",
+        "rogue"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:17Z",
+      "updated_at": "2026-05-12T07:53:17Z",
+      "parent_class_id": "rogue",
+      "flavor": {
+        "uk": "Архетип розбійника",
+        "ru": "Архетип плута",
+        "en": "Roguish Archetype"
+      },
+      "description": {
+        "uk": "Ви відточуєте свої навички в злодійському мистецтві. Зломщики, бандити, кишенькові злодії та інші злочинці зазвичай дотримуються цього архетипу, але так само роблять і розбійники, які воліють вважати себе професійними шукачами скарбів, дослідниками та слідчими. Окрім покращення вашої спритності та скритності, ви вивчаєте навички, корисні для дослідження стародавніх руїн, читання незнайомих мов та використання магічних предметів, якими ви зазвичай не могли б скористатися.",
+        "ru": "Вы оттачиваете свои навыки в воровском искусстве. Взломщики, бандиты, карманники и другие преступники обычно следуют этому архетипу, но так же поступают и плуты, предпочитающие считать себя профессиональными искателями сокровищ, исследователями и следователями. Помимо улучшения вашей ловкости и скрытности, вы изучаете навыки, полезные для исследования древних руин, чтения незнакомых языков и использования магических предметов, которыми вы обычно не могли бы пользоваться.",
+        "en": "You hone your skills in the larcenous arts. Burglars, bandits, cutpurses, and other criminals typically follow this archetype, but so do rogues who prefer to think of themselves as professional treasure seekers, explorers, delvers, and investigators. In addition to improving your agility and stealth, you learn skills useful for delving into ancient ruins, reading unfamiliar languages, and using magic items you normally couldn't employ."
+      }
+    },
+    {
+      "id": "draconic",
+      "name": {
+        "uk": "Драконівський",
+        "ru": "Драконий",
+        "en": "Draconic"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "subclass",
+        "sorcerer"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:17Z",
+      "updated_at": "2026-05-12T07:53:17Z",
+      "parent_class_id": "sorcerer",
+      "flavor": {
+        "uk": "Джерело чарів",
+        "ru": "Источник чар",
+        "en": "Sorcerous Origin"
+      },
+      "description": {
+        "uk": "Ваша вроджена магія походить від драконячої магії, яка змішалася з вашою кров’ю або кров’ю ваших предків. Найчастіше чарівники з таким походженням простежують свій родовід до могутнього чарівника давнини, який уклав угоду з драконом або навіть міг мати батька-дракона. Деякі з цих ліній добре відомі у світі, але більшість залишаються в тіні. Будь-який чарівник може стати першим у новій лінії крові в результаті пакту або якихось інших виняткових обставин.",
+        "ru": "Ваша врожденная магия происходит от драконьей магии, которая смешалась с вашей кровью или кровью ваших предков. Чаще всего чародеи с таким происхождением прослеживают свою родословную до могущественного чародея древности, который заключил сделку с драконом или даже мог иметь родителя-дракона. Некоторые из этих линий хорошо известны в мире, но большинство остаются в тени. Любой чародей может стать первый в новой линии крови в результате пакта или каких-либо других исключительных обстоятельств.",
+        "en": "Your innate magic comes from draconic magic that was mingled with your blood or that of your ancestors. Most often, sorcerers with this origin trace their descent back to a mighty sorcerer of ancient times who made a bargain with a dragon or who might even have claimed a dragon parent. Some of these bloodlines are well established in the world, but most are obscure. Any given sorcerer could be the first of a new bloodline, as a result of a pact or some other exceptional circumstance."
+      }
+    },
+    {
+      "id": "fiend",
+      "name": {
+        "uk": "Бестія",
+        "ru": "Исчадие",
+        "en": "Fiend"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "subclass",
+        "warlock"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:17Z",
+      "updated_at": "2026-05-12T07:53:17Z",
+      "parent_class_id": "warlock",
+      "flavor": {
+        "uk": "Потойбічний покровитель",
+        "ru": "Потусторонний покровитель",
+        "en": "Otherworldly Patron"
+      },
+      "description": {
+        "uk": "Ви уклали пакт із бестією з нижчих планів існування, істотою, чиї цілі є злими, навіть якщо ви боретеся проти них. Такі істоти прагнуть розбещення або знищення всього сущого, включаючи, зрештою, і вас. Бестії, достатньо могутні для укладення пакту, включають лордів демонів, таких як Демогоргон, Оркут, Фраз-Урб-лу та Бафомет; архідияволів, таких як Асмодей, Діспатер, Мефістофель і Беліал; надзвичайно могутніх пекельних бестій і балорів; а також ультролотів та інших лордів юголотов.",
+        "ru": "Вы заключили пакт с исчадием из нижних планов существования, существом, чьи цели злы, даже если вы боретесь против них. Такие существа жаждут развращения или уничтожения всего сущего, включая, в конечном счете, и вас. К исчадиям, достаточно могущественным для заключения пакта, относятся лорды демонов, такие как Демогоргон, Оркус, Фраз-Урб-лу и Бафомет; архидьяволы, такие как Асмодей, Диспатер, Мефистофель и Белиал; необычайно могущественные ледяные дьяволы и балоры; а также ультролоты и другие лорды юголотов.",
+        "en": "You have made a pact with a fiend from the lower planes of existence, a being whose aims are evil, even if you strive against those aims. Such beings desire the corruption or destruction of all things, ultimately including you. Fiends powerful enough to forge a pact include demon lords such as Demogorgon, Orcus, Fraz'Urb-luu, and Baphomet; archdevils such as Asmodeus, Dispater, Mephistopheles, and Belial; pit fiends and balors that are especially mighty; and ultroloths and other lords of the yugoloths."
+      }
+    },
+    {
+      "id": "evocation",
+      "name": {
+        "uk": "Виклик",
+        "ru": "Воплощение",
+        "en": "Evocation"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "subclass",
+        "wizard"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:17Z",
+      "updated_at": "2026-05-12T07:53:17Z",
+      "parent_class_id": "wizard",
+      "flavor": {
+        "uk": "Арканна традиція",
+        "ru": "Арканная традиция",
+        "en": "Arcane Tradition"
+      },
+      "description": {
+        "uk": "Ви зосереджуєте своє навчання на магії, яка створює потужні стихійні ефекти, такі як лютий холод, пекуче полум’я, розкотистий грім, тріскуча блискавка та їдка кислота. Деякі заклинателі знаходять роботу у військах, служачи артилерією для обстрілу ворожих армій здалеку. Інші використовують свою вражаючу силу для захисту слабких, тоді як дехто шукає власної вигоди як бандити, шукачі пригод або майбутні тирани.",
+        "ru": "Вы сосредотачиваете свое обучение на магии, которая создает мощные стихийные эффекты, такие как лютый холод, обжигающее пламя, раскатистый гром, трескучая молния и едкая кислота. Некоторые заклинатели находят работу в войсках, служа артиллерией для обстрела вражеских армий издалека. Другие используют свою впечатляющую мощь для защиты слабых, в то время как некоторые ищут собственной выгоды в качестве бандитов, искателей приключений или начинающих тиранов.",
+        "en": "You focus your study on magic that creates powerful elemental effects such as bitter cold, searing flame, rolling thunder, crackling lightning, and burning acid. Some evokers find employment in military forces, serving as artillery to blast enemy armies from afar. Others use their spectacular power to protect the weak, while some seek their own gain as bandits, adventurers, or aspiring tyrants."
+      }
+    }
+  ]
+}

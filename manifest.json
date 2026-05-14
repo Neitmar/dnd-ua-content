@@ -1,0 +1,148 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2026-05-14T11:46:04.922395+00:00",
+  "categories": {
+    "abilities": {
+      "count": 6,
+      "size_kb": 14.0,
+      "updated_at": "2026-05-13T06:54:58.983702+00:00"
+    },
+    "alignments": {
+      "count": 9,
+      "size_kb": 12.3,
+      "updated_at": "2026-05-13T06:54:58.989627+00:00"
+    },
+    "armor": {
+      "count": 18,
+      "size_kb": 14.4,
+      "updated_at": "2026-05-13T07:34:38.135043+00:00"
+    },
+    "backgrounds": {
+      "count": 42,
+      "size_kb": 696.8,
+      "updated_at": "2026-05-14T07:11:55.474256+00:00"
+    },
+    "class_features": {
+      "count": 407,
+      "size_kb": 895.5,
+      "updated_at": "2026-05-13T06:51:52.142556+00:00"
+    },
+    "class_levels": {
+      "count": 290,
+      "size_kb": 154.9,
+      "updated_at": "2026-05-12T08:31:08.382353+00:00"
+    },
+    "classes": {
+      "count": 12,
+      "size_kb": 415.4,
+      "updated_at": "2026-05-13T08:55:47.944648+00:00"
+    },
+    "conditions": {
+      "count": 15,
+      "size_kb": 30.3,
+      "updated_at": "2026-05-13T08:15:37.203892+00:00"
+    },
+    "damage_types": {
+      "count": 13,
+      "size_kb": 12.7,
+      "updated_at": "2026-05-13T07:34:38.118496+00:00"
+    },
+    "equipment": {
+      "count": 187,
+      "size_kb": 279.3,
+      "updated_at": "2026-05-13T20:17:59.561347+00:00"
+    },
+    "feats": {
+      "count": 74,
+      "size_kb": 115.8,
+      "updated_at": "2026-05-13T08:55:47.953646+00:00"
+    },
+    "languages": {
+      "count": 16,
+      "size_kb": 13.1,
+      "updated_at": "2026-05-13T08:15:37.212889+00:00"
+    },
+    "magic_items": {
+      "count": 362,
+      "size_kb": 1454.0,
+      "updated_at": "2026-05-13T15:56:59.664864+00:00"
+    },
+    "magic_schools": {
+      "count": 8,
+      "size_kb": 13.2,
+      "updated_at": "2026-05-13T08:15:37.222889+00:00"
+    },
+    "monsters": {
+      "count": 334,
+      "size_kb": 2593.7,
+      "updated_at": "2026-05-14T08:30:03.852528+00:00"
+    },
+    "monsters_extended/cc": {
+      "count": 356,
+      "size_kb": 1131.8,
+      "updated_at": "2026-05-14T10:33:55.609179+00:00"
+    },
+    "monsters_extended/menagerie": {
+      "count": 586,
+      "size_kb": 1693.7,
+      "updated_at": "2026-05-14T10:33:55.802223+00:00"
+    },
+    "monsters_extended/tob-2023": {
+      "count": 408,
+      "size_kb": 1350.9,
+      "updated_at": "2026-05-14T10:33:55.832053+00:00"
+    },
+    "monsters_extended/tob": {
+      "count": 391,
+      "size_kb": 3654.9,
+      "updated_at": "2026-05-14T10:33:56.058339+00:00"
+    },
+    "monsters_extended/tob2": {
+      "count": 383,
+      "size_kb": 3014.7,
+      "updated_at": "2026-05-14T10:33:56.103372+00:00"
+    },
+    "monsters_extended/tob3": {
+      "count": 397,
+      "size_kb": 1167.1,
+      "updated_at": "2026-05-14T10:33:56.237204+00:00"
+    },
+    "races": {
+      "count": 9,
+      "size_kb": 89.5,
+      "updated_at": "2026-05-13T16:07:07.193051+00:00"
+    },
+    "skills": {
+      "count": 18,
+      "size_kb": 33.3,
+      "updated_at": "2026-05-13T07:24:27.259602+00:00"
+    },
+    "spells": {
+      "count": 319,
+      "size_kb": 1759.6,
+      "updated_at": "2026-05-13T20:17:59.631600+00:00"
+    },
+    "subclasses": {
+      "count": 12,
+      "size_kb": 34.6,
+      "updated_at": "2026-05-13T08:49:24.936994+00:00"
+    },
+    "subraces": {
+      "count": 4,
+      "size_kb": 18.7,
+      "updated_at": "2026-05-13T08:49:24.915616+00:00"
+    },
+    "weapon_properties": {
+      "count": 11,
+      "size_kb": 15.9,
+      "updated_at": "2026-05-13T07:34:38.150416+00:00"
+    },
+    "weapons": {
+      "count": 37,
+      "size_kb": 42.1,
+      "updated_at": "2026-05-13T07:34:38.150416+00:00"
+    }
+  },
+  "total_items": 4724,
+  "total_size_kb": 20722.2
+}

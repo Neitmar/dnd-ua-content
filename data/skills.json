@@ -1,0 +1,430 @@
+{
+  "schema_version": 1,
+  "data_version": 1,
+  "updated_at": "2026-05-13T07:24:27Z",
+  "generated_from": [
+    "5e-bits/5e-database@5.7.0/2014/en"
+  ],
+  "languages": [
+    "uk",
+    "ru",
+    "en"
+  ],
+  "count": 18,
+  "items": [
+    {
+      "id": "acrobatics",
+      "name": {
+        "uk": "Акробатика",
+        "ru": "Акробатика",
+        "en": "Acrobatics"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Перевірка Спритності (Акробатика) охоплює ваші спроби втриматися на ногах у складній ситуації, наприклад, коли ви намагаєтеся пробігти по льоду, балансуєте на канаті або намагаєтеся встояти на палубі корабля під час хитавиці. Майстер може також вимагати перевірку Спритності (Акробатика), щоб побачити, чи можете ви виконувати акробатичні трюки, включаючи стрибки у воду, перекати, сальто та кульбіти.",
+        "ru": "Проверка Ловкости (Акробатика) охватывает ваши попытки удержаться на ногах в сложной ситуации, например, когда вы пытаетесь пробежать по льду, балансируете на канате или пытаетесь устоять на палубе корабля во время качки. Мастер может также потребовать проверку Ловкости (Акробатика), чтобы увидеть, можете ли вы выполнять акробатические трюки, включая прыжки, перекаты, сальто и кувырки.",
+        "en": "Your Dexterity (Acrobatics) check covers your attempt to stay on your feet in a tricky situation, such as when you're trying to run across a sheet of ice, balance on a tightrope, or stay upright on a rocking ship's deck. The GM might also call for a Dexterity (Acrobatics) check to see if you can perform acrobatic stunts, including dives, rolls, somersaults, and flips."
+      },
+      "ability": "dex"
+    },
+    {
+      "id": "animal-handling",
+      "name": {
+        "uk": "Поводження з тваринами",
+        "ru": "Обращение с животными",
+        "en": "Animal Handling"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Коли виникає питання, чи можете ви заспокоїти одомашнену тварину, не дати верховій тварині злякатися або інтуїтивно зрозуміти наміри тварини, Майстер може вимагати перевірку Мудрості (Поводження з тваринами). Ви також робите перевірку Мудрості (Поводження з тваринами), щоб керувати своєю твариною, коли намагаєтеся виконати ризикований маневр.",
+        "ru": "Когда возникает вопрос, можете ли вы успокоить домашнее животное, не дать верховому животному испугаться или интуитивно понять намерения животного, Мастер может потребовать проверку Мудрости (Обращение с животными). Вы также делаете проверку Мудрости (Обращение с животными), чтобы управлять своим скакуном, когда пытаетесь выполнить рискованный маневр.",
+        "en": "When there is any question whether you can calm down a domesticated animal, keep a mount from getting spooked, or intuit an animal's intentions, the GM might call for a Wisdom (Animal Handling) check. You also make a Wisdom (Animal Handling) check to control your mount when you attempt a risky maneuver."
+      },
+      "ability": "wis"
+    },
+    {
+      "id": "arcana",
+      "name": {
+        "uk": "Магія (Аркана)",
+        "ru": "Магия",
+        "en": "Arcana"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Перевірка Інтелекту (Магія) вимірює вашу здатність згадувати відомості про заклинання, магічні предмети, елдричні символи, магічні традиції, плани існування та мешканців цих планів.",
+        "ru": "Проверка Интеллекта (Магия) измеряет вашу способность вспоминать сведения о заклинаниях, магических предметах, потусторонних символах, магических традициях, планах существования и обитателях этих планов.",
+        "en": "Your Intelligence (Arcana) check measures your ability to recall lore about spells, magic items, eldritch symbols, magical traditions, the planes of existence, and the inhabitants of those planes."
+      },
+      "ability": "int"
+    },
+    {
+      "id": "athletics",
+      "name": {
+        "uk": "Атлетика",
+        "ru": "Атлетика",
+        "en": "Athletics"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Перевірка Сили (Атлетика) охоплює складні ситуації, з якими ви стикаєтеся під час скелелазіння, стрибків або плавання.",
+        "ru": "Проверка Силы (Атлетика) охватывает сложные ситуации, с которыми вы сталкиваетесь во время скалолазания, прыжков или плавания.",
+        "en": "Your Strength (Athletics) check covers difficult situations you encounter while climbing, jumping, or swimming."
+      },
+      "ability": "str"
+    },
+    {
+      "id": "deception",
+      "name": {
+        "uk": "Обман",
+        "ru": "Обман",
+        "en": "Deception"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Перевірка Харизми (Обман) визначає, чи можете ви переконливо приховати правду, вербально або своїми діями. Цей обман може охоплювати все: від введення інших в оману через неоднозначність до відвертої брехні. Типові ситуації включають спроби заговорити зуби охоронцеві, обдурити торговця, заробити гроші в азартних іграх, видати себе за когось іншого за допомогою маскування, приспати чиюсь підозру фальшивими запевненнями або зберігати незворушне обличчя під час відвертої брехні.",
+        "ru": "Проверка Харизмы (Обман) определяет, можете ли вы убедительно скрыть правду, вербально или своими действиями. Этот обман может охватывать всё: от введения других в заблуждение через двусмысленность до откровенной лжи. Типичные ситуации включают попытки заговорить зубы охраннику, обмануть торговца, заработать деньги в азартных играх, выдать себя за кого-то другого с помощью маскировки, усыпить чьи-то подозрения ложными заверениями или сохранять невозмутимое лицо при откровенной лжи.",
+        "en": "Your Charisma (Deception) check determines whether you can convincingly hide the truth, either verbally or through your actions. This deception can encompass everything from misleading others through ambiguity to telling outright lies. Typical situations include trying to fast- talk a guard, con a merchant, earn money through gambling, pass yourself off in a disguise, dull someone's suspicions with false assurances, or maintain a straight face while telling a blatant lie."
+      },
+      "ability": "cha"
+    },
+    {
+      "id": "history",
+      "name": {
+        "uk": "Історія",
+        "ru": "История",
+        "en": "History"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Перевірка Інтелекту (Історія) вимірює вашу здатність згадувати відомості про історичні події, легендарних людей, стародавні королівства, минулі суперечки, нещодавні війни та втрачені цивілізації.",
+        "ru": "Проверка Интеллекта (История) измеряет вашу способность вспоминать сведения об исторических событиях, легендарных людях, древних королевствах, прошлых спорах, недавних войнах и затерянных цивилизациях.",
+        "en": "Your Intelligence (History) check measures your ability to recall lore about historical events, legendary people, ancient kingdoms, past disputes, recent wars, and lost civilizations."
+      },
+      "ability": "int"
+    },
+    {
+      "id": "insight",
+      "name": {
+        "uk": "Проникливість",
+        "ru": "Проницательность",
+        "en": "Insight"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Перевірка Мудрості (Проникливість) визначає, чи можете ви з'ясувати справжні наміри істоти, наприклад, коли виявляєте брехню або передбачаєте чийсь наступний крок. Це включає в себе збір підказок з мови тіла, звичок мовлення та змін у поведінці.",
+        "ru": "Проверка Мудрости (Проницательность) определяет, можете ли вы выяснить истинные намерения существа, например, при выявлении лжи или предсказании чьего-то следующего шага. Это включает в себя сбор подсказок из языка тела, манеры речи и изменений в поведении.",
+        "en": "Your Wisdom (Insight) check decides whether you can determine the true intentions of a creature, such as when searching out a lie or predicting someone's next move. Doing so involves gleaning clues from body language, speech habits, and changes in mannerisms."
+      },
+      "ability": "wis"
+    },
+    {
+      "id": "intimidation",
+      "name": {
+        "uk": "Залякування",
+        "ru": "Запугивание",
+        "en": "Intimidation"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Коли ви намагаєтеся вплинути на когось за допомогою явних погроз, ворожих дій і фізичного насильства, Майстер може попросити вас зробити перевірку Харизми (Залякування). Приклади включають спроби випитати інформацію у в'язня, переконання вуличних бандитів відступити від конфронтації або використання уламка розбитої пляшки, щоб переконати глузливого візира переглянути рішення.",
+        "ru": "Когда вы пытаетесь повлиять на кого-то с помощью явных угроз, враждебных действий и физического насилия, Мастер может попросить вас сделать проверку Харизмы (Запугивание). Примеры включают попытки выпытать информацию у заключенного, убеждение уличных бандитов отступить от конфронтации или использование горлышка разбитой бутылки, чтобы заставить насмешливого визиря пересмотреть решение.",
+        "en": "When you attempt to influence someone through overt threats, hostile actions, and physical violence, the GM might ask you to make a Charisma (Intimidation) check. Examples include trying to pry information out of a prisoner, convincing street thugs to back down from a confrontation, or using the edge of a broken bottle to convince a sneering vizier to reconsider a decision."
+      },
+      "ability": "cha"
+    },
+    {
+      "id": "investigation",
+      "name": {
+        "uk": "Розслідування",
+        "ru": "Анализ",
+        "en": "Investigation"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Коли ви шукаєте докази та робите висновки на їх основі, ви робите перевірку Інтелекту (Розслідування). Ви можете вирахувати місцезнаходження прихованого об'єкта, визначити за виглядом рани, якою зброєю вона була завдана, або знайти найслабше місце в тунелі, що може призвести до його обвалу. Вивчення стародавніх сувоїв у пошуках прихованого фрагмента знань також може потребувати перевірки Інтелекту (Розслідування).",
+        "ru": "Когда вы ищете улики и делаете выводы на их основе, вы делаете проверку Интеллекта (Анализ). Вы можете вычислить местоположение скрытого объекта, определить по виду раны, каким оружием она была нанесена, или найти самое слабое место в туннеле, которое может привести к его обрушению. Изучение древних свитков в поисках скрытого фрагмента знаний также может потребовать проверки Интеллекта (Анализ).",
+        "en": "When you look around for clues and make deductions based on those clues, you make an Intelligence (Investigation) check. You might deduce the location of a hidden object, discern from the appearance of a wound what kind of weapon dealt it, or determine the weakest point in a tunnel that could cause it to collapse. Poring through ancient scrolls in search of a hidden fragment of knowledge might also call for an Intelligence (Investigation) check."
+      },
+      "ability": "int"
+    },
+    {
+      "id": "medicine",
+      "name": {
+        "uk": "Медицина",
+        "ru": "Медицина",
+        "en": "Medicine"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Перевірка Мудрості (Медицина) дозволяє вам спробувати стабілізувати вмираючого супутника або діагностувати хворобу.",
+        "ru": "Проверка Мудрости (Медицина) позволяет вам попытаться стабилизировать умирающего спутника или диагностировать болезнь.",
+        "en": "A Wisdom (Medicine) check lets you try to stabilize a dying companion or diagnose an illness."
+      },
+      "ability": "wis"
+    },
+    {
+      "id": "nature",
+      "name": {
+        "uk": "Природа",
+        "ru": "Природа",
+        "en": "Nature"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Перевірка Інтелекту (Природа) вимірює вашу здатність згадувати відомості про місцевість, рослин і тварин, погоду та природні цикли.",
+        "ru": "Проверка Интеллекта (Природа) измеряет вашу способность вспоминать сведения о местности, растениях и животных, погоде и природных циклах.",
+        "en": "Your Intelligence (Nature) check measures your ability to recall lore about terrain, plants and animals, the weather, and natural cycles."
+      },
+      "ability": "int"
+    },
+    {
+      "id": "perception",
+      "name": {
+        "uk": "Сприйняття",
+        "ru": "Внимательность",
+        "en": "Perception"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Перевірка Мудрості (Сприйняття) дозволяє вам помітити, почути або іншим чином виявити присутність чогось. Вона вимірює вашу загальну обізнаність про оточення та гостроту ваших почуттів. Наприклад, ви можете спробувати почути розмову за зачиненими дверима, підслухати під відкритим вікном або почути монстрів, що таємно пересуваються в лісі. Або ви можете спробувати помітити речі, які приховані або які легко пропустити, будь то орки, що лежать у засідці на дорозі, бандити, що ховаються в тіні алеї, або світло свічки під зачиненими таємними дверима.",
+        "ru": "Проверка Мудрости (Внимательность) позволяет вам заметить, услышать или иным образом обнаружить присутствие чего-либо. Она измеряет вашу общую осведомленность об окружении и остроту ваших чувств. Например, вы можете попытаться услышать разговор за закрытой дверью, подслушать под открытым окном или услышать монстров, скрытно передвигающихся в лесу. Или вы можете попытаться заметить вещи, которые скрыты или которые легко пропустить, будь то орки, лежащие в засаде на дороге, бандиты, прячущиеся в тени аллеи, или свет свечи под закрытой потайной дверью.",
+        "en": "Your Wisdom (Perception) check lets you spot, hear, or otherwise detect the presence of something. It measures your general awareness of your surroundings and the keenness of your senses. For example, you might try to hear a conversation through a closed door, eavesdrop under an open window, or hear monsters moving stealthily in the forest. Or you might try to spot things that are obscured or easy to miss, whether they are orcs lying in ambush on a road, thugs hiding in the shadows of an alley, or candlelight under a closed secret door."
+      },
+      "ability": "wis"
+    },
+    {
+      "id": "performance",
+      "name": {
+        "uk": "Виступ",
+        "ru": "Выступление",
+        "en": "Performance"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Перевірка Харизми (Виступ) визначає, наскільки добре ви можете порадувати аудиторію музикою, танцями, акторською грою, розповідями або іншими видами розваг.",
+        "ru": "Проверка Харизмы (Выступление) определяет, насколько хорошо вы можете порадовать аудиторию музыкой, танцами, актерской игрой, рассказами или другими видами развлечений.",
+        "en": "Your Charisma (Performance) check determines how well you can delight an audience with music, dance, acting, storytelling, or some other form of entertainment."
+      },
+      "ability": "cha"
+    },
+    {
+      "id": "persuasion",
+      "name": {
+        "uk": "Переконання",
+        "ru": "Убеждение",
+        "en": "Persuasion"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Коли ви намагаєтеся вплинути на когось або на групу людей за допомогою такту, соціальних манер або доброзичливості, Майстер може попросити вас зробити перевірку Харизми (Переконання). Зазвичай ви використовуєте переконання, коли дієте добросовісно, щоб зміцнити дружбу, висловити щирі прохання або дотриматися належного етикету. Приклади переконання включають спроби переконати камергера дозволити вашій групі побачити короля, переговори про мир між ворогуючими племенами або натхнення натовпу городян.",
+        "ru": "Когда вы пытаетесь повлиять на кого-то или на группу людей с помощью такта, социальных манер или доброжелательности, Мастер может попросить вас сделать проверку Харизмы (Убеждение). Обычно вы используете убеждение, когда действуете добросовестно, чтобы укрепить дружбу, выразить искренние просьбы или соблюсти надлежащий этикет. Примеры убеждения включают попытки убедить камергера позволить вашей группе увидеть короля, переговоры о мире между враждующими племенами или воодушевление толпы горожан.",
+        "en": "When you attempt to influence someone or a group of people with tact, social graces, or good nature, the GM might ask you to make a Charisma (Persuasion) check. Typically, you use persuasion when acting in good faith, to foster friendships, make cordial requests, or exhibit proper etiquette. Examples of persuading others include convincing a chamberlain to let your party see the king, negotiating peace between warring tribes, or inspiring a crowd of townsfolk."
+      },
+      "ability": "cha"
+    },
+    {
+      "id": "religion",
+      "name": {
+        "uk": "Релігія",
+        "ru": "Религия",
+        "en": "Religion"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Перевірка Інтелекту (Релігія) вимірює вашу здатність згадувати відомості про божеств, обряди та молитви, релігійні ієрархії, святі символи та практики таємних культів.",
+        "ru": "Проверка Интеллекта (Религия) измеряет вашу способность вспоминать сведения о божествах, обрядах и молитвах, религиозных иерархиях, святых символах и практиках тайных культов.",
+        "en": "Your Intelligence (Religion) check measures your ability to recall lore about deities, rites and prayers, religious hierarchies, holy symbols, and the practices of secret cults."
+      },
+      "ability": "int"
+    },
+    {
+      "id": "sleight-of-hand",
+      "name": {
+        "uk": "Спритність рук",
+        "ru": "Ловкость рук",
+        "en": "Sleight of Hand"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Щоразу, коли ви намагаєтеся здійснити спритність рук або ручне шахрайство, наприклад, підкинути щось комусь іншому або приховати предмет на собі, робіть перевірку Спритності (Спритність рук). Майстер також може вимагати перевірку Спритності (Спритність рук), щоб визначити, чи зможете ви витягнути гаманець у іншої людини або витягнути щось із чиєїсь кишені.",
+        "ru": "Всякий раз, когда вы пытаетесь совершить ловкость рук или ручное мошенничество, например, подбросить что-то кому-то другому или скрыть предмет на себе, делайте проверку Ловкости (Ловкость рук). Мастер также может потребовать проверку Ловкости (Ловкость рук), чтобы определить, сможете ли вы вытащить кошелек у другого человека или вытащить что-то из чьего-то кармана.",
+        "en": "Whenever you attempt an act of legerdemain or manual trickery, such as planting something on someone else or concealing an object on your person, make a Dexterity (Sleight of Hand) check. The GM might also call for a Dexterity (Sleight of Hand) check to determine whether you can lift a coin purse off another person or slip something out of another person's pocket."
+      },
+      "ability": "dex"
+    },
+    {
+      "id": "stealth",
+      "name": {
+        "uk": "Потайність",
+        "ru": "Скрытность",
+        "en": "Stealth"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Робіть перевірку Спритності (Потайність), коли намагаєтеся сховатися від ворогів, прокрастися повз охоронців, непомітно вислизнути або підкрастися до когось так, щоб вас не побачили і не почули.",
+        "ru": "Делайте проверку Ловкости (Скрытность), когда пытаетесь скрыться от врагов, прокрасться мимо охранников, незаметно выскользнуть или подкрасться к кому-то так, чтобы вас не увидели и не услышали.",
+        "en": "Make a Dexterity (Stealth) check when you attempt to conceal yourself from enemies, slink past guards, slip away without being noticed, or sneak up on someone without being seen or heard."
+      },
+      "ability": "dex"
+    },
+    {
+      "id": "survival",
+      "name": {
+        "uk": "Виживання",
+        "ru": "Выживание",
+        "en": "Survival"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Майстер може попросити вас зробити перевірку Мудрості (Виживання), щоб йти по слідах, полювати на дичину, вести групу крізь замерзлі пустища, виявляти ознаки того, що поруч живуть совогодмеді, передбачати погоду або уникати хитких пісків та інших природних небезпек.",
+        "ru": "Мастер может попросить вас сделать проверку Мудрости (Выживание), чтобы идти по следам, охотиться на дичь, вести группу через замерзшие пустоши, выявлять признаки того, что рядом живут совиные медведи, предсказывать погоду или избегать зыбучих песков и других природных опасностей.",
+        "en": "The GM might ask you to make a Wisdom (Survival) check to follow tracks, hunt wild game, guide your group through frozen wastelands, identify signs that owlbears live nearby, predict the weather, or avoid quicksand and other natural hazards."
+      },
+      "ability": "wis"
+    }
+  ]
+}

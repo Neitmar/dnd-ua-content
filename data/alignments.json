@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "data_version": 1,
+  "updated_at": "2026-05-13T06:54:58Z",
+  "generated_from": [
+    "5e-bits/5e-database@5.7.0/2014/en"
+  ],
+  "languages": [
+    "uk",
+    "ru",
+    "en"
+  ],
+  "count": 9,
+  "items": [
+    {
+      "id": "lawful-good",
+      "name": {
+        "uk": "Законно-добрий",
+        "ru": "Законно-добрый",
+        "en": "Lawful Good"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "На законно-добрих (ЗД) істот можна покластися в тому, що вони чинитимуть правильно, як того очікує суспільство. Золоті дракони, паладини та більшість дварфів є законно-добрими.",
+        "ru": "На законопослушно-добрых (ЗД) существ можно положиться в том, что они будут поступать правильно, как того ожидает общество. Золотые драконы, паладины и большинство дварфов являются законопослушно-добрыми.",
+        "en": "Lawful good (LG) creatures can be counted on to do the right thing as expected by society. Gold dragons, paladins, and most dwarves are lawful good."
+      },
+      "abbreviation": "LG"
+    },
+    {
+      "id": "neutral-good",
+      "name": {
+        "uk": "Нейтрально-добрий",
+        "ru": "Нейтрально-добрый",
+        "en": "Neutral Good"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Нейтрально-добрі (НД) люди роблять усе можливе, щоб допомогти іншим відповідно до їхніх потреб. Багато небожителів, деякі хмарні велетні та більшість гномів є нейтрально-добрими.",
+        "ru": "Нейтрально-добрые (НД) люди делают все возможное, чтобы помочь другим в соответствии с их потребностями. Многие небожители, некоторые облачные великаны и большинство гномов являются нейтрально-добрыми.",
+        "en": "Neutral good (NG) folk do the best they can to help others according to their needs. Many celestials, some cloud giants, and most gnomes are neutral good."
+      },
+      "abbreviation": "NG"
+    },
+    {
+      "id": "chaotic-good",
+      "name": {
+        "uk": "Хаотично-добрий",
+        "ru": "Хаотично-добрый",
+        "en": "Chaotic Good"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Хаотично-добрі (ХД) істоти діють так, як підказує їхня совість, мало зважаючи на те, чого очікують інші. Мідні дракони, багато ельфів та єдинороги є хаотично-добрими.",
+        "ru": "Хаотично-добрые (ХД) существа действуют так, как велит их совесть, мало считаясь с тем, чего ожидают другие. Медные драконы, многие эльфы и единороги являются хаотично-добрыми.",
+        "en": "Chaotic good (CG) creatures act as their conscience directs, with little regard for what others expect. Copper dragons, many elves, and unicorns are chaotic good."
+      },
+      "abbreviation": "CG"
+    },
+    {
+      "id": "lawful-neutral",
+      "name": {
+        "uk": "Законно-нейтральний",
+        "ru": "Законно-нейтральный",
+        "en": "Lawful Neutral"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Законно-нейтральні (ЗН) особи діють відповідно до закону, традицій або особистих кодексів. Багато ченців і деякі чарівники є законно-нейтральними.",
+        "ru": "Законопослушно-нейтральные (ЗН) личности действуют в соответствии с законом, традициями или личными кодексами. Многие монахи и некоторые волшебники являются законопослушно-нейтральными.",
+        "en": "Lawful neutral (LN) individuals act in accordance with law, tradition, or personal codes. Many monks and some wizards are lawful neutral."
+      },
+      "abbreviation": "LN"
+    },
+    {
+      "id": "neutral",
+      "name": {
+        "uk": "Нейтральний",
+        "ru": "Нейтральный",
+        "en": "Neutral"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Нейтральний (Н) — це світогляд тих, хто воліє триматися подалі від моральних питань і не ставати на чийсь бік, роблячи те, що здається найкращим на той момент. Людоящери, більшість друїдів і багато людей є нейтральними.",
+        "ru": "Нейтральный (Н) — это мировоззрение тех, кто предпочитает держаться подальше от моральных вопросов и не принимать ничью сторону, делая то, что кажется лучшим на данный момент. Людоящеры, большинство друидов и многие люди являются нейтральными.",
+        "en": "Neutral (N) is the alignment of those who prefer to steer clear of moral questions and don't take sides, doing what seems best at the time. Lizardfolk, most druids, and many humans are neutral."
+      },
+      "abbreviation": "N"
+    },
+    {
+      "id": "chaotic-neutral",
+      "name": {
+        "uk": "Хаотично-нейтральний",
+        "ru": "Хаотично-нейтральный",
+        "en": "Chaotic Neutral"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Хаотично-нейтральні (ХН) істоти слідують своїм примхам, ставлячи особисту свободу понад усе. Багато варварів і розбійників, а також деякі барди є хаотично-нейтральними.",
+        "ru": "Хаотично-нейтральные (ХН) существа следуют своим прихотям, ставя личную свободу превыше всего. Многие варвары и плуты, а также некоторые барды являются хаотично-нейтральными.",
+        "en": "Chaotic neutral (CN) creatures follow their whims, holding their personal freedom above all else. Many barbarians and rogues, and some bards, are chaotic neutral."
+      },
+      "abbreviation": "CN"
+    },
+    {
+      "id": "lawful-evil",
+      "name": {
+        "uk": "Законно-злий",
+        "ru": "Законно-злой",
+        "en": "Lawful Evil"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Законно-злі (ЗЗ) істоти методично беруть те, що хочуть, у межах кодексу традицій, лояльності або порядку. Дияволи, сині дракони та гобґобліни є законно-злими.",
+        "ru": "Законопослушно-злые (ЗЗ) существа методично берут то, что хотят, в рамках кодекса традиций, лояльности или порядка. Дьяволы, синие драконы и хобгоблины являются законопослушно-злыми.",
+        "en": "Lawful evil (LE) creatures methodically take what they want, within the limits of a code of tradition, loyalty, or order. Devils, blue dragons, and hobgoblins are lawful evil."
+      },
+      "abbreviation": "LE"
+    },
+    {
+      "id": "neutral-evil",
+      "name": {
+        "uk": "Нейтрально-злий",
+        "ru": "Нейтрально-злой",
+        "en": "Neutral Evil"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Нейтрально-злий (НЗ) — це світогляд тих, хто робить усе, що їм зійде з рук, без співчуття чи сумнівів. Багато дроу, деякі хмарні велетні та гобліни є нейтрально-злими.",
+        "ru": "Нейтрально-злой (НЗ) — это мировоззрение тех, кто делает все, что им сойдет с рук, без сострадания или сомнений. Многие дроу, некоторые облачные великаны и гоблины являются нейтрально-злыми.",
+        "en": "Neutral evil (NE) is the alignment of those who do whatever they can get away with, without compassion or qualms. Many drow, some cloud giants, and goblins are neutral evil."
+      },
+      "abbreviation": "NE"
+    },
+    {
+      "id": "chaotic-evil",
+      "name": {
+        "uk": "Хаотично-злий",
+        "ru": "Хаотично-злой",
+        "en": "Chaotic Evil"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [],
+      "version": 1,
+      "created_at": "2026-05-11T21:18:32Z",
+      "updated_at": "2026-05-11T21:18:32Z",
+      "description": {
+        "uk": "Хаотично-злі (ХЗ) істоти діють з безпідставним насильством, підштовхувані жадібністю, ненавистю або жадобою крові. Демони, червоні дракони та орки є хаотично-злими.",
+        "ru": "Хаотично-злые (ХЗ) существа действуют с беспричинным насилием, подгоняемые жадностью, ненавистью или жаждой крови. Демоны, красные драконы и орки являются хаотично-злыми.",
+        "en": "Chaotic evil (CE) creatures act with arbitrary violence, spurred by their greed, hatred, or bloodlust. Demons, red dragons, and orcs are chaotic evil."
+      },
+      "abbreviation": "CE"
+    }
+  ]
+}

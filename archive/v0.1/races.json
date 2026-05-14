@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "data_version": 2,
+  "updated_at": "2026-05-11",
+  "languages": ["uk", "ru", "en"],
+  "races": [
+    {
+      "id": "human",
+      "name": { "uk": "Людина", "ru": "Человек", "en": "Human" },
+      "source": { "code": "SRD", "page": 7 },
+      "is_srd": true,
+      "is_homebrew": false,
+      "ruleset": "2014",
+      "is_subrace": false,
+      "size": "medium",
+      "speed": { "walk": 30 },
+      "ability_score_increase": [
+        { "ability": "str", "value": 1 },
+        { "ability": "dex", "value": 1 },
+        { "ability": "con", "value": 1 },
+        { "ability": "int", "value": 1 },
+        { "ability": "wis", "value": 1 },
+        { "ability": "cha", "value": 1 }
+      ],
+      "languages": ["common"],
+      "extra_language_count": 1,
+      "vision": {},
+      "traits": [],
+      "image_asset": "races/human.png",
+      "short_description": {
+        "uk": "Найчисленніший і найамбітніший народ у більшості світів. Люди живуть недовго за мірками ельфів чи дварфів, тому встигають за одне покоління зробити те, на що інші витрачають століття — будують королівства, торгові імперії та міста, які стають осердям цивілізації.",
+        "ru": "Самый многочисленный и амбициозный народ в большинстве миров. Люди живут недолго по меркам эльфов или дварфов, поэтому успевают за одно поколение сделать то, на что другие тратят века — строят королевства, торговые империи и города.",
+        "en": "The most numerous and ambitious folk across most worlds. Humans live only briefly by elven or dwarven reckoning, and that urgency makes them builders of empires and cities within a single generation."
+      },
+      "lore": {
+        "uk": "Там, де інші раси тримаються за традиції століть, люди змінюють світ швидко — і не завжди дбайливо. Саме вони першими перетинають кордони, змішують культури і мови, стають послами, мореплавцями та першопрохідцями. Універсальність тіла й розуму робить їх здатними до будь-якої професії: людина може бути знаменитим лучником, видатним чарівником або мовчазним вбивцею з однаковою ймовірністю.",
+        "ru": "Там, где другие расы держатся за традиции столетий, люди меняют мир быстро — и не всегда бережно. Именно они первыми пересекают границы, смешивают культуры и языки, становятся послами, мореплавателями и первопроходцами. Универсальность тела и разума делает их способными к любой профессии.",
+        "en": "Where other peoples cling to centuries of tradition, humans reshape the world quickly — not always gently. They're the first to cross borders, blend cultures, and become envoys, sailors, and pioneers."
+      },
+      "personality_hint": {
+        "uk": "Різноманітні й адаптивні. Серед людей є і честолюбні герої, і жорстокі тирани — характер визначається вихованням, а не кровʼю.",
+        "ru": "Разнообразные и адаптивные. Среди людей есть и честолюбивые герои, и жестокие тираны — характер определяется воспитанием, а не кровью.",
+        "en": "Varied and adaptive — character is shaped by upbringing, not blood."
+      },
+      "suggested_classes": ["fighter", "rogue", "wizard", "cleric"],
+      "tags": ["core", "humanoid", "phb"]
+    },
+    {
+      "id": "dwarf",
+      "name": { "uk": "Дварф", "ru": "Дварф", "en": "Dwarf" },
+      "source": { "code": "SRD", "page": 5 },
+      "is_srd": true,
+      "is_homebrew": false,
+      "ruleset": "2014",
+      "is_subrace": false,
+      "size": "medium",
+      "speed": { "walk": 25, "notes": { "uk": "швидкість не зменшується важкою бронею", "ru": "скорость не снижается тяжёлой бронёй", "en": "speed is not reduced by heavy armor" } },
+      "ability_score_increase": [
+        { "ability": "con", "value": 2 }
+      ],
+      "languages": ["common", "dwarvish"],
+      "vision": { "darkvision": 60 },
+      "damage_resistances": ["poison"],
+      "proficiencies": {
+        "tools": { "count": 1, "from": ["smiths-tools", "brewers-supplies", "masons-tools"] }
+      },
+      "traits": [
+        {
+          "id": "dwarven-resilience",
+          "name": { "uk": "Дварфівська витривалість", "ru": "Дварфийская стойкость", "en": "Dwarven Resilience" },
+          "description": {
+            "uk": "Перевага на рятівні кидки проти отрути і опір урону отрутою.",
+            "ru": "Преимущество на спасброски против яда и сопротивление урону от яда.",
+            "en": "Advantage on saving throws against poison, and resistance to poison damage."
+          },
+          "type": "passive"
+        },
+        {
+          "id": "stonecunning",
+          "name": { "uk": "Знання каменю", "ru": "Знание камня", "en": "Stonecunning" },
+          "description": {
+            "uk": "Подвоєний бонус володіння на перевірки Історії, повʼязані з камінням.",
+            "ru": "Удвоенный бонус мастерства на проверки Истории, связанные с камнем.",
+            "en": "Double proficiency bonus on History checks related to stonework."
+          },
+          "type": "passive"
+        },
+        {
+          "id": "dwarven-combat-training",
+          "name": { "uk": "Бойова підготовка дварфів", "ru": "Боевая подготовка дварфов", "en": "Dwarven Combat Training" },
+          "description": {
+            "uk": "Володіння бойовими сокирами, ручними сокирами, легкими молотами та бойовими молотами.",
+            "ru": "Владение боевыми топорами, ручными топорами, лёгкими молотами и боевыми молотами.",
+            "en": "Proficiency with battleaxe, handaxe, light hammer, and warhammer."
+          },
+          "type": "passive"
+        }
+      ],
+      "image_asset": "races/dwarf.png",
+      "short_description": {
+        "uk": "Народ гірських залів і підземних фортець. Дварфи живуть по 350-400 років, тому міряють час поколіннями, а не роками. Коваль, який викував меч сто років тому, може особисто передати його внуку попереднього господаря.",
+        "ru": "Народ горных залов и подземных крепостей. Дварфы живут по 350-400 лет, поэтому измеряют время поколениями, а не годами. Кузнец, выковавший меч сто лет назад, может лично передать его внуку прежнего владельца.",
+        "en": "People of mountain halls and deep fortresses. Dwarves live three to four centuries, counting time in generations rather than years."
+      },
+      "lore": {
+        "uk": "Дварфівська культура тримається на трьох стовпах: клан, ремесло і памʼять. Втрата родового молоту або зганьблена клятва — рана, яку хрестоматійно загоюють століттями. Підземні міста Дварфів — дивовижні інженерні споруди з геотермальними кузнями, рунними ліхтарями і залами, де одночасно може бенкетувати тисяча бородатих воїнів.",
+        "ru": "Дварфийская культура держится на трёх столпах: клан, ремесло и память. Потеря родового молота или нарушенная клятва — рана, которую залечивают веками. Подземные города дварфов — удивительные инженерные сооружения с геотермальными кузницами и рунными фонарями.",
+        "en": "Dwarven culture rests on three pillars: clan, craft, and memory. The loss of an ancestral hammer or a broken oath is a wound that takes centuries to heal."
+      },
+      "personality_hint": {
+        "uk": "Витривалі, прямолінійні, вірні слову. Повільно заводять друзів і ще повільніше забувають образи.",
+        "ru": "Стойкие, прямолинейные, верные слову. Медленно заводят друзей и ещё медленнее забывают обиды.",
+        "en": "Resilient and blunt, loyal to their word. Slow to befriend, slower to forgive."
+      },
+      "suggested_classes": ["fighter", "paladin", "cleric", "barbarian"],
+      "tags": ["core", "humanoid", "phb"]
+    },
+    {
+      "id": "halfling",
+      "name": { "uk": "Халфлінг", "ru": "Полурослик", "en": "Halfling" },
+      "source": { "code": "SRD", "page": 6 },
+      "is_srd": true,
+      "is_homebrew": false,
+      "ruleset": "2014",
+      "is_subrace": false,
+      "size": "small",
+      "speed": { "walk": 25 },
+      "ability_score_increase": [
+        { "ability": "dex", "value": 2 }
+      ],
+      "languages": ["common", "halfling"],
+      "vision": {},
+      "traits": [
+        {
+          "id": "lucky",
+          "name": { "uk": "Везіння", "ru": "Удача", "en": "Lucky" },
+          "description": {
+            "uk": "Коли випадає 1 на d20 для атаки, перевірки чи рятівного кидка — можна перекинути і взяти новий результат.",
+            "ru": "Когда выпадает 1 на d20 для атаки, проверки или спасброска — можно перебросить и взять новый результат.",
+            "en": "Reroll any 1 rolled on the d20 for an attack roll, ability check, or saving throw."
+          },
+          "type": "passive"
+        },
+        {
+          "id": "brave",
+          "name": { "uk": "Хоробрість", "ru": "Храбрость", "en": "Brave" },
+          "description": {
+            "uk": "Перевага на рятівні кидки проти переляку.",
+            "ru": "Преимущество на спасброски против испуга.",
+            "en": "Advantage on saving throws against being frightened."
+          },
+          "type": "passive"
+        },
+        {
+          "id": "halfling-nimbleness",
+          "name": { "uk": "Халфлінгова спритність", "ru": "Ловкость полурослика", "en": "Halfling Nimbleness" },
+          "description": {
+            "uk": "Можна рухатися крізь простір будь-якої істоти, розмір якої більший за ваш.",
+            "ru": "Можно перемещаться сквозь пространство любого существа, чей размер больше вашего.",
+            "en": "You can move through the space of any creature that is larger than you."
+          },
+          "type": "passive"
+        }
+      ],
+      "image_asset": "races/halfling.png",
+      "short_description": {
+        "uk": "Народ приємних дрібниць — теплого хліба, доброго пива і тихих вечорів біля каміну. Халфлінги не мріють про імперії, але їхня спокійна привабливість часто робить мандрівним халфлінгом найкращого компаньйона у будь-якій пригоді.",
+        "ru": "Народ приятных мелочей — тёплого хлеба, хорошего пива и тихих вечеров у камина. Полурослики не мечтают об империях, но их спокойное обаяние делает странствующего полурослика лучшим компаньоном в любом приключении.",
+        "en": "A folk of small comforts — warm bread, good ale, and quiet evenings. Halflings don't dream of empires, yet their easy charm makes a wandering halfling the finest companion on any adventure."
+      },
+      "lore": {
+        "uk": "Халфлінги не будують столиць і не ведуть воєн за території — їхні поселення розкидані по горбах і берегах річок, зливаючись з ландшафтом. Через зовнішню безтурботність багато хто вважає їх мирними і нецікавими. Це помилка, яку зазвичай усвідомлюють запізно: халфлінг-злодюжка вже зник з кишеньками, повними золота.",
+        "ru": "Полурослики не строят столиц и не ведут войн за территории — их поселения разбросаны по холмам и берегам рек, сливаясь с пейзажем. Из-за внешней беззаботности многие считают их мирными и неинтересными. Это ошибка, которую обычно осознают слишком поздно.",
+        "en": "Halflings don't build capitals or wage wars. Their settlements scatter across hills and riverbanks, blending into the landscape. Mistaking their outward peace for dullness is a mistake most people learn too late."
+      },
+      "personality_hint": {
+        "uk": "Вʼюнкі, доброзичливі, напрочуд стійкі. Рідко зляться, але їхнє терпіння — не слабкість.",
+        "ru": "Гибкие, доброжелательные, удивительно стойкие. Редко злятся, но их терпение — не слабость.",
+        "en": "Agile, kind, surprisingly resilient. Slow to anger — but patience is not weakness."
+      },
+      "suggested_classes": ["rogue", "bard", "ranger", "druid"],
+      "tags": ["core", "humanoid", "phb", "small"]
+    },
+    {
+      "id": "elf",
+      "name": { "uk": "Ельф", "ru": "Эльф", "en": "Elf" },
+      "source": { "code": "SRD", "page": 5 },
+      "is_srd": true,
+      "is_homebrew": false,
+      "ruleset": "2014",
+      "is_subrace": false,
+      "size": "medium",
+      "speed": { "walk": 30 },
+      "ability_score_increase": [
+        { "ability": "dex", "value": 2 }
+      ],
+      "languages": ["common", "elvish"],
+      "vision": { "darkvision": 60 },
+      "condition_immunities": ["charmed-sleep"],
+      "proficiencies": {
+        "skills": ["perception"]
+      },
+      "traits": [
+        {
+          "id": "fey-ancestry",
+          "name": { "uk": "Фейська спадщина", "ru": "Наследие фей", "en": "Fey Ancestry" },
+          "description": {
+            "uk": "Перевага на рятівні кидки проти зачарування. Магія не може приспати ельфа.",
+            "ru": "Преимущество на спасброски против очарования. Магия не может усыпить эльфа.",
+            "en": "Advantage on saves against being charmed, and magic can't put you to sleep."
+          },
+          "type": "passive"
+        },
+        {
+          "id": "trance",
+          "name": { "uk": "Транс", "ru": "Транс", "en": "Trance" },
+          "description": {
+            "uk": "Ельфи не сплять — замість сну вони медитують у напівсвідомому стані 4 години і отримують той самий ефект, що людина від 8 годин сну.",
+            "ru": "Эльфы не спят — вместо сна они медитируют в полусознательном состоянии 4 часа и получают тот же эффект, что человек от 8 часов сна.",
+            "en": "Elves meditate for 4 hours instead of sleeping, gaining the benefit a human gets from 8 hours."
+          },
+          "type": "passive"
+        },
+        {
+          "id": "keen-senses",
+          "name": { "uk": "Гострі почуття", "ru": "Острые чувства", "en": "Keen Senses" },
+          "description": {
+            "uk": "Майстерність у навичці Сприйняття.",
+            "ru": "Владение навыком Восприятие.",
+            "en": "Proficiency in the Perception skill."
+          },
+          "type": "passive"
+        }
+      ],
+      "image_asset": "races/elf.png",
+      "short_description": {
+        "uk": "Довговічні мешканці лісів і древніх міст. Ельф живе 700-800 років, тому бачить людські імперії від заснування до руїн за одне своє життя. Це робить їх терплячими — і трохи відстороненими.",
+        "ru": "Долгоживущие обитатели лесов и древних городов. Эльф живёт 700-800 лет, поэтому видит человеческие империи от основания до руин за одну свою жизнь. Это делает их терпеливыми — и немного отстранёнными.",
+        "en": "Long-lived dwellers of forests and ancient cities. An elf may live 700-800 years, watching human empires rise and fall within a single lifetime."
+      },
+      "lore": {
+        "uk": "Ельфи памʼятають те, що людство встигло забути. Їхня магія мʼяка, але точна — спадщина звʼязку з Країною Фей, звідки, за легендами, прийшов їхній народ. У ремеслі ельф не поспішає: меч, вирізьблений за п'ять років, переживе десяток битв, а пісня, написана за десятиліття, проживе тисячоліття.",
+        "ru": "Эльфы помнят то, что человечество успело забыть. Их магия мягка, но точна — наследие связи с Страной Фей, откуда, по легендам, пришёл их народ. В ремесле эльф не торопится: меч, выкованный за пять лет, переживёт десяток битв, а песня, написанная за десятилетие, проживёт тысячелетие.",
+        "en": "Elves remember what humankind has forgotten. Their magic is subtle but precise — a legacy of their kinship with the Feywild. An elf rarely hurries a craft: a blade forged over five years outlasts a dozen battles."
+      },
+      "personality_hint": {
+        "uk": "Витончені, споглядальні, іноді зверхні через довголіття. Не поспішають з висновками, але коли ухвалюють рішення — йдуть до кінця.",
+        "ru": "Утончённые, созерцательные, иногда высокомерные из-за долголетия. Не торопятся с выводами, но когда принимают решение — идут до конца.",
+        "en": "Graceful and contemplative, occasionally aloof because of their long lives."
+      },
+      "suggested_classes": ["wizard", "ranger", "rogue", "druid"],
+      "tags": ["core", "humanoid", "phb", "fey-ancestry"]
+    }
+  ]
+}

@@ -1,0 +1,2301 @@
+{
+  "schema_version": 1,
+  "data_version": 1,
+  "updated_at": "2026-05-13T07:34:38Z",
+  "generated_from": [
+    "open5e/wotc-srd/Weapon.json"
+  ],
+  "languages": [
+    "uk",
+    "ru",
+    "en"
+  ],
+  "count": 37,
+  "items": [
+    {
+      "id": "battleaxe",
+      "name": {
+        "uk": "Бойова сокира",
+        "ru": "Боевой топор",
+        "en": "Battleaxe"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "martial melee weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "martial melee weapons",
+      "properties": [
+        "[",
+        "\"",
+        "v",
+        "e",
+        "r",
+        "s",
+        "a",
+        "t",
+        "i",
+        "l",
+        "e",
+        " ",
+        "(",
+        "1",
+        "d",
+        "1",
+        "0",
+        ")",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d8",
+        "type": "slashing"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 10,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "blowgun",
+      "name": {
+        "uk": "Духова трубка",
+        "ru": "Духовая трубка",
+        "en": "Blowgun"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "martial ranged weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "martial ranged weapons",
+      "properties": [
+        "[",
+        "\"",
+        "a",
+        "m",
+        "m",
+        "u",
+        "n",
+        "i",
+        "t",
+        "i",
+        "o",
+        "n",
+        " ",
+        "(",
+        "r",
+        "a",
+        "n",
+        "g",
+        "e",
+        " ",
+        "2",
+        "5",
+        "/",
+        "1",
+        "0",
+        "0",
+        ")",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "l",
+        "o",
+        "a",
+        "d",
+        "i",
+        "n",
+        "g",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1",
+        "type": "piercing"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 10,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "club",
+      "name": {
+        "uk": "Дубина",
+        "ru": "Дубинка",
+        "en": "Club"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "simple melee weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "simple melee weapons",
+      "properties": [
+        "[",
+        "\"",
+        "l",
+        "i",
+        "g",
+        "h",
+        "t",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d4",
+        "type": "bludgeoning"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 1,
+        "currency": "sp"
+      }
+    },
+    {
+      "id": "crossbow-hand",
+      "name": {
+        "uk": "Арбалет, ручний",
+        "ru": "Арбалет, ручной",
+        "en": "Crossbow, hand"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "martial ranged weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "martial ranged weapons",
+      "properties": [
+        "[",
+        "\"",
+        "a",
+        "m",
+        "m",
+        "u",
+        "n",
+        "i",
+        "t",
+        "i",
+        "o",
+        "n",
+        " ",
+        "(",
+        "r",
+        "a",
+        "n",
+        "g",
+        "e",
+        " ",
+        "3",
+        "0",
+        "/",
+        "1",
+        "2",
+        "0",
+        ")",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "l",
+        "i",
+        "g",
+        "h",
+        "t",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "l",
+        "o",
+        "a",
+        "d",
+        "i",
+        "n",
+        "g",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d6",
+        "type": "piercing"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 75,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "crossbow-heavy",
+      "name": {
+        "uk": "Арбалет, важкий",
+        "ru": "Арбалет, тяжелый",
+        "en": "Crossbow, heavy"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "martial ranged weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "martial ranged weapons",
+      "properties": [
+        "[",
+        "\"",
+        "a",
+        "m",
+        "m",
+        "u",
+        "n",
+        "i",
+        "t",
+        "i",
+        "o",
+        "n",
+        " ",
+        "(",
+        "r",
+        "a",
+        "n",
+        "g",
+        "e",
+        " ",
+        "1",
+        "0",
+        "0",
+        "/",
+        "4",
+        "0",
+        "0",
+        ")",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "h",
+        "e",
+        "a",
+        "v",
+        "y",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "l",
+        "o",
+        "a",
+        "d",
+        "i",
+        "n",
+        "g",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "t",
+        "w",
+        "o",
+        "-",
+        "h",
+        "a",
+        "n",
+        "d",
+        "e",
+        "d",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d10",
+        "type": "piercing"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 50,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "crossbow-light",
+      "name": {
+        "uk": "Арбалет, легкий",
+        "ru": "Арбалет, легкий",
+        "en": "Crossbow, light"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "simple ranged weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "simple ranged weapons",
+      "properties": [
+        "[",
+        "\"",
+        "a",
+        "m",
+        "m",
+        "u",
+        "n",
+        "i",
+        "t",
+        "i",
+        "o",
+        "n",
+        " ",
+        "(",
+        "r",
+        "a",
+        "n",
+        "g",
+        "e",
+        " ",
+        "8",
+        "0",
+        "/",
+        "3",
+        "2",
+        "0",
+        ")",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "l",
+        "o",
+        "a",
+        "d",
+        "i",
+        "n",
+        "g",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "t",
+        "w",
+        "o",
+        "-",
+        "h",
+        "a",
+        "n",
+        "d",
+        "e",
+        "d",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d8",
+        "type": "piercing"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 25,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "dagger",
+      "name": {
+        "uk": "Кинджал",
+        "ru": "Кинжал",
+        "en": "Dagger"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "simple melee weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "simple melee weapons",
+      "properties": [
+        "[",
+        "\"",
+        "f",
+        "i",
+        "n",
+        "e",
+        "s",
+        "s",
+        "e",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "l",
+        "i",
+        "g",
+        "h",
+        "t",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "t",
+        "h",
+        "r",
+        "o",
+        "w",
+        "n",
+        " ",
+        "(",
+        "r",
+        "a",
+        "n",
+        "g",
+        "e",
+        " ",
+        "2",
+        "0",
+        "/",
+        "6",
+        "0",
+        ")",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d4",
+        "type": "piercing"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 2,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "dart",
+      "name": {
+        "uk": "Дротик",
+        "ru": "Дротик",
+        "en": "Dart"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "simple ranged weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "simple ranged weapons",
+      "properties": [
+        "[",
+        "\"",
+        "f",
+        "i",
+        "n",
+        "e",
+        "s",
+        "s",
+        "e",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "t",
+        "h",
+        "r",
+        "o",
+        "w",
+        "n",
+        " ",
+        "(",
+        "r",
+        "a",
+        "n",
+        "g",
+        "e",
+        " ",
+        "2",
+        "0",
+        "/",
+        "6",
+        "0",
+        ")",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d4",
+        "type": "piercing"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 5,
+        "currency": "cp"
+      }
+    },
+    {
+      "id": "flail",
+      "name": {
+        "uk": "Ціп",
+        "ru": "Цеп",
+        "en": "Flail"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "martial melee weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "martial melee weapons",
+      "properties": [
+        "[",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d8",
+        "type": "bludgeoning"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 10,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "glaive",
+      "name": {
+        "uk": "Глефа",
+        "ru": "Глефа",
+        "en": "Glaive"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "martial melee weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "martial melee weapons",
+      "properties": [
+        "[",
+        "\"",
+        "h",
+        "e",
+        "a",
+        "v",
+        "y",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "r",
+        "e",
+        "a",
+        "c",
+        "h",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "t",
+        "w",
+        "o",
+        "-",
+        "h",
+        "a",
+        "n",
+        "d",
+        "e",
+        "d",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d10",
+        "type": "slashing"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 20,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "greataxe",
+      "name": {
+        "uk": "Дворучна сокира",
+        "ru": "Секира",
+        "en": "Greataxe"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "martial melee weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "martial melee weapons",
+      "properties": [
+        "[",
+        "\"",
+        "h",
+        "e",
+        "a",
+        "v",
+        "y",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "t",
+        "w",
+        "o",
+        "-",
+        "h",
+        "a",
+        "n",
+        "d",
+        "e",
+        "d",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d12",
+        "type": "slashing"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 30,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "greatclub",
+      "name": {
+        "uk": "Велика дубина",
+        "ru": "Палица",
+        "en": "Greatclub"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "simple melee weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "simple melee weapons",
+      "properties": [
+        "[",
+        "\"",
+        "t",
+        "w",
+        "o",
+        "-",
+        "h",
+        "a",
+        "n",
+        "d",
+        "e",
+        "d",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d8",
+        "type": "bludgeoning"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 2,
+        "currency": "sp"
+      }
+    },
+    {
+      "id": "greatsword",
+      "name": {
+        "uk": "Дворучний меч",
+        "ru": "Двуручный меч",
+        "en": "Greatsword"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "martial melee weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "martial melee weapons",
+      "properties": [
+        "[",
+        "\"",
+        "h",
+        "e",
+        "a",
+        "v",
+        "y",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "t",
+        "w",
+        "o",
+        "-",
+        "h",
+        "a",
+        "n",
+        "d",
+        "e",
+        "d",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "2d6",
+        "type": "slashing"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 50,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "halberd",
+      "name": {
+        "uk": "Алебарда",
+        "ru": "Алебарда",
+        "en": "Halberd"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "martial melee weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "martial melee weapons",
+      "properties": [
+        "[",
+        "\"",
+        "h",
+        "e",
+        "a",
+        "v",
+        "y",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "r",
+        "e",
+        "a",
+        "c",
+        "h",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "t",
+        "w",
+        "o",
+        "-",
+        "h",
+        "a",
+        "n",
+        "d",
+        "e",
+        "d",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d10",
+        "type": "slashing"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 20,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "handaxe",
+      "name": {
+        "uk": "Ручна сокира",
+        "ru": "Ручной топор",
+        "en": "Handaxe"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "simple melee weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "simple melee weapons",
+      "properties": [
+        "[",
+        "\"",
+        "l",
+        "i",
+        "g",
+        "h",
+        "t",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "t",
+        "h",
+        "r",
+        "o",
+        "w",
+        "n",
+        " ",
+        "(",
+        "r",
+        "a",
+        "n",
+        "g",
+        "e",
+        " ",
+        "2",
+        "0",
+        "/",
+        "6",
+        "0",
+        ")",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d6",
+        "type": "slashing"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 5,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "javelin",
+      "name": {
+        "uk": "Метальний спис",
+        "ru": "Метательное копье",
+        "en": "Javelin"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "simple melee weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "simple melee weapons",
+      "properties": [
+        "[",
+        "\"",
+        "t",
+        "h",
+        "r",
+        "o",
+        "w",
+        "n",
+        " ",
+        "(",
+        "r",
+        "a",
+        "n",
+        "g",
+        "e",
+        " ",
+        "3",
+        "0",
+        "/",
+        "1",
+        "2",
+        "0",
+        ")",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d6",
+        "type": "piercing"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 5,
+        "currency": "sp"
+      }
+    },
+    {
+      "id": "lance",
+      "name": {
+        "uk": "Ланс (лицарський спис)",
+        "ru": "Длинное копье (пика)",
+        "en": "Lance"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "martial melee weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "martial melee weapons",
+      "properties": [
+        "[",
+        "\"",
+        "r",
+        "e",
+        "a",
+        "c",
+        "h",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "s",
+        "p",
+        "e",
+        "c",
+        "i",
+        "a",
+        "l",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d12",
+        "type": "piercing"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 10,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "light-hammer",
+      "name": {
+        "uk": "Легкий молот",
+        "ru": "Легкий молот",
+        "en": "Light hammer"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "simple melee weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "simple melee weapons",
+      "properties": [
+        "[",
+        "\"",
+        "l",
+        "i",
+        "g",
+        "h",
+        "t",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "t",
+        "h",
+        "r",
+        "o",
+        "w",
+        "n",
+        " ",
+        "(",
+        "r",
+        "a",
+        "n",
+        "g",
+        "e",
+        " ",
+        "2",
+        "0",
+        "/",
+        "6",
+        "0",
+        ")",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d4",
+        "type": "bludgeoning"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 2,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "longbow",
+      "name": {
+        "uk": "Довгий лук",
+        "ru": "Длинный лук",
+        "en": "Longbow"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "martial ranged weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "martial ranged weapons",
+      "properties": [
+        "[",
+        "\"",
+        "a",
+        "m",
+        "m",
+        "u",
+        "n",
+        "i",
+        "t",
+        "i",
+        "o",
+        "n",
+        " ",
+        "(",
+        "r",
+        "a",
+        "n",
+        "g",
+        "e",
+        " ",
+        "1",
+        "5",
+        "0",
+        "/",
+        "6",
+        "0",
+        "0",
+        ")",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "h",
+        "e",
+        "a",
+        "v",
+        "y",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "t",
+        "w",
+        "o",
+        "-",
+        "h",
+        "a",
+        "n",
+        "d",
+        "e",
+        "d",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d8",
+        "type": "piercing"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 50,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "longsword",
+      "name": {
+        "uk": "Довгий меч",
+        "ru": "Длинный меч",
+        "en": "Longsword"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "martial melee weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "martial melee weapons",
+      "properties": [
+        "[",
+        "\"",
+        "v",
+        "e",
+        "r",
+        "s",
+        "a",
+        "t",
+        "i",
+        "l",
+        "e",
+        " ",
+        "(",
+        "1",
+        "d",
+        "1",
+        "0",
+        ")",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d8",
+        "type": "slashing"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 15,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "mace",
+      "name": {
+        "uk": "Булава",
+        "ru": "Булава",
+        "en": "Mace"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "simple melee weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "simple melee weapons",
+      "properties": [
+        "[",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d6",
+        "type": "bludgeoning"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 5,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "maul",
+      "name": {
+        "uk": "Молот (maul)",
+        "ru": "Молот",
+        "en": "Maul"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "martial melee weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "martial melee weapons",
+      "properties": [
+        "[",
+        "\"",
+        "h",
+        "e",
+        "a",
+        "v",
+        "y",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "t",
+        "w",
+        "o",
+        "-",
+        "h",
+        "a",
+        "n",
+        "d",
+        "e",
+        "d",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "2d6",
+        "type": "bludgeoning"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 10,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "morningstar",
+      "name": {
+        "uk": "Моргенштерн",
+        "ru": "Моргенштерн",
+        "en": "Morningstar"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "martial melee weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "martial melee weapons",
+      "properties": [],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d8",
+        "type": "piercing"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 15,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "net",
+      "name": {
+        "uk": "Сітка",
+        "ru": "Сеть",
+        "en": "Net"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "martial ranged weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "martial ranged weapons",
+      "properties": [
+        "[",
+        "\"",
+        "s",
+        "p",
+        "e",
+        "c",
+        "i",
+        "a",
+        "l",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "t",
+        "h",
+        "r",
+        "o",
+        "w",
+        "n",
+        " ",
+        "(",
+        "r",
+        "a",
+        "n",
+        "g",
+        "e",
+        " ",
+        "5",
+        "/",
+        "1",
+        "5",
+        ")",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "weight_lb": null,
+      "cost": {
+        "value": 1,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "pike",
+      "name": {
+        "uk": "Піка",
+        "ru": "Пика",
+        "en": "Pike"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "martial melee weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "martial melee weapons",
+      "properties": [
+        "[",
+        "\"",
+        "h",
+        "e",
+        "a",
+        "v",
+        "y",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "r",
+        "e",
+        "a",
+        "c",
+        "h",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "t",
+        "w",
+        "o",
+        "-",
+        "h",
+        "a",
+        "n",
+        "d",
+        "e",
+        "d",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d10",
+        "type": "piercing"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 5,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "quarterstaff",
+      "name": {
+        "uk": "Палиця (quarterstaff)",
+        "ru": "Боевой посох",
+        "en": "Quarterstaff"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "simple melee weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "simple melee weapons",
+      "properties": [
+        "[",
+        "\"",
+        "v",
+        "e",
+        "r",
+        "s",
+        "a",
+        "t",
+        "i",
+        "l",
+        "e",
+        " ",
+        "(",
+        "1",
+        "d",
+        "8",
+        ")",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d6",
+        "type": "bludgeoning"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 2,
+        "currency": "sp"
+      }
+    },
+    {
+      "id": "rapier",
+      "name": {
+        "uk": "Рапіра",
+        "ru": "Рапира",
+        "en": "Rapier"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "martial melee weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "martial melee weapons",
+      "properties": [
+        "[",
+        "\"",
+        "f",
+        "i",
+        "n",
+        "e",
+        "s",
+        "s",
+        "e",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d8",
+        "type": "piercing"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 25,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "scimitar",
+      "name": {
+        "uk": "Скімітар",
+        "ru": "Сцимитар",
+        "en": "Scimitar"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "martial melee weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "martial melee weapons",
+      "properties": [
+        "[",
+        "\"",
+        "f",
+        "i",
+        "n",
+        "e",
+        "s",
+        "s",
+        "e",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "l",
+        "i",
+        "g",
+        "h",
+        "t",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d6",
+        "type": "slashing"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 25,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "shortbow",
+      "name": {
+        "uk": "Короткий лук",
+        "ru": "Короткий лук",
+        "en": "Shortbow"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "simple ranged weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "simple ranged weapons",
+      "properties": [
+        "[",
+        "\"",
+        "a",
+        "m",
+        "m",
+        "u",
+        "n",
+        "i",
+        "t",
+        "i",
+        "o",
+        "n",
+        " ",
+        "(",
+        "r",
+        "a",
+        "n",
+        "g",
+        "e",
+        " ",
+        "8",
+        "0",
+        "/",
+        "3",
+        "2",
+        "0",
+        ")",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "t",
+        "w",
+        "o",
+        "-",
+        "h",
+        "a",
+        "n",
+        "d",
+        "e",
+        "d",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d6",
+        "type": "piercing"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 25,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "shortsword",
+      "name": {
+        "uk": "Короткий меч",
+        "ru": "Короткий меч",
+        "en": "Shortsword"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "martial melee weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "martial melee weapons",
+      "properties": [
+        "[",
+        "\"",
+        "f",
+        "i",
+        "n",
+        "e",
+        "s",
+        "s",
+        "e",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "l",
+        "i",
+        "g",
+        "h",
+        "t",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d6",
+        "type": "piercing"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 10,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "sickle",
+      "name": {
+        "uk": "Серп",
+        "ru": "Серп",
+        "en": "Sickle"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "simple melee weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "simple melee weapons",
+      "properties": [
+        "[",
+        "\"",
+        "l",
+        "i",
+        "g",
+        "h",
+        "t",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d4",
+        "type": "slashing"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 1,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "sling",
+      "name": {
+        "uk": "Праща",
+        "ru": "Праща",
+        "en": "Sling"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "simple ranged weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "simple ranged weapons",
+      "properties": [
+        "[",
+        "\"",
+        "a",
+        "m",
+        "m",
+        "u",
+        "n",
+        "i",
+        "t",
+        "i",
+        "o",
+        "n",
+        " ",
+        "(",
+        "r",
+        "a",
+        "n",
+        "g",
+        "e",
+        " ",
+        "3",
+        "0",
+        "/",
+        "1",
+        "2",
+        "0",
+        ")",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d4",
+        "type": "bludgeoning"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 1,
+        "currency": "sp"
+      }
+    },
+    {
+      "id": "spear",
+      "name": {
+        "uk": "Спис",
+        "ru": "Копье",
+        "en": "Spear"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "simple melee weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "simple melee weapons",
+      "properties": [
+        "[",
+        "\"",
+        "t",
+        "h",
+        "r",
+        "o",
+        "w",
+        "n",
+        " ",
+        "(",
+        "r",
+        "a",
+        "n",
+        "g",
+        "e",
+        " ",
+        "2",
+        "0",
+        "/",
+        "6",
+        "0",
+        ")",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "v",
+        "e",
+        "r",
+        "s",
+        "a",
+        "t",
+        "i",
+        "l",
+        "e",
+        " ",
+        "(",
+        "1",
+        "d",
+        "8",
+        ")",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d6",
+        "type": "piercing"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 1,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "trident",
+      "name": {
+        "uk": "Тризуб",
+        "ru": "Трезубец",
+        "en": "Trident"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "martial melee weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "martial melee weapons",
+      "properties": [
+        "[",
+        "\"",
+        "t",
+        "h",
+        "r",
+        "o",
+        "w",
+        "n",
+        " ",
+        "(",
+        "r",
+        "a",
+        "n",
+        "g",
+        "e",
+        " ",
+        "2",
+        "0",
+        "/",
+        "6",
+        "0",
+        ")",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "v",
+        "e",
+        "r",
+        "s",
+        "a",
+        "t",
+        "i",
+        "l",
+        "e",
+        " ",
+        "(",
+        "1",
+        "d",
+        "8",
+        ")",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d6",
+        "type": "piercing"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 5,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "war-pick",
+      "name": {
+        "uk": "Бойовий чекан",
+        "ru": "Боевая кирка",
+        "en": "War pick"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "martial melee weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "martial melee weapons",
+      "properties": [
+        "[",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d8",
+        "type": "piercing"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 5,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "warhammer",
+      "name": {
+        "uk": "Воєнний молот",
+        "ru": "Боевой молот",
+        "en": "Warhammer"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "martial melee weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "martial melee weapons",
+      "properties": [
+        "[",
+        "\"",
+        "v",
+        "e",
+        "r",
+        "s",
+        "a",
+        "t",
+        "i",
+        "l",
+        "e",
+        " ",
+        "(",
+        "1",
+        "d",
+        "1",
+        "0",
+        ")",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d8",
+        "type": "bludgeoning"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 15,
+        "currency": "gp"
+      }
+    },
+    {
+      "id": "whip",
+      "name": {
+        "uk": "Батіг",
+        "ru": "Кнут",
+        "en": "Whip"
+      },
+      "source": {
+        "code": "SRD"
+      },
+      "is_srd": true,
+      "is_homebrew": false,
+      "tags": [
+        "srd",
+        "weapon",
+        "martial melee weapons",
+        "melee"
+      ],
+      "version": 1,
+      "created_at": "2026-05-12T07:53:54Z",
+      "updated_at": "2026-05-12T07:53:54Z",
+      "category": "martial melee weapons",
+      "properties": [
+        "[",
+        "\"",
+        "f",
+        "i",
+        "n",
+        "e",
+        "s",
+        "s",
+        "e",
+        "\"",
+        ",",
+        " ",
+        "\"",
+        "r",
+        "e",
+        "a",
+        "c",
+        "h",
+        "\"",
+        "]"
+      ],
+      "range_type": "melee",
+      "damage": {
+        "dice": "1d4",
+        "type": "slashing"
+      },
+      "weight_lb": null,
+      "cost": {
+        "value": 2,
+        "currency": "gp"
+      }
+    }
+  ]
+}

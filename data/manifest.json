@@ -1,0 +1,426 @@
+{
+  "version": "1.1.0",
+  "schema_version": 1,
+  "data_version": 1,
+  "updated_at": "2026-05-12",
+  "languages": [
+    "uk",
+    "en"
+  ],
+  "translation_status": "en complete, uk pending — see database/translation_pending/",
+  "categories": [
+    {
+      "id": "abilities",
+      "file": "abilities.json",
+      "item_count": 6,
+      "size_kb": 5.3,
+      "data_url": "https://raw.githubusercontent.com/Neitmar/dnd-ua-content/main/data/abilities.json",
+      "is_bundled": true
+    },
+    {
+      "id": "alignments",
+      "file": "alignments.json",
+      "item_count": 9,
+      "size_kb": 5.4,
+      "data_url": "https://raw.githubusercontent.com/Neitmar/dnd-ua-content/main/data/alignments.json",
+      "is_bundled": true
+    },
+    {
+      "id": "armor",
+      "file": "armor.json",
+      "item_count": 18,
+      "size_kb": 12.5,
+      "data_url": "https://raw.githubusercontent.com/Neitmar/dnd-ua-content/main/data/armor.json",
+      "is_bundled": true
+    },
+    {
+      "id": "backgrounds",
+      "file": "backgrounds.json",
+      "item_count": 42,
+      "size_kb": 199.7,
+      "data_url": "https://raw.githubusercontent.com/Neitmar/dnd-ua-content/main/data/backgrounds.json",
+      "is_bundled": true
+    },
+    {
+      "id": "class_features",
+      "file": "class_features.json",
+      "item_count": 407,
+      "size_kb": 344.3,
+      "data_url": "https://raw.githubusercontent.com/Neitmar/dnd-ua-content/main/data/class_features.json",
+      "is_bundled": true,
+      "bundled_subset_count": 151
+    },
+    {
+      "id": "class_levels",
+      "file": "class_levels.json",
+      "item_count": 290,
+      "size_kb": 154.9,
+      "data_url": "https://raw.githubusercontent.com/Neitmar/dnd-ua-content/main/data/class_levels.json",
+      "is_bundled": true,
+      "bundled_subset_count": 73
+    },
+    {
+      "id": "classes",
+      "file": "classes.json",
+      "item_count": 12,
+      "size_kb": 147.4,
+      "data_url": "https://raw.githubusercontent.com/Neitmar/dnd-ua-content/main/data/classes.json",
+      "is_bundled": true
+    },
+    {
+      "id": "conditions",
+      "file": "conditions.json",
+      "item_count": 15,
+      "size_kb": 10.9,
+      "data_url": "https://raw.githubusercontent.com/Neitmar/dnd-ua-content/main/data/conditions.json",
+      "is_bundled": true
+    },
+    {
+      "id": "damage_types",
+      "file": "damage_types.json",
+      "item_count": 13,
+      "size_kb": 6.4,
+      "data_url": "https://raw.githubusercontent.com/Neitmar/dnd-ua-content/main/data/damage_types.json",
+      "is_bundled": true
+    },
+    {
+      "id": "equipment",
+      "file": "equipment.json",
+      "item_count": 187,
+      "size_kb": 139.7,
+      "data_url": "https://raw.githubusercontent.com/Neitmar/dnd-ua-content/main/data/equipment.json",
+      "is_bundled": true,
+      "bundled_subset_count": 187
+    },
+    {
+      "id": "feats",
+      "file": "feats.json",
+      "item_count": 74,
+      "size_kb": 69.7,
+      "data_url": "https://raw.githubusercontent.com/Neitmar/dnd-ua-content/main/data/feats.json",
+      "is_bundled": true
+    },
+    {
+      "id": "languages",
+      "file": "languages.json",
+      "item_count": 16,
+      "size_kb": 8.4,
+      "data_url": "https://raw.githubusercontent.com/Neitmar/dnd-ua-content/main/data/languages.json",
+      "is_bundled": true
+    },
+    {
+      "id": "magic_items",
+      "file": "magic_items.json",
+      "item_count": 362,
+      "size_kb": 466.7,
+      "data_url": "https://raw.githubusercontent.com/Neitmar/dnd-ua-content/main/data/magic_items.json",
+      "is_bundled": true,
+      "bundled_subset_count": 98
+    },
+    {
+      "id": "magic_schools",
+      "file": "magic_schools.json",
+      "item_count": 8,
+      "size_kb": 5.3,
+      "data_url": "https://raw.githubusercontent.com/Neitmar/dnd-ua-content/main/data/magic_schools.json",
+      "is_bundled": true
+    },
+    {
+      "id": "monsters",
+      "file": "monsters.json",
+      "item_count": 334,
+      "size_kb": 1339.3,
+      "data_url": "https://raw.githubusercontent.com/Neitmar/dnd-ua-content/main/data/monsters.json",
+      "is_bundled": false
+    },
+    {
+      "id": "races",
+      "file": "races.json",
+      "item_count": 9,
+      "size_kb": 36.5,
+      "data_url": "https://raw.githubusercontent.com/Neitmar/dnd-ua-content/main/data/races.json",
+      "is_bundled": true
+    },
+    {
+      "id": "skills",
+      "file": "skills.json",
+      "item_count": 18,
+      "size_kb": 12.6,
+      "data_url": "https://raw.githubusercontent.com/Neitmar/dnd-ua-content/main/data/skills.json",
+      "is_bundled": true
+    },
+    {
+      "id": "spells",
+      "file": "spells.json",
+      "item_count": 319,
+      "size_kb": 619.0,
+      "data_url": "https://raw.githubusercontent.com/Neitmar/dnd-ua-content/main/data/spells.json",
+      "is_bundled": true,
+      "bundled_subset_count": 73
+    },
+    {
+      "id": "subclasses",
+      "file": "subclasses.json",
+      "item_count": 12,
+      "size_kb": 12.3,
+      "data_url": "https://raw.githubusercontent.com/Neitmar/dnd-ua-content/main/data/subclasses.json",
+      "is_bundled": true
+    },
+    {
+      "id": "subraces",
+      "file": "subraces.json",
+      "item_count": 4,
+      "size_kb": 7.0,
+      "data_url": "https://raw.githubusercontent.com/Neitmar/dnd-ua-content/main/data/subraces.json",
+      "is_bundled": true
+    },
+    {
+      "id": "weapon_properties",
+      "file": "weapon_properties.json",
+      "item_count": 11,
+      "size_kb": 6.8,
+      "data_url": "https://raw.githubusercontent.com/Neitmar/dnd-ua-content/main/data/weapon_properties.json",
+      "is_bundled": true
+    },
+    {
+      "id": "weapons",
+      "file": "weapons.json",
+      "item_count": 37,
+      "size_kb": 37.9,
+      "data_url": "https://raw.githubusercontent.com/Neitmar/dnd-ua-content/main/data/weapons.json",
+      "is_bundled": true
+    }
+  ],
+  "extended_categories": [
+    {
+      "id": "monsters_cc",
+      "file": "monsters_extended/cc.json",
+      "item_count": 356,
+      "size_kb": 1047.4,
+      "is_extended": true,
+      "data_url": "https://raw.githubusercontent.com/Neitmar/dnd-ua-content/main/data/monsters_extended/cc.json"
+    },
+    {
+      "id": "monsters_menagerie",
+      "file": "monsters_extended/menagerie.json",
+      "item_count": 586,
+      "size_kb": 1574.8,
+      "is_extended": true,
+      "data_url": "https://raw.githubusercontent.com/Neitmar/dnd-ua-content/main/data/monsters_extended/menagerie.json"
+    },
+    {
+      "id": "monsters_tob_2023",
+      "file": "monsters_extended/tob-2023.json",
+      "item_count": 408,
+      "size_kb": 1234.6,
+      "is_extended": true,
+      "data_url": "https://raw.githubusercontent.com/Neitmar/dnd-ua-content/main/data/monsters_extended/tob-2023.json"
+    },
+    {
+      "id": "monsters_tob",
+      "file": "monsters_extended/tob.json",
+      "item_count": 391,
+      "size_kb": 1710.8,
+      "is_extended": true,
+      "data_url": "https://raw.githubusercontent.com/Neitmar/dnd-ua-content/main/data/monsters_extended/tob.json"
+    },
+    {
+      "id": "monsters_tob2",
+      "file": "monsters_extended/tob2.json",
+      "item_count": 383,
+      "size_kb": 1558.0,
+      "is_extended": true,
+      "data_url": "https://raw.githubusercontent.com/Neitmar/dnd-ua-content/main/data/monsters_extended/tob2.json"
+    },
+    {
+      "id": "monsters_tob3",
+      "file": "monsters_extended/tob3.json",
+      "item_count": 397,
+      "size_kb": 1072.4,
+      "is_extended": true,
+      "data_url": "https://raw.githubusercontent.com/Neitmar/dnd-ua-content/main/data/monsters_extended/tob3.json"
+    }
+  ],
+  "starter_kit": {
+    "version": "1.0.0",
+    "updated_at": "2026-05-12T13:31:16Z",
+    "total_records": 886,
+    "total_size_kb": 1156.3,
+    "bundle_path": "flutter/assets/data/starter/",
+    "files": [
+      {
+        "id": "abilities",
+        "file": "starter/abilities.json",
+        "item_count": 6,
+        "size_kb": 5.5,
+        "is_bundled": true,
+        "is_filtered": false
+      },
+      {
+        "id": "alignments",
+        "file": "starter/alignments.json",
+        "item_count": 9,
+        "size_kb": 5.8,
+        "is_bundled": true,
+        "is_filtered": false
+      },
+      {
+        "id": "armor",
+        "file": "starter/armor.json",
+        "item_count": 18,
+        "size_kb": 12.8,
+        "is_bundled": true,
+        "is_filtered": false
+      },
+      {
+        "id": "backgrounds",
+        "file": "starter/backgrounds.json",
+        "item_count": 42,
+        "size_kb": 205.4,
+        "is_bundled": true,
+        "is_filtered": false
+      },
+      {
+        "id": "classes",
+        "file": "starter/classes.json",
+        "item_count": 12,
+        "size_kb": 148.9,
+        "is_bundled": true,
+        "is_filtered": false
+      },
+      {
+        "id": "conditions",
+        "file": "starter/conditions.json",
+        "item_count": 15,
+        "size_kb": 11.4,
+        "is_bundled": true,
+        "is_filtered": false
+      },
+      {
+        "id": "damage_types",
+        "file": "starter/damage_types.json",
+        "item_count": 13,
+        "size_kb": 6.9,
+        "is_bundled": true,
+        "is_filtered": false
+      },
+      {
+        "id": "feats",
+        "file": "starter/feats.json",
+        "item_count": 74,
+        "size_kb": 72.8,
+        "is_bundled": true,
+        "is_filtered": false
+      },
+      {
+        "id": "languages",
+        "file": "starter/languages.json",
+        "item_count": 16,
+        "size_kb": 8.8,
+        "is_bundled": true,
+        "is_filtered": false
+      },
+      {
+        "id": "magic_schools",
+        "file": "starter/magic_schools.json",
+        "item_count": 8,
+        "size_kb": 5.6,
+        "is_bundled": true,
+        "is_filtered": false
+      },
+      {
+        "id": "races",
+        "file": "starter/races.json",
+        "item_count": 9,
+        "size_kb": 38.8,
+        "is_bundled": true,
+        "is_filtered": false
+      },
+      {
+        "id": "skills",
+        "file": "starter/skills.json",
+        "item_count": 18,
+        "size_kb": 13.3,
+        "is_bundled": true,
+        "is_filtered": false
+      },
+      {
+        "id": "subclasses",
+        "file": "starter/subclasses.json",
+        "item_count": 12,
+        "size_kb": 13.0,
+        "is_bundled": true,
+        "is_filtered": false
+      },
+      {
+        "id": "subraces",
+        "file": "starter/subraces.json",
+        "item_count": 4,
+        "size_kb": 7.5,
+        "is_bundled": true,
+        "is_filtered": false
+      },
+      {
+        "id": "weapon_properties",
+        "file": "starter/weapon_properties.json",
+        "item_count": 11,
+        "size_kb": 7.3,
+        "is_bundled": true,
+        "is_filtered": false
+      },
+      {
+        "id": "weapons",
+        "file": "starter/weapons.json",
+        "item_count": 37,
+        "size_kb": 38.6,
+        "is_bundled": true,
+        "is_filtered": false
+      },
+      {
+        "id": "class_features",
+        "file": "starter/class_features.json",
+        "item_count": 151,
+        "full_count": 407,
+        "size_kb": 137.2,
+        "is_bundled": true,
+        "is_filtered": true
+      },
+      {
+        "id": "class_levels",
+        "file": "starter/class_levels.json",
+        "item_count": 73,
+        "full_count": 290,
+        "size_kb": 39.5,
+        "is_bundled": true,
+        "is_filtered": true
+      },
+      {
+        "id": "equipment",
+        "file": "starter/equipment.json",
+        "item_count": 187,
+        "full_count": 187,
+        "size_kb": 144.9,
+        "is_bundled": true,
+        "is_filtered": true
+      },
+      {
+        "id": "magic_items",
+        "file": "starter/magic_items.json",
+        "item_count": 98,
+        "full_count": 362,
+        "size_kb": 107.5,
+        "is_bundled": true,
+        "is_filtered": true
+      },
+      {
+        "id": "spells",
+        "file": "starter/spells.json",
+        "item_count": 73,
+        "full_count": 319,
+        "size_kb": 124.9,
+        "is_bundled": true,
+        "is_filtered": true
+      }
+    ]
+  }
+}
