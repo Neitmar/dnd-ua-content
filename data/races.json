@@ -11,7 +11,7 @@
     "ru",
     "en"
   ],
-  "count": 9,
+  "count": 12,
   "items": [
     {
       "id": "dwarf",
@@ -146,9 +146,11 @@
         "en": "## Dwarf Traits\nYour dwarf character has an assortment of inborn abilities, part and parcel of dwarven nature."
       },
       "lore": {
-        "uk": "Дварфівська культура тримається на трьох стовпах: клан, ремесло і памʼять. Втрата родового молоту або зганьблена клятва — рана, яку хрестоматійно загоюють століттями. Підземні міста Дварфів — дивовижні інженерні споруди з геотермальними кузнями, рунними ліхтарями і залами, де одночасно може бенкетувати тисяча бородатих воїнів. Поза горами Дварфи часто стають найманими ковалями, гірничими експертами або непохитними охоронцями караванів.",
-        "ru": "Культура дварфов зиждется на трех столпах: клане, ремесле и памяти. Утеря родового молота или нарушенная клятва — рана, которая заживает веками. Подземные города дварфов — это чудеса инженерной мысли с геотермальными кузницами, рунными фонарями и залами, где одновременно может пировать тысяча бородатых воинов. Вне своих горных владений дварфы часто становятся наемными кузнецами, горными экспертами или непоколебимыми стражами караванов.",
-        "en": "Dwarven culture rests on three pillars: clan, craft, and memory. The loss of an ancestral hammer or a broken oath is a wound that takes centuries to heal."
+        "lore": {
+          "uk": "Дварфи — це міцний і стійкий народ, чия історія викарбувана в камені. Їхні стародавні королівства лежать глибоко під горами, де вони видобувають коштовні метали та кують легендарну зброю. Традиції, честь і кланова вірність для них — понад усе.",
+          "ru": "Дварфы — это крепкий и стойкий народ, чья история высечена в камне. Их древние королевства лежат глубоко под горами, где они добывают драгоценные металлы и куют легендарное оружие. Традиции, честь и клановая верность для них — превыше всего.",
+          "en": "Dwarves are a stout and hardy folk, their history carved into stone. Their ancient kingdoms lie deep beneath the mountains, where they mine precious metals and forge legendary weapons. Tradition, honor, and clan loyalty are paramount to them."
+        }
       },
       "physical_description": null,
       "personality_hint": {
@@ -281,9 +283,11 @@
         "en": "## Elf Traits\nYour elf character has a variety of natural abilities, the result of thousands of years of elven refinement."
       },
       "lore": {
-        "uk": "Ельфи памʼятають те, що людство встигло забути. Їхня магія мʼяка, але точна — спадщина звʼязку з Країною Фей, звідки, за легендами, прийшов їхній народ. У ремеслі ельф не поспішає: меч, вирізьблений за п'ять років, переживе десяток битв, а пісня, написана за десятиліття, проживе тисячоліття. Через довголіття ельфи рідко звʼязуються з мандрівними людьми глибокою дружбою — надто болісно втрачати близьких через короткий вік.",
-        "ru": "Эльфы помнят то, что человечество успело забыть. Их магия тонка, но выверена — наследие их родства со Страной Фей (Feywild), откуда, по легендам, пришел их народ. В ремесле эльф не терпит спешки: клинок, выкованный за пять лет, переживет десяток битв, а песня, на написание которой ушло десятилетие, будет жить тысячелетие. Из-за своего долголетия эльфы редко заводят глубокую дружбу с людьми — слишком болезненно терять близких из-за их короткого века.",
-        "en": "Elves remember what humankind has forgotten. Their magic is subtle but precise — a legacy of their kinship with the Feywild. An elf rarely hurries a craft: a blade forged over five years outlasts a dozen battles."
+        "lore": {
+          "uk": "Ельфи — магічний народ неземної грації, що живе у світі, але не зовсім належить йому. Вони поціновують мистецтво, поезію та глибокий зв'язок із природою. Завдяки довголіттю, ельфи дивляться на світ з мудрістю, недоступною коротким вікам людей.",
+          "ru": "Эльфы — магический народ неземной грации, живущий в мире, но не вполне принадлежащий ему. Они ценят искусство, поэзию и глубокую связь с природой. Благодаря долголетию, эльфы смотрят на мир с мудростью, недоступной коротким векам людей.",
+          "en": "Elves are a magical people of otherworldly grace, living in the world but not entirely part of it. They value art, poetry, and a deep connection with nature. With their long lives, elves view the world with a wisdom inaccessible to shorter-lived races."
+        }
       },
       "physical_description": null,
       "personality_hint": {
@@ -401,9 +405,11 @@
         "en": "## Halfling Traits\nYour halfling character has a number of traits in common with all other halflings."
       },
       "lore": {
-        "uk": "Халфлінги не будують столиць і не ведуть воєн за території — їхні поселення розкидані по горбах і берегах річок, зливаючись з ландшафтом. Через зовнішню безтурботність багато хто вважає їх мирними і нецікавими. Це помилка, яку зазвичай усвідомлюють запізно: халфлінг-злодюжка вже зник з кишеньками, повними золота, а халфлінг-лучник встиг зробити три постріли раніше, ніж орк помітив стрілу в руці.",
-        "ru": "Полурослики не строят столиц и не ведут войн — их поселения разбросаны по холмам и берегам рек, сливаясь с ландшафтом. Из-за внешней безмятежности многие считают их мирными и скучными. Это заблуждение, которое обычно осознают слишком поздно: воришка-полурослик уже скрылся с полными золота карманами, а лучник-полурослик успел сделать три выстрела еще до того, как орк заметил стрелу в своей руке.",
-        "en": "Halflings don't build capitals or wage wars. Their settlements scatter across hills and riverbanks, blending into the landscape. Mistaking their outward peace for dullness is a mistake most people learn too late."
+        "lore": {
+          "uk": "Халфлінги цінують затишок домівки, смачну їжу та спокійне життя. Попри свій невеликий зріст, вони напрочуд спритні та везучі. Коли пригоди кличуть їх, халфлінги виявляють несподівану хоробрість.",
+          "ru": "Халфлинги ценят уют дома, вкусную еду и спокойную жизнь. Несмотря на свой небольшой рост, они удивительно ловки и везучи. Когда приключения зовут их, халфлинги проявляют неожиданную храбрость.",
+          "en": "Halflings value the comforts of home, good food, and a peaceful life. Despite their small stature, they are surprisingly nimble and lucky. When adventure calls, halflings display unexpected bravery."
+        }
       },
       "physical_description": null,
       "personality_hint": {
@@ -501,9 +507,11 @@
         "en": "## Human Traits\nIt's hard to make generalizations about humans, but your human character has these traits."
       },
       "lore": {
-        "uk": "Там, де інші раси тримаються за традиції століть, люди змінюють світ швидко — і не завжди дбайливо. Саме вони першими перетинають кордони, змішують культури і мови, стають послами, мореплавцями та першопрохідцями. Універсальність тіла й розуму робить їх здатними до будь-якої професії: людина може бути знаменитим лучником, видатним чарівником або мовчазним вбивцею з однаковою ймовірністю.",
-        "ru": "Там, где другие народы веками хранят традиции, люди меняют мир стремительно — и не всегда бережно. Именно они первыми пересекают границы, смешивают культуры и становятся послами, мореплавателями и первопроходцами. Универсальность тела и разума позволяет им преуспеть в любой профессии: человек с одинаковой вероятностью может стать прославленным лучником, выдающимся волшебником или молчаливым убийцей.",
-        "en": "Where other peoples cling to centuries of tradition, humans reshape the world quickly — not always gently. They're the first to cross borders, blend cultures, and become envoys, sailors, and pioneers."
+        "lore": {
+          "uk": "Люди — найбільш адаптивний і амбітний народ серед усіх рас. Хоча їхній вік короткий, вони встигають засновувати імперії, відкривати нові землі та змінювати обличчя світу своєю невтомною енергією та винахідливістю.",
+          "ru": "Люди — самый адаптивный и амбициозный народ среди всех рас. Хотя их век короток, они успевают основывать империи, открывать новые земли и менять облик мира своей неутомимой энергией и изобретательностью.",
+          "en": "Humans are the most adaptable and ambitious of the common races. Though their lives are short, they manage to found empires, discover new lands, and reshape the world with their tireless energy and ingenuity."
+        }
       },
       "physical_description": null,
       "personality_hint": {
@@ -624,7 +632,13 @@
         "ru": "## Черты драконорожденного\nВаше драконье наследие проявляется в различных чертах, которые вы разделяете с другими драконорожденными.",
         "en": "## Dragonborn Traits\nYour draconic heritage manifests in a variety of traits you share with other dragonborn."
       },
-      "lore": null,
+      "lore": {
+        "lore": {
+          "uk": "Дракононароджені колись були рабами драконів, але тепер вони — вільний народ, для якого честь і клан понад усе. Їхня дихальна зброя — це спадок предків, а внутрішня сила — доказ того, що вони гідні своєї назви.",
+          "ru": "Драконорожденные некогда были рабами драконов, но ныне они — свободный народ, для которого честь и клан превыше всего. Их дыхательное оружие — это наследие предков, а внутренняя мощь — доказательство того, что они достойны своего имени.",
+          "en": "Born of dragons, dragonborn are a proud people for whom honor and clan come before all else. Their breath weapon is a legacy of their ancestors, and their inner strength is proof that they are worthy of their name."
+        }
+      },
       "physical_description": null,
       "personality_hint": null,
       "suggested_classes": []
@@ -722,7 +736,13 @@
         "ru": "## Черты гнома\nВаш персонаж-гном обладает определенными характеристиками, общими со всеми остальными гномами.",
         "en": "## Gnome Traits\nYour gnome character has certain characteristics in common with all other gnomes."
       },
-      "lore": null,
+      "lore": {
+        "lore": {
+          "uk": "Гноми — це маленькі винахідники та мрійники, чия енергія б'є через край. Вони бачать диво в кожному механізмі та магічному сувої. Життя для гнома — це нескінченний експеримент, сповнений сміху та цікавості.",
+          "ru": "Гномы — это маленькие изобретатели и мечтатели, чья энергия бьет через край. Они видят чудо в каждом механизме и магическом свитке. Жизнь для гнома — это бесконечный эксперимент, полный смеха и любопытства.",
+          "en": "Gnomes are small inventors and dreamers whose energy is boundless. They see wonder in every mechanism and magic scroll. Life for a gnome is an endless experiment, filled with laughter and curiosity."
+        }
+      },
       "physical_description": null,
       "personality_hint": null,
       "suggested_classes": []
@@ -847,7 +867,13 @@
         "ru": "## Черты полуэльфа\nВаш персонаж-полуэльф обладает некоторыми качествами, общими с эльфами, и некоторыми, уникальными для полуэльфов.",
         "en": "## Half-Elf Traits\nYour half-elf character has some qualities in common with elves and some that are unique to half-elves."
       },
-      "lore": null,
+      "lore": {
+        "lore": {
+          "uk": "Напів-ельфи живуть між двома світами, не належучи повністю ні до одного з них. Вони поєднують у собі ельфійську витонченість та людську амбітність, часто стаючи дипломатами, мандрівниками або видатними героями.",
+          "ru": "Полуэльфы живут между двумя мирами, не принадлежа полностью ни к одному из них. Они сочетают в себе эльфийское изящество и человеческую амбициозность, часто становясь дипломатами, путешественниками или выдающимися героями.",
+          "en": "Half-elves live between two worlds, belonging fully to neither. They combine elven grace with human ambition, often becoming diplomats, wanderers, or renowned heroes."
+        }
+      },
       "physical_description": null,
       "personality_hint": null,
       "suggested_classes": []
@@ -975,7 +1001,13 @@
         "ru": "## Черты полуорка\nВаш персонаж-полуорк обладает определенными чертами, происходящими от вашего орочьего предка.",
         "en": "## Half-Orc Traits\nYour half-orc character has certain traits deriving from your orc ancestry."
       },
-      "lore": null,
+      "lore": {
+        "lore": {
+          "uk": "Напів-орки володіють дикою силою та нестримними емоціями. Їх часто вважають варварами, але ті, хто знає їх ближче, бачать глибоку відданість та волю до виживання в найсуворіших умовах.",
+          "ru": "Полуорки обладают дикой силой и неудержимыми эмоциями. Их часто считают варварами, но те, кто знает их ближе, видят глубокую преданность и волю к выживанию в самых суровых условиях.",
+          "en": "Half-orcs possess raw strength and unbridled emotions. They are often dismissed as barbarians, but those who know them see a deep loyalty and a will to survive in the harshest conditions."
+        }
+      },
       "physical_description": null,
       "personality_hint": null,
       "suggested_classes": []
@@ -1090,10 +1122,127 @@
         "ru": "## Черты тифлинга\nТифлинги обладают определенными расовыми чертами, ставшими результатом их инфернального происхождения.",
         "en": "## Tiefling Traits\nTieflings share certain racial traits as a result of their infernal descent."
       },
-      "lore": null,
+      "lore": {
+        "lore": {
+          "uk": "Тифлінги несуть на собі печатку давньої угоди з дияволами. Хоча їхній зовнішній вигляд часто викликає недовіру, тифлінги мають незламну волю. Вони звикли покладатися лише на себе та шукати власне місце в світі, де їх часто бояться.",
+          "ru": "Тифлинги несут на себе печать древней сделки с дьяволами. Хотя их внешний вид часто вызывает недоверие, тифлинги обладают несокрушимой волей. Они привыкли полагаться только на себя и искать собственное место в мире, где их часто боятся.",
+          "en": "Tieflings carry the mark of an ancient pact with devils. Although their appearance often breeds mistrust, tieflings possess an unbreakable will. They are used to relying only on themselves and finding their own place in a world where they are often feared."
+        }
+      },
       "physical_description": null,
       "personality_hint": null,
       "suggested_classes": []
+    },
+    {
+      "id": "tabaxi",
+      "name": {
+        "uk": "Табаксі",
+        "ru": "Табакси",
+        "en": "Tabaxi"
+      },
+      "source": {
+        "code": "VGM"
+      },
+      "is_srd": false,
+      "is_homebrew": false,
+      "tags": [
+        "playable",
+        "race"
+      ],
+      "size": "medium",
+      "speed": {
+        "walk": 30,
+        "climb": 20
+      },
+      "ability_score_increase": [
+        {
+          "ability": "dex",
+          "value": 2
+        },
+        {
+          "ability": "cha",
+          "value": 1
+        }
+      ],
+      "lore": {
+        "uk": "Табаксі — це котячий народ, сповнений цікавості та жаги до пригод. Вони мандрують світом у пошуках стародавніх артефактів, рідкісних знань та цікавих історій. Спритні та швидкі, табаксі рідко залишаються на одному місці надовго.",
+        "ru": "Табакси — это кошачий народ, исполненный любопытства и жажды приключений. Они странствуют по миру в поисках древних артефактов, редких знаний и интересных историй. Ловкие и быстрые, табакси редко остаются на одном месте надолго.",
+        "en": "Tabaxi are a cat-like folk driven by curiosity and a thirst for adventure. They wander the world in search of ancient artifacts, rare knowledge, and interesting stories. Agile and quick, tabaxi rarely stay in one place for long."
+      },
+      "description": {
+        "uk": "Гнучкі та допитливі мандрівники з котячими рисами.",
+        "ru": "Гибкие и любознательные путешественники с кошачьими чертами.",
+        "en": "Agile and inquisitive travelers with feline features."
+      }
+    },
+    {
+      "id": "aasimar",
+      "name": {
+        "uk": "Аасимар",
+        "ru": "Аасимар",
+        "en": "Aasimar"
+      },
+      "source": {
+        "code": "VGM"
+      },
+      "is_srd": false,
+      "is_homebrew": false,
+      "tags": [
+        "playable",
+        "race"
+      ],
+      "size": "medium",
+      "speed": {
+        "walk": 30
+      },
+      "ability_score_increase": [
+        {
+          "ability": "cha",
+          "value": 2
+        }
+      ],
+      "lore": {
+        "uk": "Аасимари несуть у собі іскру небесних царств. Вони є антиподами тіфлінгів — нащадками людей із доторком божественної сили святих сутностей. Їхнє життя часто пов'язане з вищою метою або захистом слабких.",
+        "ru": "Аасимары несут в себе искру небесных царств. Они являются антиподами тифлингов — потомками людей с прикосновением божественной силы святых сущностей. Их жизнь часто связана с высшей целью или защитой слабых.",
+        "en": "Aasimar bear the spark of the celestial realms within them. They are the antipodes of tieflings—descendants of humans touched by the divine power of holy entities. Their lives are often bound to a higher purpose or the protection of the weak."
+      },
+      "description": {
+        "uk": "Нащадки небожителів, чиї душі сяють божественним світлом.",
+        "ru": "Потомки небожителей, чьи души сияют божественным светом.",
+        "en": "Descendants of celestials whose souls shine with divine light."
+      }
+    },
+    {
+      "id": "shifter",
+      "name": {
+        "uk": "Шифтер",
+        "ru": "Шифтер",
+        "en": "Shifter"
+      },
+      "source": {
+        "code": "ERLW"
+      },
+      "is_srd": false,
+      "is_homebrew": false,
+      "tags": [
+        "playable",
+        "race"
+      ],
+      "size": "medium",
+      "speed": {
+        "walk": 30
+      },
+      "ability_score_increase": [],
+      "lore": {
+        "uk": "Шифтери — це народ, в жилах якого тече кров лікантропів. Хоча вони не можуть повністю перетворюватися на звірів, шифтери здатні викликати свою тваринну сутність, набуваючи звіриних рис у бою. Вони цінують свободу та інстинкти.",
+        "ru": "Шифтеры — это народ, в жилах которого течет кровь ликантропов. Хотя они не могут полностью превращаться в зверей, шифтеры способны взывать к своей животной сущности, обретая звериные черты в бою. Они ценят свободу и инстинкты.",
+        "en": "Shifters are a people with the blood of lycanthropes running through their veins. While they cannot fully transform into beasts, shifters can call upon their animalistic nature, adopting bestial traits in battle. They value freedom and instincts."
+      },
+      "description": {
+        "uk": "Нащадки лікантропів, здатні частково набувати звіриної форми.",
+        "ru": "Потомки ликантропов, способные частично принимать звериную форму.",
+        "en": "Descendants of lycanthropes capable of partially shifting into a bestial form."
+      }
     }
   ]
 }

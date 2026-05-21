@@ -4461,7 +4461,7 @@
     {
       "id": "cure-wounds",
       "name": {
-        "uk": "Зцілення ран",
+        "uk": "Лікування ран",
         "ru": "Лечение ран",
         "en": "Cure Wounds"
       },
@@ -7537,8 +7537,8 @@
     {
       "id": "fireball",
       "name": {
-        "uk": "Вогняна куля (Fireball)",
-        "ru": "Огненный шар (Fireball)",
+        "uk": "Вогняна куля",
+        "ru": "Огненный шар",
         "en": "Fireball"
       },
       "source": {
@@ -12170,8 +12170,8 @@
     {
       "id": "magic-missile",
       "name": {
-        "uk": "Магічна стріла (Magic Missile)",
-        "ru": "Магическая стрела (Magic Missile)",
+        "uk": "Магічна стріла",
+        "ru": "Магическая стрела",
         "en": "Magic Missile"
       },
       "source": {
@@ -16604,8 +16604,8 @@
     {
       "id": "shield",
       "name": {
-        "uk": "Щит (Shield)",
-        "ru": "Щит (Shield)",
+        "uk": "Щит",
+        "ru": "Щит",
         "en": "Shield"
       },
       "source": {
